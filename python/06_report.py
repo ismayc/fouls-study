@@ -17,7 +17,7 @@ import lib  # noqa: E402
 
 OUT = lib.ROOT / "output"
 README = lib.ROOT / "README.md"
-START, END = "<!-- results:start -->", "<!-- results:end -->"
+START, END = "<!-- gen:results -->", "<!-- /gen:results -->"
 LEAGUES = {"nba": "NBA", "wnba": "WNBA"}
 
 

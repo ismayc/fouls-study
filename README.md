@@ -68,7 +68,7 @@ licenses: `DATA_SOURCES.md`. Family page: https://ismayc.github.io/fouls-study/
 
 ## Results
 
-<!-- results:start -->
+<!-- gen:results -->
 ### 1. The most called foul and violation, season by season
 
 **NBA, 1996-97 to 2025-26 (30 seasons).** The most called foul was Shooting from 1996-97 to 1998-99, Personal in 1999-00, and Shooting from 2000-01 to 2025-26. The most called violation was Traveling in 27 and Shot clock in 3 of the 30 seasons. Officials made 54.0 calls per game (both teams, fouls and violations) in 1996-97 and 46.3 in 2025-26.
@@ -147,4 +147,4 @@ Among officials with 100 or more crew games, S.Foster called the most fouls rela
 ### Data checks
 
 Every league-season's play-by-play fouls are within 0.83% of LeagueGameLog personal fouls (worst: WNBA 1999); the study's stop line is 2%. Games: 41,961, all with a final score that matches LeagueGameLog. Calls with no team (mostly coach and bench technicals): 6,289. R and Python agree on every output cell within 1e-9.
-<!-- results:end -->
+<!-- /gen:results -->

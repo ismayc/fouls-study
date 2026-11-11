@@ -172,12 +172,16 @@ def fig_refs(d: pl.DataFrame, center: float, title: str, xtitle: str, fmt: str) 
         col = (max(d["hi"][i] for i in idx) if top else min(d["lo"][i] for i in idx))
         for k, i in enumerate(idx):
             r = d.row(i, named=True)
+            ly = rank[i] - (k + 1) * step if top else rank[i] + (k + 1) * step
+            # The leader is a line trace, not an annotation arrow: the
+            # family page engine (famplot) draws traces but not arrows.
+            f.add_trace(go.Scatter(x=[r["shrunk"], col], y=[rank[i], ly], mode="lines",
+                                   line=dict(color=GREY, width=1), hoverinfo="skip",
+                                   showlegend=False))
             f.add_annotation(
-                x=r["shrunk"], y=rank[i], xref="x", yref="y",
-                ax=col, ay=rank[i] - (k + 1) * step if top else rank[i] + (k + 1) * step,
-                axref="x", ayref="y", text=f"{r['official']} {r['shrunk']:{fmt}}",
-                xanchor="left" if top else "right", showarrow=True, arrowhead=0,
-                arrowwidth=1, arrowcolor=GREY, standoff=5, font=dict(size=12, color="#333"))
+                x=col, y=ly, xref="x", yref="y", text=f"{r['official']} {r['shrunk']:{fmt}}",
+                xanchor="left" if top else "right", xshift=4 if top else -4, showarrow=False,
+                font=dict(size=12, color="#333"))
     f.update_layout(**base_layout(title, xtitle, "Officials, sorted", height=640))
     f.update_layout(margin=dict(l=70, r=40, t=60, b=60))
     f.update_yaxes(showticklabels=False)

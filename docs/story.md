@@ -1,0 +1,163 @@
+# Which fouls do officials call most, and who calls them?
+
+Every foul and violation in the play-by-play of 35,492 NBA games from
+1996-97 to 2025-26 and 6,469 WNBA games from 1997 to 2026, counted three
+ways: which call led each season, which teams draw more fouls than they
+commit, and, for the NBA seasons whose play-by-play names the official who
+made each call, how officials working the same games differ. The shooting
+foul has led the NBA every season since 2000-01, the shot clock violation
+is overtaking traveling, and officials differ in how many fouls they call
+in ways that carry over from one season to the next.
+
+<div class="tiles">
+<div class="tile"><div class="label">Most called NBA foul</div>
+<div class="value">51.2%</div>
+<div class="sub">Shooting fouls' share of NBA fouls in 2025-26, up from 43.5% in 1996-97. The most called foul every season since 2000-01.</div></div>
+<div class="tile"><div class="label">Newest violation leader</div>
+<div class="value">Shot clock</div>
+<div class="sub">The NBA's most called violation in 2021-22, 2024-25, and 2025-26, after traveling led every season through 2020-21.</div></div>
+<div class="tile"><div class="label">Officials differ</div>
+<div class="value">6.5%</div>
+<div class="sub">The spread (sd) between NBA officials in fouls called, each against the crewmates in the same games. One season predicts the next at r = 0.70.</div></div>
+<div class="tile"><div class="label">Home tilt</div>
+<div class="value">1.3</div>
+<div class="sub">Percentage points (sd) between officials in the home team's share of their fouls, published without names.</div></div>
+</div>
+
+<div class="eyebrow beat">The count</div>
+
+## What counts as a call
+
+A call here is every Foul and Violation row in the league's play-by-play,
+plus the rule violations the feed records as turnovers: traveling, shot
+clock, offensive three seconds, backcourt, and the rest. Bad passes, lost
+balls, and balls out of bounds are not calls, and an offensive foul that
+also shows up as a turnover counts once. Labels the feed renamed over the
+years are merged (an "Offensive Charge" is an offensive foul), so a new
+label does not look like a new behavior.
+
+Each season's fouls match the box score's personal fouls to within 0.83%,
+once technicals and the other fouls the box score leaves out are removed.
+Every table was computed in Python and again in R, and the two agree on
+every cell.
+
+<div class="eyebrow beat">Season by season</div>
+
+## The shooting foul took over, and the shot clock is catching traveling
+
+The NBA's most called foul was the shooting foul from 1996-97 to 1998-99.
+In 1999-00 the personal foul edged it, 22,851 to 22,697, and the shooting
+foul has led every season since. Its share of all fouls went from 43.5% in
+1996-97 to 51.2% in 2025-26, while officials made fewer calls overall:
+54.0 a game (both teams, fouls and violations) in 1996-97 and 46.3 in
+2025-26.
+
+{{fig:fig1_foul_mix_nba_py|Each foul type's share of NBA fouls by season. The shooting foul rises from under half to over half of all fouls; the personal foul passes it only in 1999-00.}}
+
+Traveling was the most called NBA violation every season through 2020-21.
+The shot clock violation has led in three of the five seasons since,
+including the last two.
+
+In the WNBA the personal foul led from 1997 to 2005 and the shooting foul
+from 2006 on. That switch happened in one step: the shooting foul's share
+went from 36.7% in 2005 to 42.8% in 2006 and has stayed between 40.1% and
+45.2% since. A jump
+that size in one season points to a change in how fouls were labeled, not
+in how the game was played; each label matches its description text in
+the feed, but the study cannot check them against video. The shot clock
+violation has led the WNBA's violations in every season since 2024.
+
+{{fig:fig2_foul_mix_wnba_py|Each foul type's share of WNBA fouls by season. The shooting and personal fouls trade places in 2006 in a single step.}}
+
+<div class="eyebrow beat">Teams</div>
+
+## Drawing fouls is a team habit
+
+The play-by-play names the player who fouled, not the player who was
+fouled, so "drawn" here is a team measure: the fouls a team's opponents
+were charged with in the same games. Net is drawn minus committed per game,
+counting only the fouls the box score counts.
+
+In 2025-26, Dallas drew 21.0 fouls a game and committed 18.4, a net of
++2.6 (95% interval +1.3 to +4.0), the NBA's best. Washington was the
+lowest at -3.5 (-4.8 to -2.1). A team's standing carries over: across 861
+pairs of consecutive NBA team-seasons, net correlates at r = 0.52 (0.47 to
+0.57) from one season to the next, and at 0.43 (0.34 to 0.51) in the WNBA.
+
+{{fig:fig3_team_fouls_py|Fouls drawn against fouls committed per game, NBA 2025-26. Teams above the diagonal draw more than they commit.}}
+
+<div class="eyebrow beat">Officials</div>
+
+## Officials in the same games call different amounts
+
+From 2015-16 on, each NBA foul description ends with the name of the
+official who made the call. That makes a fair comparison possible: in each
+game, the three officials see the same teams, the same score, and the same
+pace, so each official's fouls can be set against the two crewmates'. An
+official who called exactly a third of the crew's fouls in every game
+would score 1. Each official's ratio is shrunk toward that crewmate average
+by an amount that depends on how many games stand behind it, and it carries
+a 95% interval. The crews come from the names themselves: 13,149 of 13,177
+games name exactly three officials. One name, "J.Goble," stands for two
+brothers on the NBA staff, John and Jacyn Goble; the NBA's officials list
+for each of its 1,159 games says which one worked it.
+
+How much officials differ, and how well one season predicts the next:
+
+| Calls | Spread between officials (sd) | Year-to-year r | 95% interval |
+|---|---|---|---|
+| all fouls | 6.5% | 0.70 | 0.66 to 0.74 |
+| shooting fouls | 5.3% | 0.50 | 0.44 to 0.56 |
+| personal fouls | 9.9% | 0.69 | 0.65 to 0.73 |
+| offensive fouls | 13.7% | 0.59 | 0.54 to 0.64 |
+| take fouls | 6.4% | 0.20 | 0.12 to 0.27 |
+| defensive three seconds | 37.3% | 0.58 | 0.52 to 0.63 |
+| technical fouls | 26.1% | 0.53 | 0.47 to 0.59 |
+
+The officials who call more fouls than their crewmates one season mostly
+do so the next. The spread is widest on defensive three seconds and
+technicals and narrowest on shooting fouls. Take fouls barely carry over,
+which fits a foul the player chooses to commit: the official only has to
+see it.
+
+Among officials with 100 or more crew games, S.Foster called the most fouls
+relative to crewmates, 1.140 times the crewmate average (1.122 to 1.157, 619
+games), and B.Adair the fewest, 0.841 (0.817 to 0.864, 362 games).
+
+{{fig:fig4_ref_total_py|Every official with 100 or more crew games: fouls called per crewmate average, shrunk, with 95% intervals, the three highest and lowest named.}}
+
+<div class="eyebrow beat">Home tilt</div>
+
+## A small home tilt, without names
+
+The same comparison asks whether an official calls a larger share of fouls
+on the home team than the crewmates in the same games. Officials differ by
+1.3 percentage points (sd), and the tilt carries over only weakly from one
+season to the next (r = 0.29, 0.21 to 0.36). The intervals of 13 officials
+exclude zero, all of them among the 89 with 100 or more games; if no
+official had a tilt, about 4 of the 89 would exclude zero by chance. The
+largest are +3.5 points (+2.3 to +4.7) and -4.1 (-5.3 to -3.0).
+
+{{fig:fig5_ref_home_py|Every official with 100 or more crew games: the home team's share of the official's fouls minus the crewmates', shrunk, with 95% intervals. Names are not shown.}}
+
+This measure is published without officials' names. It reads as bias, and
+the data cannot show bias: the play-by-play does not record where each
+official stands on the floor (lead, trail, or slot) or who is the crew
+chief, and an official who often works one position can differ from
+crewmates for that reason alone. Any one interval that excludes zero can
+also be chance.
+
+<div class="eyebrow beat">Limits</div>
+
+## What this does not show
+
+The labels are the official scorer's, so a change in a ranking can be a
+change in labeling, as the WNBA's 2006 switch seems to be. "Drawn" is a
+team measure, since the play-by-play does not name the player who drew a
+foul. Calls with no team, mostly coach and bench technicals, count in
+league totals but in no team's. The referee results describe calling
+patterns relative to crewmates, not accuracy and not bias, and they use
+only the foul types that name an official in nearly every row, so
+violations and some technicals are left out. Official names are the feed's
+abbreviations; two officials with the same initial and surname would merge,
+and no name other than "J.Goble" works two games on one date.
