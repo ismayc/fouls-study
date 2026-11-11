@@ -7,6 +7,7 @@ Writes the text between the README's results markers.
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from pathlib import Path
 
@@ -18,6 +19,7 @@ import lib  # noqa: E402
 OUT = lib.ROOT / "output"
 README = lib.ROOT / "README.md"
 START, END = "<!-- gen:results -->", "<!-- /gen:results -->"
+ABBR = re.compile(r"<abbr title=\"[^\"]*\">(.*?)</abbr>")
 LEAGUES = {"nba": "NBA", "wnba": "WNBA"}
 
 
@@ -218,7 +220,10 @@ def main() -> int:
     i, j = text.index(START) + len(START), text.index(END)
     new = text[:i] + "\n" + build() + text[j:]
     if args.check:
-        ok = new == text
+        # The family glossary (basketball-analysis-tools/glossary.py --sync)
+        # adds <abbr> hover tags to the prose, inside this region too, and
+        # its own --check keeps them current; compare the text without them.
+        ok = ABBR.sub(r"\1", new) == ABBR.sub(r"\1", text)
         print("REPORT", "PASSED: README results match the outputs" if ok else "FAILED: README is stale")
         return 0 if ok else 1
     README.write_text(new)

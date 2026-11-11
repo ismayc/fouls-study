@@ -10,6 +10,13 @@ with the crewmates who worked the same games.
 Design, decisions, and data checks: `docs/design.md`. Data sources and
 licenses: `DATA_SOURCES.md`. Family page: https://ismayc.github.io/fouls-study/
 
+<!-- terms -->
+> **Terms used in this analysis.** Dotted-underlined terms anywhere below repeat these definitions on hover ([full glossary](https://github.com/ismayc/basketball-data-science/blob/main/docs/glossary.md)).
+>
+> - **empirical Bayes**: Estimate the spread of true skill across the league from the data, then pull each individual's noisy estimate toward the league mean in proportion to its noise.
+> - **shrinkage weight**: The fraction of an observed number that survives empirical-Bayes regression: 1 means fully trusted, 0 means replaced by the league mean.
+<!-- /terms -->
+
 ## Method
 
 - **Games:** regular season, NBA 1996-97 to 2025-26 and WNBA 1997 to 2026,
@@ -32,7 +39,7 @@ licenses: `DATA_SOURCES.md`. Family page: https://ismayc.github.io/fouls-study/
   fouls name. In each game, each official's expected share of the crew's
   calls is one third; an official's ratio is their calls over that
   expectation, summed over their games. Ratios are shrunk toward 1 by
-  normal-normal empirical Bayes (between-official variance by the
+  normal-normal <abbr title="Estimate the spread of true skill across the league from the data, then pull each individual's noisy estimate toward the league mean in proportion to its noise.">empirical Bayes</abbr> (between-official variance by the
   DerSimonian-Laird moment estimator), with sampling variance from a
   binomial one-third share inflated by the measured overdispersion. Only
   foul families that name an official in 99% or more of rows are used;
@@ -64,7 +71,7 @@ licenses: `DATA_SOURCES.md`. Family page: https://ismayc.github.io/fouls-study/
   with the same initial and surname would merge (no other name works two
   games on one date).
 - With about 90 officials compared, some intervals exclude the crewmate
-  average by chance; shrinkage reduces but does not remove this.
+  average by chance; <abbr title="The fraction of an observed number that survives empirical-Bayes regression: 1 means fully trusted, 0 means replaced by the league mean.">shrinkage</abbr> reduces but does not remove this.
 
 ## Results
 
@@ -122,7 +129,7 @@ Across every pair of consecutive WNBA seasons (359 pairs), a team's within-seaso
 
 ### 3. Calls by referee
 
-NBA 2015-16 to 2025-26, the only seasons whose play-by-play names the calling official. Each official is compared with the two crewmates who worked the same games, so the teams, the score, and the pace of each game are the same for all three. Values are shrunk toward the crewmate average (empirical Bayes) and carry 95% intervals.
+NBA 2015-16 to 2025-26, the only seasons whose play-by-play names the calling official. Each official is compared with the two crewmates who worked the same games, so the teams, the score, and the pace of each game are the same for all three. Values are shrunk toward the crewmate average (<abbr title="Estimate the spread of true skill across the league from the data, then pull each individual's noisy estimate toward the league mean in proportion to its noise.">empirical Bayes</abbr>) and carry 95% intervals.
 
 13,149 of 13,177 games have a three-official crew in the play-by-play. The play-by-play writes two brothers, John Goble and Jacyn Goble, as "J.Goble"; the NBA's officials list for each of its games says which one worked it, which splits all 1,159 games ("J.Goble (John)" and "J.Goble (Jacyn)" below). 112 officials in all.
 As a check on crews read from the descriptions: in all 1,159 of these games, the NBA list includes every official the descriptions name.
