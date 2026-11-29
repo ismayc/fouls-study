@@ -6,8 +6,10 @@ ways: which call led each season, which teams draw more fouls than they
 commit, and, for the NBA seasons whose play-by-play names the official who
 made each call, how officials working the same games differ. The shooting
 foul has led the NBA every season since 2000-01, the shot clock violation
-is overtaking traveling, and officials differ in how many fouls they call
-in ways that carry over from one season to the next.
+is overtaking traveling, and officials differ from their crewmates in how
+many fouls they call, in ways that carry over from one season to the next
+and may reflect a role or a position on the floor that the data do not
+record.
 
 <div class="tiles">
 <div class="tile"><div class="label">Most called NBA foul</div>
@@ -17,8 +19,8 @@ in ways that carry over from one season to the next.
 <div class="value">Shot clock</div>
 <div class="sub">The NBA's most called violation in 2021-22, 2024-25, and 2025-26, after traveling led every season through 2020-21.</div></div>
 <div class="tile"><div class="label">Officials differ</div>
-<div class="value">6.5%</div>
-<div class="sub">The spread (sd) between NBA officials in fouls called, each against the crewmates in the same games. One season predicts the next at r = 0.70.</div></div>
+<div class="value">9.8%</div>
+<div class="sub">The spread (sd) between NBA officials in fouls called, each against the average of the two crewmates in the same games. One season predicts the next at r = 0.70.</div></div>
 <div class="tile"><div class="label">Home tilt</div>
 <div class="value">1.3</div>
 <div class="sub">Percentage points (sd) between officials in the home team's share of their fouls, published without names.</div></div>
@@ -52,6 +54,13 @@ foul has led every season since. Its share of all fouls went from 43.5% in
 54.0 a game (both teams, fouls and violations) in 1996-97 and 46.3 in
 2025-26.
 
+The shooting foul took over mostly because other fouls fell, not because
+officials called many more shooting fouls: 19.84 a game in 1996-97 and
+20.83 in 2025-26. The largest one-season rise in its share, from 46.8% to
+51.4%, came in 2022-23, the first season of the NBA's transition take foul
+penalty, as the Personal Take label's share fell from 5.8% to 1.7% and a
+new Transition Take label appeared.
+
 {{fig:fig1_foul_mix_nba_py|Each foul type's share of NBA fouls by season. The shooting foul rises from under half to over half of all fouls; the personal foul passes it only in 1999-00.}}
 
 Traveling was the most called NBA violation every season through 2020-21.
@@ -81,8 +90,9 @@ counting only the fouls the box score counts.
 In 2025-26, Dallas drew 21.0 fouls a game and committed 18.4, a net of
 +2.6 (95% interval +1.3 to +4.0), the NBA's best. Washington was the
 lowest at -3.5 (-4.8 to -2.1). A team's standing carries over: across 861
-pairs of consecutive NBA team-seasons, net correlates at r = 0.52 (0.47 to
-0.57) from one season to the next, and at 0.43 (0.34 to 0.51) in the WNBA.
+pairs of consecutive NBA team-seasons, net correlates at r = 0.52 (0.45 to
+0.58) from one season to the next, and at 0.43 (0.31 to 0.54) in the WNBA.
+The intervals resample teams, since one team's consecutive pairs overlap.
 
 {{fig:fig3_team_fouls_py|Fouls drawn against fouls committed per game, NBA 2025-26. Teams above the diagonal draw more than they commit.}}
 
@@ -93,38 +103,46 @@ pairs of consecutive NBA team-seasons, net correlates at r = 0.52 (0.47 to
 From 2015-16 on, each NBA foul description ends with the name of the
 official who made the call. That makes a fair comparison possible: in each
 game, the three officials see the same teams, the same score, and the same
-pace, so each official's fouls can be set against the two crewmates'. An
-official who called exactly a third of the crew's fouls in every game
-would score 1. Each official's ratio is shrunk toward that crewmate average
+pace, so each official's fouls can be set against the average of the two
+crewmates' fouls in the same games. An official who called exactly as many
+fouls as the crewmates' average would score 1. Each official's ratio is
+shrunk toward that crewmate average
 by an amount that depends on how many games stand behind it, and it carries
 a 95% interval. The crews come from the names themselves: 13,149 of 13,177
 games name exactly three officials. One name, "J.Goble," stands for two
 brothers on the NBA staff, John and Jacyn Goble; the NBA's officials list
 for each of its 1,159 games says which one worked it.
 
-How much officials differ, and how well one season predicts the next:
+How much officials differ against their crewmates, and how well one season
+predicts the next (the intervals resample officials, since one official's
+consecutive pairs overlap):
 
-| Calls | Spread between officials (sd) | Year-to-year r | 95% interval |
+| Calls | Spread between officials, against crewmates (sd) | Year-to-year r | 95% interval |
 |---|---|---|---|
-| all fouls | 6.5% | 0.70 | 0.66 to 0.74 |
-| shooting fouls | 5.3% | 0.50 | 0.44 to 0.56 |
-| personal fouls | 9.9% | 0.69 | 0.65 to 0.73 |
-| offensive fouls | 13.7% | 0.59 | 0.54 to 0.64 |
-| take fouls | 6.4% | 0.20 | 0.12 to 0.27 |
-| defensive three seconds | 37.3% | 0.58 | 0.52 to 0.63 |
-| technical fouls | 26.1% | 0.53 | 0.47 to 0.59 |
+| all fouls | 9.8% | 0.70 | 0.63 to 0.75 |
+| shooting fouls | 8.0% | 0.50 | 0.43 to 0.57 |
+| personal fouls | 14.9% | 0.69 | 0.61 to 0.75 |
+| offensive fouls | 20.5% | 0.59 | 0.49 to 0.67 |
+| take fouls | 9.6% | 0.20 | 0.11 to 0.28 |
+| defensive three seconds | 55.9% | 0.58 | 0.48 to 0.66 |
+| technical fouls | 39.2% | 0.53 | 0.43 to 0.61 |
 
 The officials who call more fouls than their crewmates one season mostly
-do so the next. The spread is widest on defensive three seconds and
-technicals and narrowest on shooting fouls. Take fouls barely carry over,
-which fits a foul the player chooses to commit: the official only has to
-see it.
+do so the next. That can be a habit of the official, or a role held season
+after season, such as crew chief or a usual position on the floor, which
+the play-by-play does not record. The spread is widest on defensive three
+seconds and technicals and narrowest on shooting fouls. Take fouls barely
+carry over.
 
 Among officials with 100 or more crew games, S.Foster called the most fouls
-relative to crewmates, 1.140 times the crewmate average (1.122 to 1.157, 619
-games), and B.Adair the fewest, 0.841 (0.817 to 0.864, 362 games).
+relative to crewmates, 1.225 times the crewmates' average (1.195 to 1.256,
+619 games), or about 2.9 more fouls a game than the crewmates' 12.9.
+B.Adair called the fewest, 0.779 (0.749 to 0.810, 362 games), or about 3.1
+fewer a game than the crewmates' 14.0. These compare officials within the
+same games; they do not say how many fouls a whole game has when one
+official works it.
 
-{{fig:fig4_ref_total_py|Every official with 100 or more crew games: fouls called per crewmate average, shrunk, with 95% intervals, the three highest and lowest named.}}
+{{fig:fig4_ref_total_py|Every official with 100 or more crew games: fouls called per crewmate average, shrunk, with 95% intervals, the three highest (orange) and three lowest (green) marked and named in the legend.}}
 
 <div class="eyebrow beat">Home tilt</div>
 
@@ -133,10 +151,11 @@ games), and B.Adair the fewest, 0.841 (0.817 to 0.864, 362 games).
 The same comparison asks whether an official calls a larger share of fouls
 on the home team than the crewmates in the same games. Officials differ by
 1.3 percentage points (sd), and the tilt carries over only weakly from one
-season to the next (r = 0.29, 0.21 to 0.36). The intervals of 13 officials
-exclude zero, all of them among the 89 with 100 or more games; if no
-official had a tilt, about 4 of the 89 would exclude zero by chance. The
-largest are +3.5 points (+2.3 to +4.7) and -4.1 (-5.3 to -3.0).
+season to the next (r = 0.29, 0.15 to 0.41). Among the 89 officials with
+100 or more games, 21 have an unshrunk interval that excludes zero, where
+about 4 would by chance if no official had a tilt. After shrinkage toward
+zero, 13 intervals still exclude it. The largest are +3.5 points (+2.3 to
++4.7) and -4.1 (-5.3 to -3.0).
 
 {{fig:fig5_ref_home_py|Every official with 100 or more crew games: the home team's share of the official's fouls minus the crewmates', shrunk, with 95% intervals. Names are not shown.}}
 

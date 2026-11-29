@@ -214,7 +214,8 @@ summ <- bind_rows(lapply(names(YEARS), function(lg) {
   out <- tibble(league = lg, pairs = nrow(p))
   for (x in list(c("committed_z", "c1", "committed"), c("drawn_z", "d1", "drawn"),
                  c("net_z", "n1", "net"))) {
-    r <- cor(p[[x[1]]], p[[x[2]]]); ci <- fisher(r, nrow(p))
+    r <- cor(p[[x[1]]], p[[x[2]]])
+    ci <- cluster_boot_cor(p[[x[1]]], p[[x[2]]], as.character(p$team))
     out[[paste0(x[3], "_r")]] <- r
     out[[paste0(x[3], "_lo")]] <- ci[1]
     out[[paste0(x[3], "_hi")]] <- ci[2]
@@ -323,12 +324,30 @@ summarize_units <- function(keys) {
       center <- 1
     }
     eb <- eb_shrink(u$raw, u$var, center)
-    u <- u |> mutate(shrunk = eb$shrunk, lo = eb$lo, hi = eb$hi, measure = m)
+    u <- u |> mutate(shrunk = eb$shrunk, lo = eb$lo, hi = eb$hi, measure = m, share = raw,
+                     raw_lo = raw - Z * sqrt(var), raw_hi = raw + Z * sqrt(var))
+    excl <- sum(u$lo > center | u$hi < center)
+    excl_raw <- sum(u$raw_lo > center | u$raw_hi < center)
+    if (m == "home_tilt") {
+      u <- u |> mutate(crewmates = NA_real_, share = NA_real_)
+      spread <- sqrt(eb$tau2)
+    } else {
+      # Publish against the mean of the two crewmates (review finding FS-1);
+      # raw is undefined when the crewmates made none of the unit's calls,
+      # and unshrunk intervals are kept for home tilt only.
+      u <- u |>
+        mutate(across(c(shrunk, lo, hi), to_crewmates),
+               raw = if_else(observed < 3 * expected, to_crewmates(raw), NA_real_),
+               raw_lo = NA_real_, raw_hi = NA_real_,
+               crewmates = (3 * expected - observed) / 2)
+      spread <- SPREAD_SCALE * sqrt(eb$tau2)
+    }
     summ[[length(summ) + 1]] <- tibble(grain = grain, measure = m, units = nrow(u), phi = phi,
-                                       tau2 = eb$tau2,
-                                       excluding = sum(u$lo > center | u$hi < center))
+                                       tau2 = eb$tau2, spread_sd = spread,
+                                       excluding = excl, excluding_raw = excl_raw)
     units[[length(units) + 1]] <- u |>
-      select(all_of(c(keys, "official")), measure, games, observed, expected, raw, shrunk, lo, hi)
+      select(all_of(c(keys, "official")), measure, games, observed, expected, crewmates,
+             share, raw, shrunk, lo, hi, raw_lo, raw_hi)
   }
   list(units = bind_rows(units), summ = bind_rows(summ))
 }
@@ -347,7 +366,8 @@ write_csv(s_units |> filter(measure == "home_tilt") |> arrange(year, official),
 write_csv(c_units |> filter(measure == "home_tilt") |> arrange(official),
           file.path("data", "ref_home_tilt_careers_named_r.csv"), na = "")
 
-a <- s_units |> filter(games >= MIN_PAIR_GAMES)
+# Persistence on the unshrunk share for rates, the tilt itself for home tilt.
+a <- s_units |> filter(games >= MIN_PAIR_GAMES) |> mutate(raw = coalesce(share, raw))
 pr <- a |> inner_join(a |> transmute(official, measure, year = year - 1, raw1 = raw),
                       by = c("official", "measure", "year"))
 ssum <- s$summ
@@ -355,7 +375,7 @@ ssum$pairs <- NA_integer_; ssum$persist_r <- NA_real_
 ssum$persist_lo <- NA_real_; ssum$persist_hi <- NA_real_
 for (i in seq_len(nrow(ssum))) {
   p <- pr |> filter(measure == ssum$measure[i])
-  r <- cor(p$raw, p$raw1); ci <- fisher(r, nrow(p))
+  r <- cor(p$raw, p$raw1); ci <- cluster_boot_cor(p$raw, p$raw1, p$official)
   ssum$pairs[i] <- nrow(p); ssum$persist_r[i] <- r
   ssum$persist_lo[i] <- ci[1]; ssum$persist_hi[i] <- ci[2]
 }
@@ -371,13 +391,18 @@ for (m in names(REF_MEASURES)) {
     o <- if (side == "highest") order(-d$shrunk, d$official, method = "radix")
          else order(d$shrunk, d$official, method = "radix")
     lead[[length(lead) + 1]] <- d[head(o, N_LEAD), ] |>
-      mutate(side = side, rank = row_number()) |>
-      select(measure, side, rank, official, games, observed, expected, raw, shrunk, lo, hi)
+      mutate(side = side, rank = row_number(), mate_pg = crewmates / games,
+             extra_pg = (shrunk - 1) * mate_pg, extra_lo = (lo - 1) * mate_pg,
+             extra_hi = (hi - 1) * mate_pg) |>
+      select(measure, side, rank, official, games, observed, expected, crewmates, raw, shrunk,
+             lo, hi, mate_pg, extra_pg, extra_lo, extra_hi)
   }
 }
 write_csv(bind_rows(lead), file.path(OUT, "ref_leaders_r.csv"), na = "")
 d <- big |> filter(measure == "home_tilt")
 d <- d[order(d$shrunk, d$official, method = "radix"), ] |>
-  mutate(rank = row_number()) |> select(rank, raw, shrunk, lo, hi)
+  mutate(rank = row_number(), excludes = as.integer(lo > 0 | hi < 0),
+         excludes_raw = as.integer(raw_lo > 0 | raw_hi < 0)) |>
+  select(rank, raw, shrunk, lo, hi, raw_lo, raw_hi, excludes, excludes_raw)
 write_csv(d, file.path(OUT, "ref_home_tilt_r.csv"), na = "")
 message("done")

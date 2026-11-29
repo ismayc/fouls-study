@@ -86,6 +86,28 @@ def part1(top: pl.DataFrame, fam: pl.DataFrame) -> list[str]:
                         & (pl.col("family") == "Shooting")).sort("year")
         L.append(f"Shooting fouls were {pct(sh['share_class'][0])} of {name} fouls in "
                  f"{sh['season'][0]} and {pct(sh['share_class'][-1])} in {sh['season'][-1]}.")
+        # Share against count (review finding FS-5): a share can rise because
+        # other fouls fell. The clause depends on the data.
+        pg0, pg1 = sh["per_game"][0], sh["per_game"][-1]
+        s0, s1 = sh["share_class"][0], sh["share_class"][-1]
+        g_pg, g_sh = pg1 / pg0 - 1, s1 / s0 - 1
+        why = (", so most of the rise in share came from fewer fouls of other kinds"
+               if abs(g_pg) < g_sh / 2 else "")
+        L.append(f"Per game, shooting fouls went from {pg0:.2f} to {pg1:.2f} ({100 * g_pg:+.0f}%), "
+                 f"while their share rose by {100 * g_sh:.0f}%{why}.")
+        j = sh.with_columns(prev=pl.col("share_class").shift(1)).with_columns(
+            jump=pl.col("share_class") - pl.col("prev")).sort("jump", descending=True,
+                                                                nulls_last=True).row(0, named=True)
+        two = (fam.filter((pl.col("league") == lg) & (pl.col("class") == "foul")
+                          & pl.col("year").is_in([j["year"] - 1, j["year"]]))
+                  .pivot(on="year", index="family", values="share_class")
+                  .fill_null(0.0))
+        two = two.with_columns(fall=pl.col(str(j["year"])) - pl.col(str(j["year"] - 1))).sort("fall")
+        f0 = two.row(0, named=True)
+        L.append(f"The largest one-season rise in the shooting share was {pct(j['prev'])} to "
+                 f"{pct(j['share_class'])} in {j['season']}; in that season the {f0['family']} "
+                 f"share fell the most, from {pct(f0[str(j['year'] - 1)])} to "
+                 f"{pct(f0[str(j['year'])])}.")
         L.append("")
     return L
 
@@ -112,7 +134,21 @@ def part2(ts: pl.DataFrame, summ: pl.DataFrame) -> list[str]:
                  f"within-season z-score carries over: r = {s['committed_r']:.2f} for fouls committed "
                  f"(95% interval {s['committed_lo']:.2f} to {s['committed_hi']:.2f}), "
                  f"{s['drawn_r']:.2f} for fouls drawn ({s['drawn_lo']:.2f} to {s['drawn_hi']:.2f}), "
-                 f"and {s['net_r']:.2f} for net ({s['net_lo']:.2f} to {s['net_hi']:.2f}).")
+                 f"and {s['net_r']:.2f} for net ({s['net_lo']:.2f} to {s['net_hi']:.2f}). The "
+                 f"intervals resample teams, since a team's consecutive pairs overlap.")
+        # Per game against per possession (review finding FS-5).
+        p = (ts.filter((pl.col("league") == lg) & pl.col("committed_p100").is_not_null())
+               .group_by("year", "season").agg(pl.col("committed_p100").mean(),
+                                               pl.col("committed_pg").mean()).sort("year"))
+        a, b = p.row(0, named=True), p.row(-1, named=True)
+        pace = (b["committed_p100"] < a["committed_p100"]
+                and b["committed_p100"] / a["committed_p100"] < b["committed_pg"] / a["committed_pg"])
+        L.append(f"Per 100 possessions, over the seasons the pbpstats archive covers, the average "
+                 f"{name} team committed {a['committed_p100']:.1f} fouls in {a['season']} and "
+                 f"{b['committed_p100']:.1f} in {b['season']}, against {a['committed_pg']:.1f} and "
+                 f"{b['committed_pg']:.1f} per game"
+                 + ("; games had more possessions, so the fall per possession is larger."
+                    if pace else "."))
         L.append("")
     return L
 
@@ -160,38 +196,52 @@ def part3(rv: pl.DataFrame, car: pl.DataFrame, rs: pl.DataFrame, lead: pl.DataFr
     L.append("")
     s = rs.filter(pl.col("grain") == "career")
     ss = rs.filter(pl.col("grain") == "season")
-    L.append(f"How much officials differ ({span} pooled), with how well one season predicts "
-             f"the next (officials with 20 or more games in both):")
+    L.append(f"How much officials differ ({span} pooled), each official's fouls against the "
+             f"mean of the two crewmates in the same games, with how well one season predicts "
+             f"the next (officials with 20 or more games in both; intervals resample officials, "
+             f"since an official's consecutive pairs overlap):")
     L.append("")
-    L.append("| Calls | Spread between officials (sd) | Year-to-year r | 95% interval |")
+    L.append("| Calls | Spread between officials, against crewmates (sd) | Year-to-year r | "
+             "95% interval |")
     L.append("|---|---|---|---|")
     for m, lab in MEASURE_LABEL.items():
         k = s.filter(pl.col("measure") == m).row(0, named=True)
         y = ss.filter(pl.col("measure") == m).row(0, named=True)
-        L.append(f"| {lab} | {100 * k['tau2'] ** 0.5:.1f}% | {y['persist_r']:.2f} | "
+        L.append(f"| {lab} | {100 * k['spread_sd']:.1f}% | {y['persist_r']:.2f} | "
                  f"{y['persist_lo']:.2f} to {y['persist_hi']:.2f} |")
     L.append("")
     lt = lead.filter(pl.col("measure") == "total")
     hi, lo = lt.filter(pl.col("side") == "highest").row(0, named=True), \
         lt.filter(pl.col("side") == "lowest").row(0, named=True)
+
+    def per_game(r: dict) -> str:
+        word = "more" if r["extra_pg"] > 0 else "fewer"
+        a, b = sorted([abs(r["extra_lo"]), abs(r["extra_hi"])])
+        return (f"about {abs(r['extra_pg']):.1f} {word} fouls a game than the crewmates' "
+                f"average of {r['mate_pg']:.1f} ({a:.1f} to {b:.1f})")
     L.append(f"Among officials with {REF_MIN_GAMES} or more crew games, {hi['official']} called "
-             f"the most fouls relative to crewmates: {hi['shrunk']:.3f} times the crewmate average "
-             f"(95% interval {hi['lo']:.3f} to {hi['hi']:.3f}, {hi['games']} games). "
-             f"{lo['official']} called the fewest: {lo['shrunk']:.3f} ({lo['lo']:.3f} to "
-             f"{lo['hi']:.3f}, {lo['games']} games).")
+             f"the most fouls relative to crewmates: {hi['shrunk']:.3f} times the average of the "
+             f"two crewmates in the same games (95% interval {hi['lo']:.3f} to {hi['hi']:.3f}, "
+             f"{hi['games']} games), {per_game(hi)}. {lo['official']} called the fewest: "
+             f"{lo['shrunk']:.3f} ({lo['lo']:.3f} to {lo['hi']:.3f}, {lo['games']} games), "
+             f"{per_game(lo)}. These compare officials within the same games; they do not say "
+             f"how many fouls a whole game has when an official works it.")
     L.append("")
     hk = s.filter(pl.col("measure") == "home_tilt").row(0, named=True)
     hy = ss.filter(pl.col("measure") == "home_tilt").row(0, named=True)
     excl = tilt.filter((pl.col("lo") > 0) | (pl.col("hi") < 0))
+    excl_raw = tilt.filter((pl.col("raw_lo") > 0) | (pl.col("raw_hi") < 0))
     top, bot = tilt.row(tilt.height - 1, named=True), tilt.row(0, named=True)
     L.append(f"**Home tilt.** The home team's share of an official's fouls, minus the home "
              f"share of the crewmates' fouls in the same games: above zero, the official calls "
              f"a larger share of fouls on the home team than the crewmates do. Officials differ "
-             f"by {hk['tau2'] ** 0.5:.1f} percentage points (sd), and the tilt carries over from "
+             f"by {hk['spread_sd']:.1f} percentage points (sd), and the tilt carries over from "
              f"one season to the next (r = {hy['persist_r']:.2f}, {hy['persist_lo']:.2f} to "
-             f"{hy['persist_hi']:.2f}). {excl.height} of {tilt.height} officials with "
-             f"{REF_MIN_GAMES} or more games have an interval that excludes zero; if no official "
-             f"had a tilt, about {0.05 * tilt.height:.0f} would by chance. The largest are "
+             f"{hy['persist_hi']:.2f}). Before shrinkage, {excl_raw.height} of {tilt.height} "
+             f"officials with {REF_MIN_GAMES} or more games have an interval that excludes zero; "
+             f"if no official had a tilt, about {0.05 * tilt.height:.0f} would by chance. After "
+             f"shrinkage, {excl.height} do (shrinkage pulls intervals toward zero, so a chance "
+             f"exclusion is rarer than one in 20). The largest are "
              f"{top['shrunk']:+.1f} points ({top['lo']:+.1f} to {top['hi']:+.1f}) and "
              f"{bot['shrunk']:+.1f} ({bot['lo']:+.1f} to {bot['hi']:+.1f}). Home tilt is "
              f"published without officials' names (`output/ref_home_tilt.csv`): it is relative "

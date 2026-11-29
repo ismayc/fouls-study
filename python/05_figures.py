@@ -57,42 +57,30 @@ def fig_mix(fam: pl.DataFrame, league: str) -> go.Figure:
                               .otherwise(pl.lit("Other")))
     s = d.group_by("year", "season", "group").agg(share=pl.col("share_class").sum()).sort("year")
     f = go.Figure()
+    last_year = s["year"].max()
     for name, color in zip([*MAIN, "Other"], [*SERIES, GREY]):
         r = s.filter(pl.col("group") == name)
+        # No end labels on the plot: at phone width they land on the lines or
+        # on each other. The last season's value goes in the legend instead.
+        end_share = r.filter(pl.col("year") == last_year)["share"][0] * 100
         # x is the season's start year; ticks show the season label, because
         # plotly reads "1996-97" as a date and "1997" text as one category.
         f.add_trace(go.Scatter(
-            x=r["year"], y=r["share"] * 100, mode="lines+markers", name=name,
+            x=r["year"], y=r["share"] * 100, mode="lines+markers",
+            name=f"{name} (latest {end_share:.1f}%)",
             line=dict(color=color, width=2), marker=dict(size=8, color=color),
             text=r["season"],
             hovertemplate="%{text}: %{y:.1f}% of fouls<extra>" + name + "</extra>"))
-    # End labels: the last season's values, spread apart where they would touch.
-    end = s.filter(pl.col("year") == s["year"].max()).sort("share")
-    ys = spread((end["share"] * 100).to_list(), LABEL_GAP)
-    for (name, share), y in zip(end.select("group", "share").iter_rows(), ys):
-        note(f, s["year"].max(), y, f"{name} {share * 100:.1f}%", xanchor="left", xshift=10)
     lab = s.select("year", "season").unique().sort("year")
     ticks = lab.filter((pl.col("year") - lab["year"].min()) % 4 == 0)
     f.update_layout(**base_layout(
         f"Share of {LEAGUES[league]} fouls by kind, {lab['season'][0]} to {lab['season'][-1]}",
         "Season", "Share of all fouls (%)", height=500))
-    f.update_layout(margin=dict(l=70, r=130, t=60, b=110), legend=dict(orientation="h", y=-0.3))
+    f.update_layout(margin=dict(l=70, r=30, t=60, b=110), legend=dict(orientation="h", y=-0.3))
     f.update_xaxes(tickmode="array", tickvals=ticks["year"].to_list(),
                    ticktext=ticks["season"].to_list(), tickangle=-45)
     f.update_yaxes(rangemode="tozero")
     return f
-
-
-LABEL_GAP = 2.6  # percentage points between stacked end labels
-
-
-def spread(ys: list[float], gap: float) -> list[float]:
-    """Label positions for values sorted ascending: each at least gap above
-    the one below, moved up only as far as needed."""
-    out = []
-    for y in ys:
-        out.append(max(y, out[-1] + gap) if out else y)
-    return out
 
 
 def fig_teams(ts: pl.DataFrame) -> go.Figure:
@@ -134,7 +122,7 @@ REF_MIN_GAMES = 100  # as python/07_referees.py MIN_LEADER_GAMES
 def fig_refs(d: pl.DataFrame, center: float, title: str, xtitle: str, fmt: str) -> go.Figure:
     """Every official in d (one row each: shrunk, lo, hi, raw, and, when
     named, official and games): shrunk value and 95% interval, sorted. With
-    names, the three highest and lowest are labeled; without (home tilt,
+    names, the three highest and lowest are marked in their own colors; without (home tilt,
     decision 19), no official is named in labels or hover text."""
     named = "official" in d.columns
     d = d.sort("shrunk", *(["official"] if named else []))
@@ -163,29 +151,23 @@ def fig_refs(d: pl.DataFrame, center: float, title: str, xtitle: str, fmt: str) 
         span = max(d["hi"].max() - center, center - d["lo"].min()) * 1.15
         f.update_xaxes(range=[center - span, center + span])
         return f
-    # The three highest and lowest sit on adjacent rows, so their labels go in
-    # a column spaced STEP rows apart, beside the intervals, with a leader line.
-    step = max(d.height // 14, 3)
-    ends = {"top": list(range(d.height - 1, d.height - 4, -1)), "bottom": list(range(3))}
-    for side, idx in ends.items():
-        top = side == "top"
-        col = (max(d["hi"][i] for i in idx) if top else min(d["lo"][i] for i in idx))
-        for k, i in enumerate(idx):
+    # The three highest (orange) and lowest (green) are marked, not labeled:
+    # they sit on adjacent rows, and at phone width any label column lands on
+    # the intervals or the rank ticks. Each gets its own trace, so the legend
+    # names it from the data; the hover text names every official.
+    for idx, color in ((list(range(d.height - 1, d.height - 4, -1)), SERIES[1]),
+                       (list(range(3)), SERIES[2])):
+        for i in idx:
             r = d.row(i, named=True)
-            ly = rank[i] - (k + 1) * step if top else rank[i] + (k + 1) * step
-            # The leader is a line trace, not an annotation arrow: the
-            # family page engine (famplot) draws traces but not arrows.
-            f.add_trace(go.Scatter(x=[r["shrunk"], col], y=[rank[i], ly], mode="lines",
-                                   line=dict(color=GREY, width=1), hoverinfo="skip",
-                                   showlegend=False))
-            f.add_annotation(
-                x=col, y=ly, xref="x", yref="y", text=f"{r['official']} {r['shrunk']:{fmt}}",
-                xanchor="left" if top else "right", xshift=4 if top else -4, showarrow=False,
-                font=dict(size=12, color="#333"))
+            f.add_trace(go.Scatter(
+                x=[r["shrunk"]], y=[rank[i]], mode="markers", name=r["official"],
+                marker=dict(size=10, color=color),
+                customdata=[[r["raw"], r["lo"], r["hi"], r["games"]]], text=[r["official"]],
+                hovertemplate=("%{text}: " + hover + ", %{customdata[3]} games") + "<extra></extra>"))
     f.update_layout(**base_layout(title, xtitle, "Officials, sorted", height=640))
     f.update_layout(margin=dict(l=70, r=40, t=60, b=60))
     f.update_yaxes(showticklabels=False)
-    span = max(d["hi"].max() - center, center - d["lo"].min()) * 1.35
+    span = max(d["hi"].max() - center, center - d["lo"].min()) * 1.15
     f.update_xaxes(range=[center - span, center + span])
     return f
 

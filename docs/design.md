@@ -104,6 +104,29 @@ Made by Chester Ismay on November 11, 2026:
     privately). Chosen with: the old repo renamed to `fouls-study-private`
     so the public repo keeps the family name, and the flip to public on
     the release day.
+21. **Referee ratios are published against the two crewmates' mean**
+    (November 28, 2026, outside review finding FS-1). The model still works
+    on the one-third share O / (C / 3), whose crew total C includes the
+    official, but the share is not a ratio to the crewmates: it pulls every
+    value toward 1 by about a third. Each published ratio, shrunk value,
+    and interval endpoint is mapped by `lib.to_crewmates` (2s / (3 - s),
+    monotone, 1 to 1), so the raw value is exactly O over the crewmates'
+    mean; spreads are scaled by its slope at 1 (1.5, delta method).
+    Chosen over relabeling the share ("share of the crew's calls against an
+    equal third"), because the text promised a crewmate comparison.
+    Rankings and exclusion counts do not change. Year-to-year correlations
+    use the share, which stays finite when a season's crewmates call none
+    of a rare foul.
+22. **Year-to-year correlations carry cluster-bootstrap intervals**
+    (November 28, 2026, review finding FS-6), resampling teams or
+    officials, since one team's or official's consecutive pairs overlap.
+    The intervals are wider than the Fisher intervals they replace.
+23. **The home-tilt chance benchmark is stated on unshrunk intervals**
+    (November 28, 2026, review finding FS-2). About 5% of unshrunk
+    intervals exclude zero by chance; shrunk intervals do so far less
+    often (a simulation of the null through the study's own procedure gave
+    a mean of about 0.01 of 89), so the old "13 of 89 against about 4" mixed
+    two scales.
 
 ## Data checks
 

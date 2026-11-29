@@ -92,3 +92,23 @@ test_that("eb shrink", {
   expect_equal(eb$shrunk[1], 1 + b * 0.5, tolerance = 1e-12)
   expect_equal(eb$hi[1] - eb$shrunk[1], Z * sqrt(b * 0.01), tolerance = 1e-12)
 })
+
+test_that("to crewmates", {
+  # 12 calls beside crewmates with 8 and 10: share 12 / 10, crewmate ratio 12 / 9.
+  expect_equal(to_crewmates(12 / 10), 12 / 9, tolerance = 1e-12)
+  expect_equal(to_crewmates(1), 1)
+  h <- 1e-6
+  expect_equal((to_crewmates(1 + h) - to_crewmates(1 - h)) / (2 * h), SPREAD_SCALE,
+               tolerance = 1e-6)
+})
+
+test_that("cluster bootstrap correlation", {
+  ci <- cluster_boot_cor(1:6, 2 * (1:6), c("a", "a", "b", "b", "c", "c"), draws = 50)
+  expect_equal(ci, c(1, 1))
+  x <- c(0.1, 0.5, 0.2, 0.9, 0.4, 0.7, 0.3, 0.8)
+  y <- c(0.2, 0.4, 0.1, 0.8, 0.6, 0.5, 0.2, 0.9)
+  cl <- rep(c("a", "b", "c", "d"), each = 2)
+  a <- cluster_boot_cor(x, y, cl, draws = 200)
+  expect_identical(a, cluster_boot_cor(x, y, cl, draws = 200))
+  expect_true(a[1] <= cor(x, y) && cor(x, y) <= a[2])
+})

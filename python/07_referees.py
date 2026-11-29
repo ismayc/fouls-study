@@ -9,10 +9,19 @@ in-scope fouls in crew games are counted and left out of every comparison.
 
 Rate measures (lib.REF_MEASURES): in crew game g, with C the crew's calls of
 the measure, each official's expected count is C / 3. Over a unit (an
-official's season or career), O is the official's calls, E the sum of C / 3,
-and raw = O / E (1 is the crewmate average). Sampling variance phi (2/3) / E,
-where phi is the Pearson dispersion of per-game counts around C / 3 (each
-term has expectation 1 under equal shares). Home tilt: in each crew game, h
+official's season or career), O is the official's calls and E the sum of
+C / 3. The model works on the one-third share s = O / E: sampling variance
+phi (2/3) / E, where phi is the Pearson dispersion of per-game counts around
+C / 3 (each term has expectation 1 under equal shares), shrunk by
+lib.eb_shrink toward 1. Because C includes the official's own calls, s is
+not the ratio to the crewmates: the published raw, shrunk, lo, and hi are
+mapped by lib.to_crewmates to the official's calls over the mean of the two
+crewmates' calls, crewmates = (3 E - O) / 2, so raw = O / crewmates exactly
+(null when crewmates = 0) (review finding FS-1, November 28, 2026). tau2
+stays on the share scale; spread_sd is the published sd, lib.SPREAD_SCALE
+sqrt(tau2) for rates (delta method at 1), sqrt(tau2) for home tilt.
+excluding_raw counts unshrunk 95% intervals, raw +- Z sqrt(var), that
+exclude the center; for home tilt they are published as raw_lo, raw_hi. Home tilt: in each crew game, h
 is the home team's share of the two crewmates' fouls; expected home fouls
 are N h for an official with N fouls in the game; raw = 100 (observed -
 expected) / N in percentage points, variance phi_h 100^2 sum N h (1 - h) /
@@ -37,20 +46,33 @@ Writes (committed):
   output/ref_naming.csv      per family in REF_FAMILIES: rows and the share
                              that name an official, all seasons pooled
   output/ref_seasons.csv     official-season by measure: games, observed,
-                             expected, raw, shrunk, lo, hi
+                             expected (one-third share), crewmates (mean of
+                             the two crewmates' calls), share (O / E, the
+                             model scale; null for home tilt), raw, shrunk,
+                             lo, hi, raw_lo, raw_hi (home tilt only)
   output/ref_careers.csv     the same, 2015-16 to 2025-26 pooled
   output/ref_summary.csv     per grain and measure: units, phi, tau2,
-                             excluding (shrunk intervals that exclude the
-                             center); for seasons, the year-to-year
-                             correlation of raw values (officials with 20 or
-                             more games in both seasons) with a Fisher 95%
-                             interval
+                             spread_sd, excluding (shrunk intervals that
+                             exclude the center), excluding_raw (unshrunk
+                             intervals that do); for seasons, the
+                             year-to-year correlation of unshrunk values,
+                             the share for rates (officials with 20 or more
+                             games in both seasons) with a 95% official-cluster bootstrap
+                             interval (lib.cluster_boot_cor; review finding
+                             FS-6)
   output/ref_leaders.csv     per rate measure, the 10 highest and lowest
                              career shrunk values among officials with 100
-                             or more crew games
+                             or more crew games, with mate_pg (the
+                             crewmates' mean calls per game) and extra_pg,
+                             extra_lo, extra_hi ((shrunk, lo, hi) - 1 times
+                             mate_pg: the official's calls per game beyond
+                             the crewmates' mean; review finding FS-4)
   output/ref_home_tilt.csv   career home tilt of every official with 100 or
                              more crew games, without names or game counts:
-                             rank (by shrunk value), raw, shrunk, lo, hi
+                             rank (by shrunk value), raw, shrunk, lo, hi,
+                             raw_lo, raw_hi, excludes and excludes_raw (1
+                             when the shrunk or the unshrunk interval
+                             excludes zero)
 ref_seasons and ref_careers carry the rate measures only. Named home tilt
 (seasons and careers) is written to data/ref_home_tilt_seasons_named.csv and
 data/ref_home_tilt_careers_named.csv, which stay local (decision 19).
@@ -62,7 +84,6 @@ NBA list, or an official-season reaches 2,000 calls.
 from __future__ import annotations
 
 import argparse
-import math
 import sys
 from pathlib import Path
 
@@ -171,12 +192,33 @@ def summarize(rt: pl.DataFrame, ht: pl.DataFrame, keys: list[str]) -> tuple[pl.D
         u = u.sort(*keys, "official")
         eb = lib.eb_shrink(u["raw"].to_list(), u["var"].to_list(), center)
         u = u.with_columns(shrunk=pl.Series(eb["shrunk"]), lo=pl.Series(eb["lo"]),
-                           hi=pl.Series(eb["hi"]), measure=pl.lit(m))
+                           hi=pl.Series(eb["hi"]), measure=pl.lit(m), share=pl.col("raw"),
+                           raw_lo=pl.col("raw") - lib.Z * pl.col("var").sqrt(),
+                           raw_hi=pl.col("raw") + lib.Z * pl.col("var").sqrt())
         excl = int(((u["lo"] > center) | (u["hi"] < center)).sum())
+        excl_raw = int(((u["raw_lo"] > center) | (u["raw_hi"] < center)).sum())
+        if m == "home_tilt":
+            u = u.with_columns(crewmates=pl.lit(None, pl.Float64), share=pl.lit(None, pl.Float64))
+            spread = eb["tau2"] ** 0.5
+        else:
+            # Publish against the two crewmates' mean (FS-1). The map is
+            # monotone below a share of 3, so the counts above hold on
+            # either scale. raw is undefined (null) when the crewmates made
+            # none of the unit's calls; unshrunk intervals are given for
+            # home tilt only (a normal interval on the share can pass 3).
+            u = u.with_columns(
+                *[lib.to_crewmates(pl.col(c)).alias(c) for c in ["shrunk", "lo", "hi"]],
+                raw=pl.when(pl.col("observed") < 3.0 * pl.col("expected"))
+                      .then(lib.to_crewmates(pl.col("raw"))),
+                raw_lo=pl.lit(None, pl.Float64), raw_hi=pl.lit(None, pl.Float64),
+                crewmates=(3.0 * pl.col("expected") - pl.col("observed")) / 2.0)
+            spread = lib.SPREAD_SCALE * eb["tau2"] ** 0.5
         summ.append({"grain": grain, "measure": m, "units": u.height, "phi": phi,
-                     "tau2": eb["tau2"], "excluding": excl})
+                     "tau2": eb["tau2"], "spread_sd": spread, "excluding": excl,
+                     "excluding_raw": excl_raw})
         rows.append(u.select(*keys, "official", "measure", pl.col("games").cast(pl.Int64),
-                             "observed", "expected", "raw", "shrunk", "lo", "hi"))
+                             "observed", "expected", "crewmates", "share", "raw", "shrunk", "lo",
+                             "hi", "raw_lo", "raw_hi"))
     return pl.concat(rows), summ
 
 
@@ -199,11 +241,6 @@ def crew_mismatch(c: pl.DataFrame, splits: pl.DataFrame) -> list[str]:
         if not all(any(n.endswith(" " + o.split(".", 1)[1]) for n in full) for o in offs):
             bad.append(g)
     return sorted(bad)
-
-
-def fisher(r: float, n: int) -> tuple[float, float]:
-    z, se = math.atanh(r), 1 / math.sqrt(n - 3)
-    return math.tanh(z - lib.Z * se), math.tanh(z + lib.Z * se)
 
 
 def build() -> dict[str, pl.DataFrame]:
@@ -254,14 +291,18 @@ def build() -> dict[str, pl.DataFrame]:
     c_units = c_units.with_columns(season=pl.lit(CAREER)).select(
         "season", *[c for c in c_units.columns if c != "season"])
 
-    # Persistence: the same official's raw value in consecutive seasons.
-    a = s_units.filter(pl.col("games") >= MIN_PAIR_GAMES)
-    b = a.select("official", "measure", year=pl.col("year") - 1, raw1="raw")
+    # Persistence: the same official's unshrunk value in consecutive seasons,
+    # on the one-third share for rates (finite even when a season's
+    # crewmates made none of a rare call) and on the tilt itself for home
+    # tilt. Intervals resample officials (lib.cluster_boot_cor).
+    a = (s_units.filter(pl.col("games") >= MIN_PAIR_GAMES)
+                .with_columns(v=pl.coalesce("share", "raw")))
+    b = a.select("official", "measure", year=pl.col("year") - 1, v1="v")
     pairs = a.join(b, on=["official", "measure", "year"], how="inner")
     for row in s_summ:
         p = pairs.filter(pl.col("measure") == row["measure"])
-        r = float(p.select(pl.corr("raw", "raw1")).item())
-        lo, hi = fisher(r, p.height)
+        r = float(p.select(pl.corr("v", "v1")).item())
+        lo, hi = lib.cluster_boot_cor(p["v"].to_list(), p["v1"].to_list(), p["official"].to_list())
         row.update(pairs=p.height, persist_r=r, persist_lo=lo, persist_hi=hi)
     for row in c_summ:
         row.update(pairs=None, persist_r=None, persist_lo=None, persist_hi=None)
@@ -274,14 +315,22 @@ def build() -> dict[str, pl.DataFrame]:
         d = big.filter(pl.col("measure") == m)
         for side, desc in [("highest", True), ("lowest", False)]:
             top = d.sort(["shrunk", "official"], descending=[desc, False]).head(N_LEAD)
+            mate = pl.col("crewmates") / pl.col("games")
             lead.append(top.with_columns(side=pl.lit(side),
-                                         rank=pl.int_range(1, pl.len() + 1).cast(pl.Int64))
+                                         rank=pl.int_range(1, pl.len() + 1).cast(pl.Int64),
+                                         mate_pg=mate, extra_pg=(pl.col("shrunk") - 1) * mate,
+                                         extra_lo=(pl.col("lo") - 1) * mate,
+                                         extra_hi=(pl.col("hi") - 1) * mate)
                            .select("measure", "side", "rank", "official", "games", "observed",
-                                   "expected", "raw", "shrunk", "lo", "hi"))
+                                   "expected", "crewmates", "raw", "shrunk", "lo", "hi",
+                                   "mate_pg", "extra_pg", "extra_lo", "extra_hi"))
     tilt = pl.col("measure") == "home_tilt"
     anon = (big.filter(tilt).sort("shrunk", "official")
                .with_columns(rank=pl.int_range(1, pl.len() + 1).cast(pl.Int64))
-               .select("rank", "raw", "shrunk", "lo", "hi"))
+               .with_columns(excludes=((pl.col("lo") > 0) | (pl.col("hi") < 0)).cast(pl.Int64),
+                             excludes_raw=((pl.col("raw_lo") > 0) | (pl.col("raw_hi") < 0)).cast(pl.Int64))
+               .select("rank", "raw", "shrunk", "lo", "hi", "raw_lo", "raw_hi", "excludes",
+                       "excludes_raw"))
     return {"ref_validation": pl.DataFrame(val), "ref_naming": naming,
             "ref_seasons": s_units.filter(~tilt).sort("year", "official", "measure"),
             "ref_careers": c_units.filter(~tilt).sort("official", "measure"),

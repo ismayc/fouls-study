@@ -118,3 +118,27 @@ def test_eb_shrink(lib):
     b = 0.24 / 0.25
     assert eb["shrunk"][0] == pytest.approx(1 + b * 0.5, abs=1e-12)
     assert eb["hi"][0] - eb["shrunk"][0] == pytest.approx(lib.Z * math.sqrt(b * 0.01), abs=1e-12)
+
+
+def test_to_crewmates(lib):
+    # 12 calls beside crewmates with 8 and 10: the crew made 30, so the
+    # one-third share is 12 / 10 and the ratio to the crewmates' mean is 12 / 9.
+    assert lib.to_crewmates(12 / 10) == pytest.approx(12 / 9, abs=1e-12)
+    assert lib.to_crewmates(1.0) == 1.0
+    h = 1e-6
+    assert (lib.to_crewmates(1 + h) - lib.to_crewmates(1 - h)) / (2 * h) == pytest.approx(
+        lib.SPREAD_SCALE, abs=1e-6)
+
+
+def test_cluster_boot_cor(lib):
+    # Exact linear pairs give r = 1 in every draw.
+    lo, hi = lib.cluster_boot_cor([1, 2, 3, 4, 5, 6], [2, 4, 6, 8, 10, 12], list("aabbcc"), draws=50)
+    assert lo == pytest.approx(1.0) and hi == pytest.approx(1.0)
+    # Same seed, same interval; the interval brackets the sample r.
+    x = [0.1, 0.5, 0.2, 0.9, 0.4, 0.7, 0.3, 0.8]
+    y = [0.2, 0.4, 0.1, 0.8, 0.6, 0.5, 0.2, 0.9]
+    cl = list("aabbccdd")
+    a = lib.cluster_boot_cor(x, y, cl, draws=200)
+    assert a == lib.cluster_boot_cor(x, y, cl, draws=200)
+    r = float(pl.DataFrame({"x": x, "y": y}).select(pl.corr("x", "y")).item())
+    assert a[0] <= r <= a[1]

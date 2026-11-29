@@ -111,10 +111,6 @@ net_interval <- function(drawn, committed, exposure) {
   cbind(est = est, lo = est - Z * se, hi = est + Z * se)
 }
 
-fisher <- function(r, n) {
-  z <- atanh(r); se <- 1 / sqrt(n - 3)
-  c(tanh(z - Z * se), tanh(z + Z * se))
-}
 
 # ---- Referees (part 3) ----
 REF_YEARS <- 2015:2025
@@ -177,4 +173,32 @@ eb_shrink <- function(est, var, center) {
   s <- center + b * (est - center)
   sd <- sqrt(b * var)
   list(tau2 = tau2, shrunk = s, lo = s - Z * sd, hi = s + Z * sd)
+}
+
+# Calls over a one-third share of the crew's calls (crew total includes the
+# official) -> calls over the mean of the two crewmates' calls: 2 s / (3 - s).
+# Monotone with 1 -> 1, so shrunk values and interval endpoints map too
+# (review finding FS-1, November 28, 2026).
+to_crewmates <- function(share_ratio) 2 * share_ratio / (3 - share_ratio)
+
+# Derivative of to_crewmates at 1: a share-scale sd is this much wider on the
+# crewmate scale (delta method).
+SPREAD_SCALE <- 1.5
+
+BOOT_DRAWS <- 4000
+BOOT_SEED <- 20261128
+
+# 95% percentile interval for cor(x, y), resampling clusters (a team or an
+# official) with replacement and weighting each pair by its cluster's draw
+# count. Same procedure as python/lib.py cluster_boot_cor; R's draws differ
+# from numpy's, so the endpoints reconcile within a stated tolerance.
+cluster_boot_cor <- function(x, y, cluster, draws = BOOT_DRAWS, seed = BOOT_SEED) {
+  ids <- match(cluster, sort(unique(cluster)))
+  k <- max(ids)
+  set.seed(seed)
+  r <- vapply(seq_len(draws), function(d) {
+    w <- tabulate(sample.int(k, k, replace = TRUE), nbins = k)[ids]
+    cov.wt(cbind(x, y), wt = w / sum(w), cor = TRUE)$cor[1, 2]
+  }, numeric(1))
+  unname(quantile(r, c(0.025, 0.975), type = 7))
 }

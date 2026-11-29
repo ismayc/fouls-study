@@ -29,13 +29,15 @@ Writes (committed):
   output/summary.csv        per league: year-to-year correlation of the same
                             team's committed_z, drawn_z, and net_z (is a
                             team's foul profile a lasting trait?), with a
-                            Fisher 95% interval
+                            95% interval from a team-cluster bootstrap
+                            (lib.cluster_boot_cor: a team's consecutive
+                            pairs overlap, so pairs are not independent;
+                            review finding FS-6, November 28, 2026)
 --check recomputes everything and fails on any difference.
 """
 from __future__ import annotations
 
 import argparse
-import math
 import sys
 from pathlib import Path
 
@@ -167,16 +169,11 @@ def build() -> dict[str, pl.DataFrame]:
                            ("net_z", "n1", "net")]:
             r = float(p.select(pl.corr(a, b)).item())
             row[f"{name}_r"] = r
-            row[f"{name}_lo"], row[f"{name}_hi"] = fisher(r, p.height)
+            row[f"{name}_lo"], row[f"{name}_hi"] = lib.cluster_boot_cor(
+                p[a].to_list(), p[b].to_list(), p["team"].cast(pl.Utf8).to_list())
         rows.append(row)
     summary = pl.DataFrame(rows)
     return {"team_seasons": ts, "team_families": tf, "team_leaders": leaders, "summary": summary}
-
-
-def fisher(r: float, n: int) -> tuple[float, float]:
-    """95% interval for a Pearson correlation by Fisher's z transform."""
-    z, se = math.atanh(r), 1 / math.sqrt(n - 3)
-    return math.tanh(z - lib.Z * se), math.tanh(z + lib.Z * se)
 
 
 def main() -> int:

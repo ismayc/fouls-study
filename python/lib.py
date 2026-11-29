@@ -203,6 +203,48 @@ def eb_shrink(est: list[float], var: list[float], center: float) -> dict:
     return {"tau2": tau2, "shrunk": shrunk, "lo": lo, "hi": hi}
 
 
+def to_crewmates(share_ratio: float) -> float:
+    """An official's calls over a one-third share of the crew's calls (s =
+    O / (C / 3), the crew total C including the official) -> the official's
+    calls over the mean of the two crewmates' calls, (C - O) / 2. With
+    O = s C / 3 this is 2 s / (3 - s). Monotone, and 1 maps to 1, so a
+    shrunk value or an interval endpoint maps the same way (decided November
+    28, 2026, review finding FS-1)."""
+    return 2.0 * share_ratio / (3.0 - share_ratio)
+
+
+# The derivative of to_crewmates at 1: a spread (sd) on the one-third share
+# scale is SPREAD_SCALE times as wide on the crewmate scale (delta method).
+SPREAD_SCALE = 1.5
+
+BOOT_DRAWS = 4000
+BOOT_SEED = 20261128
+
+
+def cluster_boot_cor(x: list[float], y: list[float], cluster: list[str],
+                     draws: int = BOOT_DRAWS, seed: int = BOOT_SEED) -> tuple[float, float]:
+    """95% percentile interval for the Pearson correlation of paired (x, y)
+    rows, resampling clusters (a team or an official, whose consecutive-season
+    pairs overlap) with replacement: each draw takes as many clusters as
+    there are, keeps every pair of each drawn cluster, and weights it by the
+    number of times its cluster was drawn. Draws do not match R's draw for
+    draw; R/functions.R cluster_boot_cor is the same procedure."""
+    import numpy as np
+    x, y = np.asarray(x, float), np.asarray(y, float)
+    keys, idx = np.unique(np.asarray(cluster), return_inverse=True)
+    k = len(keys)
+    rng = np.random.default_rng(seed)
+    out = np.empty(draws)
+    for d in range(draws):
+        w = np.bincount(rng.integers(0, k, k), minlength=k)[idx].astype(float)
+        sw = w.sum()
+        mx, my = (w * x).sum() / sw, (w * y).sum() / sw
+        dx, dy = x - mx, y - my
+        out[d] = (w * dx * dy).sum() / math.sqrt((w * dx * dx).sum() * (w * dy * dy).sum())
+    lo, hi = np.quantile(out, [0.025, 0.975])
+    return float(lo), float(hi)
+
+
 def classify(ev: pl.DataFrame) -> pl.DataFrame:
     """Candidate rows (any actionType) -> rows with kind (foul, violation,
     turnover, or null when the row is not a call), family, pf (the foul

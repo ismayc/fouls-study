@@ -7,6 +7,12 @@ every text and integer cell; a missing value must be missing in both (an
 empty text cell counts as missing: polars writes a blank subType as "",
 readr as an empty field).
 Exit status 1 on any difference.
+
+The one exception is the cluster-bootstrap interval endpoints of the
+year-to-year correlations (BOOT_COLS): numpy and R draw different random
+numbers, so those endpoints agree within BOOT_TOL, not 1e-9 (4,000 draws;
+the largest gap seen on November 28, 2026 was 0.0054). The correlations
+themselves still agree within 1e-9.
 """
 from __future__ import annotations
 
@@ -18,6 +24,11 @@ import polars as pl
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "output"
 TOL = 1e-9
+BOOT_TOL = 0.01
+BOOT_COLS = {
+    "summary": [f"{m}_{e}" for m in ("committed", "drawn", "net") for e in ("lo", "hi")],
+    "ref_summary": ["persist_lo", "persist_hi"],
+}
 
 PAIRS = {
     "validation": ["league", "year"],
@@ -67,7 +78,8 @@ def compare(name: str, keys: list[str], d: Path = OUT) -> list[str]:
             continue
         if a.dtype.is_float() or b.dtype.is_float():
             d = (a.cast(pl.Float64) - b.cast(pl.Float64)).abs().max()
-            if d is not None and d > TOL:
+            tol = BOOT_TOL if c in BOOT_COLS.get(name, []) else TOL
+            if d is not None and d > tol:
                 fails.append(f"{name}.{c}: max difference {d:.3g}")
         elif not (a.cast(pl.Utf8) == b.cast(pl.Utf8)).fill_null(True).all():
             fails.append(f"{name}.{c}: values differ")
@@ -85,7 +97,9 @@ def main() -> int:
     for f in fails:
         print("FAIL", f)
     print("RECONCILE", "FAILED" if fails else
-          f"PASSED: {len(PAIRS)} published and {len(LOCAL_PAIRS)} local tables, {cells:,} cells")
+          f"PASSED: {len(PAIRS)} published and {len(LOCAL_PAIRS)} local tables, {cells:,} cells "
+          f"(within {TOL:g}; {sum(map(len, BOOT_COLS.values()))} bootstrap endpoint columns "
+          f"within {BOOT_TOL:g})")
     return 1 if fails else 0
 
 

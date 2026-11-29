@@ -33,12 +33,21 @@ licenses: `DATA_SOURCES.md`. Family page: https://ismayc.github.io/fouls-study/
 - **Uncertainty:** per-game rates carry exact 95% Poisson intervals; a team's
   net (drawn minus committed per game) carries a normal 95% interval that
   treats the two counts as independent Poisson counts; year-to-year
-  correlations carry Fisher intervals.
+  correlations carry percentile intervals from a cluster bootstrap that
+  resamples teams or officials, since one team's or official's consecutive
+  pairs overlap. Python and R draw different random numbers, so the
+  correlations agree exactly and the bootstrap interval endpoints agree
+  within a stated tolerance (`BOOT_TOL` in `python/04_reconcile.py`).
 - **Referees (part 3):** the calling official is the name at the end of an
   NBA foul description (2015-16 on). A game's crew is the three officials its
   fouls name. In each game, each official's expected share of the crew's
-  calls is one third; an official's ratio is their calls over that
-  expectation, summed over their games. Ratios are shrunk toward 1 by
+  calls is one third; the model works on an official's calls over that
+  expectation, summed over their games. Because the crew total includes the
+  official's own calls, that share is not a ratio to the crewmates, so each
+  published ratio is converted to the official's calls over the mean of the
+  two crewmates' calls in the same games (`lib.to_crewmates`), and each
+  spread is scaled by the slope of that conversion at the crewmate average.
+  Ratios are shrunk toward 1 by
   normal-normal <abbr title="Estimate the spread of true skill across the league from the data, then pull each individual's noisy estimate toward the league mean in proportion to its noise.">empirical Bayes</abbr> (between-official variance by the
   DerSimonian-Laird moment estimator), with sampling variance from a
   binomial one-third share inflated by the measured overdispersion. Only
@@ -59,10 +68,14 @@ licenses: `DATA_SOURCES.md`. Family page: https://ismayc.github.io/fouls-study/
 - Calls with no team or side (mostly coach and bench technicals) count in
   league totals but in no team's.
 - Referee positions (lead, trail, slot) and crew-chief roles are not in the
-  data. An official who often works one position can differ from crewmates
-  for that reason alone, so the referee results describe calling patterns
-  relative to crewmates, not accuracy or bias. For that reason home tilt is
-  published without officials' names.
+  data. An official who often works one position or role can differ from
+  crewmates for that reason alone, and a role held season after season
+  would also make the difference carry over, so the referee results
+  describe calling patterns relative to crewmates, not a trait, accuracy,
+  or bias. For that reason home tilt is published without officials' names.
+- The referee ratios compare officials within the same games. They do not
+  say how many fouls a whole game has when an official works it; that
+  question needs an adjustment for the teams, which this study does not make.
 - One name in the play-by-play ("J.Goble") stands for two officials, John
   Goble and Jacyn Goble. Each of its games is assigned to one brother from
   the NBA's officials list for that game (BoxScoreSummaryV3); a game whose
@@ -97,6 +110,8 @@ NBA 2025-26, the five most called fouls and violations (per game, both teams, wi
 | violation | 5 | Defensive goaltending | 617 | 0.50 | 0.46 to 0.54 | 9.0% |
 
 Shooting fouls were 43.5% of NBA fouls in 1996-97 and 51.2% in 2025-26.
+Per game, shooting fouls went from 19.84 to 20.83 (+5%), while their share rose by 18%, so most of the rise in share came from fewer fouls of other kinds.
+The largest one-season rise in the shooting share was 46.8% to 51.4% in 2022-23; in that season the Personal Take share fell the most, from 5.8% to 1.7%.
 
 **WNBA, 1997 to 2026 (30 seasons).** The most called foul was Personal from 1997 to 2005 and Shooting from 2006 to 2026. The most called violation was Traveling in 22 and Shot clock in 8 of the 30 seasons. Officials made 45.3 calls per game (both teams, fouls and violations) in 1997 and 45.9 in 2026.
 
@@ -116,16 +131,20 @@ WNBA 2026, the five most called fouls and violations (per game, both teams, with
 | violation | 5 | Delay of game | 123 | 0.37 | 0.31 to 0.44 | 6.7% |
 
 Shooting fouls were 36.6% of WNBA fouls in 1997 and 42.8% in 2026.
+Per game, shooting fouls went from 14.35 to 17.28 (+20%), while their share rose by 17%.
+The largest one-season rise in the shooting share was 36.7% to 42.8% in 2006; in that season the Personal share fell the most, from 42.4% to 39.3%.
 
 ### 2. Fouls committed and drawn, by team
 
 A team draws a foul when its opponent is charged with one in the same game; the play-by-play does not name the player who drew it. Fouls here are those that count toward the box score's personal fouls (technicals, defensive three seconds, and flopping excluded). Net is drawn minus committed per game.
 
 **NBA 2025-26.** DAL drew the most fouls relative to its own: 21.0 drawn and 18.4 committed per game, net +2.6 (95% interval +1.3 to +4.0). WAS was lowest at -3.5 (-4.8 to -2.1). 13 of 30 teams have a net interval that excludes zero.
-Across every pair of consecutive NBA seasons (861 pairs), a team's within-season z-score carries over: r = 0.59 for fouls committed (95% interval 0.54 to 0.63), 0.52 for fouls drawn (0.47 to 0.57), and 0.52 for net (0.47 to 0.57).
+Across every pair of consecutive NBA seasons (861 pairs), a team's within-season z-score carries over: r = 0.59 for fouls committed (95% interval 0.52 to 0.65), 0.52 for fouls drawn (0.43 to 0.60), and 0.52 for net (0.45 to 0.58). The intervals resample teams, since a team's consecutive pairs overlap.
+Per 100 possessions, over the seasons the pbpstats archive covers, the average NBA team committed 24.2 fouls in 2000-01 and 18.8 in 2024-25, against 22.3 and 18.6 per game; games had more possessions, so the fall per possession is larger.
 
 **WNBA 2026.** WAS drew the most fouls relative to its own: 22.8 drawn and 19.3 committed per game, net +3.5 (95% interval +1.5 to +5.4). PDX was lowest at -3.3 (-5.2 to -1.4). 8 of 15 teams have a net interval that excludes zero.
-Across every pair of consecutive WNBA seasons (359 pairs), a team's within-season z-score carries over: r = 0.55 for fouls committed (95% interval 0.48 to 0.62), 0.51 for fouls drawn (0.43 to 0.58), and 0.43 for net (0.34 to 0.51).
+Across every pair of consecutive WNBA seasons (359 pairs), a team's within-season z-score carries over: r = 0.55 for fouls committed (95% interval 0.43 to 0.65), 0.51 for fouls drawn (0.40 to 0.57), and 0.43 for net (0.31 to 0.54). The intervals resample teams, since a team's consecutive pairs overlap.
+Per 100 possessions, over the seasons the pbpstats archive covers, the average WNBA team committed 25.3 fouls in 2009 and 22.3 in 2025, against 19.9 and 17.4 per game.
 
 ### 3. Calls by referee
 
@@ -134,22 +153,22 @@ NBA 2015-16 to 2025-26, the only seasons whose play-by-play names the calling of
 13,149 of 13,177 games have a three-official crew in the play-by-play. The play-by-play writes two brothers, John Goble and Jacyn Goble, as "J.Goble"; the NBA's officials list for each of its games says which one worked it, which splits all 1,159 games ("J.Goble (John)" and "J.Goble (Jacyn)" below). 112 officials in all.
 As a check on crews read from the descriptions: in all 1,159 of these games, the NBA list includes every official the descriptions name.
 
-How much officials differ (2015-16 to 2025-26 pooled), with how well one season predicts the next (officials with 20 or more games in both):
+How much officials differ (2015-16 to 2025-26 pooled), each official's fouls against the mean of the two crewmates in the same games, with how well one season predicts the next (officials with 20 or more games in both; intervals resample officials, since an official's consecutive pairs overlap):
 
-| Calls | Spread between officials (sd) | Year-to-year r | 95% interval |
+| Calls | Spread between officials, against crewmates (sd) | Year-to-year r | 95% interval |
 |---|---|---|---|
-| all fouls | 6.5% | 0.70 | 0.66 to 0.74 |
-| shooting fouls | 5.3% | 0.50 | 0.44 to 0.56 |
-| personal fouls | 9.9% | 0.69 | 0.65 to 0.73 |
-| offensive fouls | 13.7% | 0.59 | 0.54 to 0.64 |
-| loose-ball fouls | 17.7% | 0.65 | 0.60 to 0.69 |
-| take fouls | 6.4% | 0.20 | 0.12 to 0.27 |
-| defensive three seconds | 37.3% | 0.58 | 0.52 to 0.63 |
-| technical fouls | 26.1% | 0.53 | 0.47 to 0.59 |
+| all fouls | 9.8% | 0.70 | 0.63 to 0.75 |
+| shooting fouls | 8.0% | 0.50 | 0.43 to 0.57 |
+| personal fouls | 14.9% | 0.69 | 0.61 to 0.75 |
+| offensive fouls | 20.5% | 0.59 | 0.49 to 0.67 |
+| loose-ball fouls | 26.6% | 0.65 | 0.56 to 0.71 |
+| take fouls | 9.6% | 0.20 | 0.11 to 0.28 |
+| defensive three seconds | 55.9% | 0.58 | 0.48 to 0.66 |
+| technical fouls | 39.2% | 0.53 | 0.43 to 0.61 |
 
-Among officials with 100 or more crew games, S.Foster called the most fouls relative to crewmates: 1.140 times the crewmate average (95% interval 1.122 to 1.157, 619 games). B.Adair called the fewest: 0.841 (0.817 to 0.864, 362 games).
+Among officials with 100 or more crew games, S.Foster called the most fouls relative to crewmates: 1.225 times the average of the two crewmates in the same games (95% interval 1.195 to 1.256, 619 games), about 2.9 more fouls a game than the crewmates' average of 12.9 (2.5 to 3.3). B.Adair called the fewest: 0.779 (0.749 to 0.810, 362 games), about 3.1 fewer fouls a game than the crewmates' average of 14.0 (2.7 to 3.5). These compare officials within the same games; they do not say how many fouls a whole game has when an official works it.
 
-**Home tilt.** The home team's share of an official's fouls, minus the home share of the crewmates' fouls in the same games: above zero, the official calls a larger share of fouls on the home team than the crewmates do. Officials differ by 1.3 percentage points (sd), and the tilt carries over from one season to the next (r = 0.29, 0.21 to 0.36). 13 of 89 officials with 100 or more games have an interval that excludes zero; if no official had a tilt, about 4 would by chance. The largest are +3.5 points (+2.3 to +4.7) and -4.1 (-5.3 to -3.0). Home tilt is published without officials' names (`output/ref_home_tilt.csv`): it is relative to crewmates, positions on the floor are not in the data, and any one interval that excludes zero can be chance, so it is not a measure of any official's bias.
+**Home tilt.** The home team's share of an official's fouls, minus the home share of the crewmates' fouls in the same games: above zero, the official calls a larger share of fouls on the home team than the crewmates do. Officials differ by 1.3 percentage points (sd), and the tilt carries over from one season to the next (r = 0.29, 0.15 to 0.41). Before <abbr title="The fraction of an observed number that survives empirical-Bayes regression: 1 means fully trusted, 0 means replaced by the league mean.">shrinkage</abbr>, 21 of 89 officials with 100 or more games have an interval that excludes zero; if no official had a tilt, about 4 would by chance. After <abbr title="The fraction of an observed number that survives empirical-Bayes regression: 1 means fully trusted, 0 means replaced by the league mean.">shrinkage</abbr>, 13 do (<abbr title="The fraction of an observed number that survives empirical-Bayes regression: 1 means fully trusted, 0 means replaced by the league mean.">shrinkage</abbr> pulls intervals toward zero, so a chance exclusion is rarer than one in 20). The largest are +3.5 points (+2.3 to +4.7) and -4.1 (-5.3 to -3.0). Home tilt is published without officials' names (`output/ref_home_tilt.csv`): it is relative to crewmates, positions on the floor are not in the data, and any one interval that excludes zero can be chance, so it is not a measure of any official's bias.
 
 ### Data checks
 
