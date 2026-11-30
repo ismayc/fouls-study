@@ -5,8 +5,9 @@ referee? NBA 1996-97 to 2025-26 and WNBA 1997 to 2026. Personal research in
 the basketball-data-science family (backlog: `../hub/ideas/historical-analysis-ideas.md`,
 "the most called fouls and violations, by team and by referee"), and the
 basketball twin of the sunbirds.ai NFL penalties post. Decisions and their
-dates: `docs/design.md`. Public repo from its release (Monday, November
-16, 2026), started from one squashed commit. Findings, working notes, the
+dates: `docs/design.md`. Public repo from its release (planned for
+November 16, 2026, held until the home-tilt fix of November 29, 2026),
+started from one squashed commit. Findings, working notes, the
 report that names officials beside home tilt, and the full history before
 the squash live in the private `ismayc/fouls-study-private`, checked out
 locally as the gitignored worktree `private/` (branch `private`); keep
