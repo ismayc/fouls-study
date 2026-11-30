@@ -15,8 +15,11 @@ Figures:
   fig4_ref_total_py      every NBA official with 100 or more crew games,
                          2015-16 to 2025-26: fouls called per crewmate
                          average, shrunk, with 95% intervals (ref_careers.csv)
-  fig5_ref_home_py       the same for the home-team share of each official's
-                         fouls against crewmates', in percentage points
+  fig5_ref_home_py       the home-team share of each official's fouls
+                         against crewmates', in percentage points, shrunk:
+                         points only, colored by whether the shrunk
+                         interval excludes zero, with no intervals or names
+                         (ref_home_tilt.csv; decision 19)
 
 Run:  python python/05_figures.py
 """
@@ -120,12 +123,10 @@ REF_MIN_GAMES = 100  # as python/07_referees.py MIN_LEADER_GAMES
 
 
 def fig_refs(d: pl.DataFrame, center: float, title: str, xtitle: str, fmt: str) -> go.Figure:
-    """Every official in d (one row each: shrunk, lo, hi, raw, and, when
-    named, official and games): shrunk value and 95% interval, sorted. With
-    names, the three highest and lowest are marked in their own colors; without (home tilt,
-    decision 19), no official is named in labels or hover text."""
-    named = "official" in d.columns
-    d = d.sort("shrunk", *(["official"] if named else []))
+    """Every official in d (one row each: official, games, shrunk, lo, hi,
+    raw): shrunk value and 95% interval, sorted, with the three highest and
+    lowest marked in their own colors. Home tilt is drawn by fig_tilt."""
+    d = d.sort("shrunk", "official")
     rank = list(range(1, d.height + 1))
     f = go.Figure()
     xs, ys = [], []
@@ -139,18 +140,10 @@ def fig_refs(d: pl.DataFrame, center: float, title: str, xtitle: str, fmt: str) 
     f.add_trace(go.Scatter(
         x=d["shrunk"], y=rank, mode="markers", name="Shrunk estimate",
         marker=dict(size=8, color=SERIES[0]),
-        customdata=d.select("raw", "lo", "hi", *(["games"] if named else [])).to_numpy(),
-        text=d["official"] if named else None,
-        hovertemplate=(("%{text}: " + hover + ", %{customdata[3]} games") if named else hover)
-        + "<extra></extra>"))
+        customdata=d.select("raw", "lo", "hi", "games").to_numpy(),
+        text=d["official"],
+        hovertemplate=("%{text}: " + hover + ", %{customdata[3]} games") + "<extra></extra>"))
     f.add_vline(x=center, line=dict(color=GREY, width=1, dash="dot"))
-    if not named:
-        f.update_layout(**base_layout(title, xtitle, "Officials, sorted", height=640))
-        f.update_layout(margin=dict(l=70, r=40, t=60, b=60))
-        f.update_yaxes(showticklabels=False)
-        span = max(d["hi"].max() - center, center - d["lo"].min()) * 1.15
-        f.update_xaxes(range=[center - span, center + span])
-        return f
     # The three highest (orange) and lowest (green) are marked, not labeled:
     # they sit on adjacent rows, and at phone width any label column lands on
     # the intervals or the rank ticks. Each gets its own trace, so the legend
@@ -172,6 +165,29 @@ def fig_refs(d: pl.DataFrame, center: float, title: str, xtitle: str, fmt: str) 
     return f
 
 
+def fig_tilt(d: pl.DataFrame, title: str, xtitle: str) -> go.Figure:
+    """Home tilt (decision 19 and its November 29, 2026 amendment): one point
+    per official at the shrunk value, sorted, colored by whether the shrunk
+    interval excludes zero. No intervals, unshrunk values, or names: interval
+    width and shrinkage track call volume, which the named tables publish."""
+    d = d.sort("rank")
+    f = go.Figure()
+    for flag, name, color in ((0, "Shrunk interval includes zero", "#a9c8ee"),
+                              (1, "Shrunk interval excludes zero", SERIES[1])):
+        s = d.filter(pl.col("excludes") == flag)
+        f.add_trace(go.Scatter(
+            x=s["shrunk"], y=s["rank"], mode="markers", name=name,
+            marker=dict(size=8, color=color),
+            hovertemplate="%{x:+.1f} points<extra></extra>"))
+    f.add_vline(x=0.0, line=dict(color=GREY, width=1, dash="dot"))
+    f.update_layout(**base_layout(title, xtitle, "Officials, sorted", height=640))
+    f.update_layout(margin=dict(l=70, r=40, t=60, b=60))
+    f.update_yaxes(showticklabels=False)
+    span = max(abs(d["shrunk"].max()), abs(d["shrunk"].min())) * 1.25
+    f.update_xaxes(range=[-span, span])
+    return f
+
+
 def main() -> None:
     FIG.mkdir(exist_ok=True)
     fam = pl.read_csv(OUT / "season_families.csv", infer_schema_length=None)
@@ -186,11 +202,10 @@ def main() -> None:
             ("fig4_ref_total_py", fig_refs(
                 tot, 1.0, f"NBA officials, {span}: fouls called against crewmates",
                 "Fouls called per crewmate average (1 = same as crewmates)", ".3f")),
-            ("fig5_ref_home_py", fig_refs(
-                tilt, 0.0,
+            ("fig5_ref_home_py", fig_tilt(
+                tilt,
                 f"NBA officials, {span}: home share of fouls against crewmates (names not shown)",
-                "Home-team share of the official's fouls minus crewmates' (percentage points)",
-                "+.1f"))]
+                "Home-team share of the official's fouls minus crewmates' (percentage points)"))]
     for name, fig in figs:
         fig.write_html(FIG / f"{name}.html", include_plotlyjs="cdn", full_html=True)
         print("wrote", f"{name}.html")

@@ -21,7 +21,8 @@ crewmates' calls, crewmates = (3 E - O) / 2, so raw = O / crewmates exactly
 stays on the share scale; spread_sd is the published sd, lib.SPREAD_SCALE
 sqrt(tau2) for rates (delta method at 1), sqrt(tau2) for home tilt.
 excluding_raw counts unshrunk 95% intervals, raw +- Z sqrt(var), that
-exclude the center; for home tilt they are published as raw_lo, raw_hi. Home tilt: in each crew game, h
+exclude the center; for home tilt only whether each excludes zero is
+published (excludes_raw). Home tilt: in each crew game, h
 is the home team's share of the two crewmates' fouls; expected home fouls
 are N h for an official with N fouls in the game; raw = 100 (observed -
 expected) / N in percentage points, variance phi_h 100^2 sum N h (1 - h) /
@@ -69,10 +70,15 @@ Writes (committed):
                              the crewmates' mean; review finding FS-4)
   output/ref_home_tilt.csv   career home tilt of every official with 100 or
                              more crew games, without names or game counts:
-                             rank (by shrunk value), raw, shrunk, lo, hi,
-                             raw_lo, raw_hi, excludes and excludes_raw (1
-                             when the shrunk or the unshrunk interval
-                             excludes zero)
+                             rank (by shrunk value), shrunk, excludes and
+                             excludes_raw (1 when the shrunk or the
+                             unshrunk interval excludes zero). No raw value
+                             or interval endpoints: interval width and the
+                             shrinkage weight (shrunk / raw) track each
+                             official's call volume, which ref_careers
+                             publishes by name, so either one paired the
+                             rows with names (decision 19 amendment,
+                             November 29, 2026)
 ref_seasons and ref_careers carry the rate measures only. Named home tilt
 (seasons and careers) is written to data/ref_home_tilt_seasons_named.csv and
 data/ref_home_tilt_careers_named.csv, which stay local (decision 19).
@@ -329,8 +335,7 @@ def build() -> dict[str, pl.DataFrame]:
                .with_columns(rank=pl.int_range(1, pl.len() + 1).cast(pl.Int64))
                .with_columns(excludes=((pl.col("lo") > 0) | (pl.col("hi") < 0)).cast(pl.Int64),
                              excludes_raw=((pl.col("raw_lo") > 0) | (pl.col("raw_hi") < 0)).cast(pl.Int64))
-               .select("rank", "raw", "shrunk", "lo", "hi", "raw_lo", "raw_hi", "excludes",
-                       "excludes_raw"))
+               .select("rank", "shrunk", "excludes", "excludes_raw"))
     return {"ref_validation": pl.DataFrame(val), "ref_naming": naming,
             "ref_seasons": s_units.filter(~tilt).sort("year", "official", "measure"),
             "ref_careers": c_units.filter(~tilt).sort("official", "measure"),

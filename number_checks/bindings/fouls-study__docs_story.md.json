@@ -5,11 +5,11 @@
    "sign": "",
    "before": "olation in the play-by-play of",
    "nth": 0,
-   "abs": false,
    "table": "output/validation.csv",
    "where": {},
    "column": "expr",
    "scale": 1,
+   "abs": false,
    "expr": {
     "agg": "sum",
     "table": "output/validation.csv",
@@ -24,11 +24,11 @@
    "sign": "",
    "before": " # NBA games from ## to ## and",
    "nth": 0,
-   "abs": false,
    "table": "output/validation.csv",
    "where": {},
    "column": "expr",
    "scale": 1,
+   "abs": false,
    "expr": {
     "agg": "sum",
     "table": "output/validation.csv",
@@ -43,53 +43,67 @@
    "sign": "",
    "before": "foul</div> <div class=\"value\">",
    "nth": 0,
-   "abs": false,
    "table": "output/season_top.csv",
    "where": {
     "league": "nba",
     "year": 2025
    },
    "column": "top_foul_share",
-   "scale": 100
+   "scale": 100,
+   "abs": false
   },
   {
    "token": "43.5%",
    "sign": "",
    "before": "are of NBA fouls in ## up from",
    "nth": 0,
-   "abs": false,
    "table": "output/season_top.csv",
    "where": {
     "league": "nba",
     "year": 1996
    },
    "column": "top_foul_share",
-   "scale": 100
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "9.8%",
+   "sign": "",
+   "before": "ffer</div> <div class=\"value\">",
+   "nth": 0,
+   "table": "output/ref_summary.csv",
+   "where": {
+    "grain": "career",
+    "measure": "total"
+   },
+   "column": "spread_sd",
+   "scale": 100,
+   "abs": false
   },
   {
    "token": "0.70",
    "sign": "",
    "before": "eason predicts the next at r =",
    "nth": 0,
-   "abs": false,
    "table": "output/ref_summary.csv",
    "where": {
     "grain": "season",
     "measure": "total"
    },
    "column": "persist_r",
-   "scale": 1
+   "scale": 1,
+   "abs": false
   },
   {
    "token": "1.3",
    "sign": "",
    "before": "tilt</div> <div class=\"value\">",
    "nth": 0,
-   "abs": false,
    "table": "output/ref_summary.csv",
    "where": {},
    "column": "expr",
    "scale": 1,
+   "abs": false,
    "expr": {
     "op": "sqrt",
     "args": [
@@ -109,11 +123,11 @@
    "sign": "",
    "before": "ore's personal fouls to within",
    "nth": 0,
-   "abs": false,
    "table": "output/validation.csv",
    "where": {},
    "column": "expr",
    "scale": 1,
+   "abs": false,
    "expr": {
     "op": "abs",
     "args": [
@@ -131,21 +145,20 @@
    "sign": "",
    "before": "## the personal foul edged it,",
    "nth": 0,
-   "abs": false,
    "table": "output/season_top.csv",
    "where": {
     "league": "nba",
     "year": 1999
    },
    "column": "top_foul_n",
-   "scale": 1
+   "scale": 1,
+   "abs": false
   },
   {
    "token": "22,697",
    "sign": "",
    "before": "e personal foul edged it, # to",
    "nth": 0,
-   "abs": false,
    "table": "output/season_families.csv",
    "where": {
     "league": "nba",
@@ -154,560 +167,63 @@
     "family": "Shooting"
    },
    "column": "n",
-   "scale": 1
+   "scale": 1,
+   "abs": false
   },
   {
    "token": "43.5%",
    "sign": "",
    "before": "s share of all fouls went from",
    "nth": 0,
-   "abs": false,
    "table": "output/season_top.csv",
    "where": {
     "league": "nba",
     "year": 1996
    },
    "column": "top_foul_share",
-   "scale": 100
+   "scale": 100,
+   "abs": false
   },
   {
    "token": "51.2%",
    "sign": "",
    "before": "ll fouls went from #% in ## to",
    "nth": 0,
-   "abs": false,
    "table": "output/season_top.csv",
    "where": {
     "league": "nba",
     "year": 2025
    },
    "column": "top_foul_share",
-   "scale": 100
+   "scale": 100,
+   "abs": false
   },
   {
    "token": "54.0",
    "sign": "",
    "before": "ials made fewer calls overall:",
    "nth": 0,
-   "abs": false,
    "table": "output/season_top.csv",
    "where": {
     "league": "nba",
     "year": 1996
    },
    "column": "calls_per_game",
-   "scale": 1
+   "scale": 1,
+   "abs": false
   },
   {
    "token": "46.3",
    "sign": "",
    "before": "ouls and violations) in ## and",
    "nth": 0,
-   "abs": false,
    "table": "output/season_top.csv",
    "where": {
     "league": "nba",
     "year": 2025
    },
    "column": "calls_per_game",
-   "scale": 1
-  },
-  {
-   "token": "36.7%",
-   "sign": "",
-   "before": "hooting foul's share went from",
-   "nth": 0,
-   "abs": false,
-   "table": "output/season_families.csv",
-   "where": {
-    "league": "wnba",
-    "year": 2005,
-    "class": "foul",
-    "family": "Shooting"
-   },
-   "column": "share_class",
-   "scale": 100
-  },
-  {
-   "token": "42.8%",
-   "sign": "",
-   "before": "l's share went from #% in # to",
-   "nth": 0,
-   "abs": false,
-   "table": "output/season_families.csv",
-   "where": {
-    "league": "wnba",
-    "year": 2006,
-    "class": "foul",
-    "family": "Shooting"
-   },
-   "column": "share_class",
-   "scale": 100
-  },
-  {
-   "token": "40.1%",
-   "sign": "",
-   "before": "#% in # and has stayed between",
-   "nth": 0,
-   "abs": false,
-   "table": "output/season_families.csv",
-   "where": {},
-   "column": "expr",
-   "scale": 100,
-   "expr": {
-    "agg": "min",
-    "table": "output/season_families.csv",
-    "column": "share_class",
-    "where": {
-     "league": "wnba",
-     "class": "foul",
-     "family": "Shooting"
-    },
-    "range": {
-     "year": [
-      2006,
-      2026
-     ]
-    }
-   }
-  },
-  {
-   "token": "45.2%",
-   "sign": "",
-   "before": " and has stayed between #% and",
-   "nth": 0,
-   "abs": false,
-   "table": "output/season_families.csv",
-   "where": {},
-   "column": "expr",
-   "scale": 100,
-   "expr": {
-    "agg": "max",
-    "table": "output/season_families.csv",
-    "column": "share_class",
-    "where": {
-     "league": "wnba",
-     "class": "foul",
-     "family": "Shooting"
-    },
-    "range": {
-     "year": [
-      2006,
-      2026
-     ]
-    }
-   }
-  },
-  {
-   "token": "21.0",
-   "sign": "",
-   "before": "core counts. In ## Dallas drew",
-   "nth": 0,
-   "abs": false,
-   "table": "output/team_seasons.csv",
-   "where": {
-    "league": "nba",
-    "year": 2025,
-    "abbr": "DAL"
-   },
-   "column": "drawn_pg",
-   "scale": 1
-  },
-  {
-   "token": "18.4",
-   "sign": "",
-   "before": "w # fouls a game and committed",
-   "nth": 0,
-   "abs": false,
-   "table": "output/team_seasons.csv",
-   "where": {
-    "league": "nba",
-    "year": 2025,
-    "abbr": "DAL"
-   },
-   "column": "committed_pg",
-   "scale": 1
-  },
-  {
-   "token": "2.6",
-   "sign": "+",
-   "before": " game and committed # a net of",
-   "nth": 0,
-   "abs": false,
-   "table": "output/team_seasons.csv",
-   "where": {
-    "league": "nba",
-    "year": 2025,
-    "abbr": "DAL"
-   },
-   "column": "net_pg",
-   "scale": 1
-  },
-  {
-   "token": "1.3",
-   "sign": "+",
-   "before": "tted # a net of # (#% interval",
-   "nth": 0,
-   "abs": false,
-   "table": "output/team_seasons.csv",
-   "where": {
-    "league": "nba",
-    "year": 2025,
-    "abbr": "DAL"
-   },
-   "column": "net_lo",
-   "scale": 1
-  },
-  {
-   "token": "4.0",
-   "sign": "+",
-   "before": "# a net of # (#% interval # to",
-   "nth": 0,
-   "abs": false,
-   "table": "output/team_seasons.csv",
-   "where": {
-    "league": "nba",
-    "year": 2025,
-    "abbr": "DAL"
-   },
-   "column": "net_hi",
-   "scale": 1
-  },
-  {
-   "token": "3.5",
-   "sign": "-",
-   "before": ". Washington was the lowest at",
-   "nth": 0,
-   "abs": false,
-   "table": "output/team_seasons.csv",
-   "where": {
-    "league": "nba",
-    "year": 2025,
-    "abbr": "WAS"
-   },
-   "column": "net_pg",
-   "scale": 1
-  },
-  {
-   "token": "4.8",
-   "sign": "-",
-   "before": "shington was the lowest at # (",
-   "nth": 0,
-   "abs": false,
-   "table": "output/team_seasons.csv",
-   "where": {
-    "league": "nba",
-    "year": 2025,
-    "abbr": "WAS"
-   },
-   "column": "net_lo",
-   "scale": 1
-  },
-  {
-   "token": "2.1",
-   "sign": "-",
-   "before": "gton was the lowest at # (# to",
-   "nth": 0,
-   "abs": false,
-   "table": "output/team_seasons.csv",
-   "where": {
-    "league": "nba",
-    "year": 2025,
-    "abbr": "WAS"
-   },
-   "column": "net_hi",
-   "scale": 1
-  },
-  {
-   "token": "861",
-   "sign": "",
-   "before": " standing carries over: across",
-   "nth": 0,
-   "abs": false,
-   "table": "output/summary.csv",
-   "where": {
-    "league": "nba"
-   },
-   "column": "pairs",
-   "scale": 1
-  },
-  {
-   "token": "0.52",
-   "sign": "",
-   "before": "seasons, net correlates at r =",
-   "nth": 0,
-   "abs": false,
-   "table": "output/summary.csv",
-   "where": {
-    "league": "nba"
-   },
-   "column": "net_r",
-   "scale": 1
-  },
-  {
-   "token": "0.43",
-   "sign": "",
-   "before": "one season to the next, and at",
-   "nth": 0,
-   "abs": false,
-   "table": "output/summary.csv",
-   "where": {
-    "league": "wnba"
-   },
-   "column": "net_r",
-   "scale": 1
-  },
-  {
-   "token": "13,149",
-   "sign": "",
-   "before": "ome from the names themselves:",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_validation.csv",
-   "where": {},
-   "column": "expr",
    "scale": 1,
-   "expr": {
-    "agg": "sum",
-    "table": "output/ref_validation.csv",
-    "column": "crew_games",
-    "where": {}
-   }
-  },
-  {
-   "token": "13,177",
-   "sign": "",
-   "before": "rom the names themselves: # of",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_validation.csv",
-   "where": {},
-   "column": "expr",
-   "scale": 1,
-   "expr": {
-    "agg": "sum",
-    "table": "output/ref_validation.csv",
-    "column": "games",
-    "where": {}
-   }
-  },
-  {
-   "token": "1,159",
-   "sign": "",
-   "before": "officials list for each of its",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_validation.csv",
-   "where": {},
-   "column": "expr",
-   "scale": 1,
-   "expr": {
-    "agg": "sum",
-    "table": "output/ref_validation.csv",
-    "column": "split_games",
-    "where": {}
-   }
-  },
-  {
-   "token": "0.70",
-   "sign": "",
-   "before": "--|---|---| | all fouls | #% |",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_summary.csv",
-   "where": {
-    "grain": "season",
-    "measure": "total"
-   },
-   "column": "persist_r",
-   "scale": 1
-  },
-  {
-   "token": "0.50",
-   "sign": "",
-   "before": "to # | | shooting fouls | #% |",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_summary.csv",
-   "where": {
-    "grain": "season",
-    "measure": "Shooting"
-   },
-   "column": "persist_r",
-   "scale": 1
-  },
-  {
-   "token": "0.69",
-   "sign": "",
-   "before": "to # | | personal fouls | #% |",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_summary.csv",
-   "where": {
-    "grain": "season",
-    "measure": "Personal"
-   },
-   "column": "persist_r",
-   "scale": 1
-  },
-  {
-   "token": "0.59",
-   "sign": "",
-   "before": "o # | | offensive fouls | #% |",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_summary.csv",
-   "where": {
-    "grain": "season",
-    "measure": "Offensive"
-   },
-   "column": "persist_r",
-   "scale": 1
-  },
-  {
-   "token": "0.20",
-   "sign": "",
-   "before": "| # to # | | take fouls | #% |",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_summary.csv",
-   "where": {
-    "grain": "season",
-    "measure": "Personal Take"
-   },
-   "column": "persist_r",
-   "scale": 1
-  },
-  {
-   "token": "0.58",
-   "sign": "",
-   "before": "defensive three seconds | #% |",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_summary.csv",
-   "where": {
-    "grain": "season",
-    "measure": "Defense 3 Second"
-   },
-   "column": "persist_r",
-   "scale": 1
-  },
-  {
-   "token": "0.53",
-   "sign": "",
-   "before": "o # | | technical fouls | #% |",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_summary.csv",
-   "where": {
-    "grain": "season",
-    "measure": "technical"
-   },
-   "column": "persist_r",
-   "scale": 1
-  },
-  {
-   "token": "1.3",
-   "sign": "",
-   "before": "ame games. Officials differ by",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_summary.csv",
-   "where": {},
-   "column": "expr",
-   "scale": 1,
-   "expr": {
-    "op": "sqrt",
-    "args": [
-     {
-      "table": "output/ref_summary.csv",
-      "where": {
-       "grain": "career",
-       "measure": "home_tilt"
-      },
-      "column": "tau2"
-     }
-    ]
-   }
-  },
-  {
-   "token": "0.29",
-   "sign": "",
-   "before": "om one season to the next (r =",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_summary.csv",
-   "where": {
-    "grain": "season",
-    "measure": "home_tilt"
-   },
-   "column": "persist_r",
-   "scale": 1
-  },
-  {
-   "token": "4.7",
-   "sign": "+",
-   "before": "The largest are # points (# to",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_home_tilt.csv",
-   "where": {
-    "rank": 89
-   },
-   "column": "hi",
-   "scale": 1
-  },
-  {
-   "token": "4.1",
-   "sign": "-",
-   "before": "gest are # points (# to #) and",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_home_tilt.csv",
-   "where": {
-    "rank": 1
-   },
-   "column": "shrunk",
-   "scale": 1
-  },
-  {
-   "token": "5.3",
-   "sign": "-",
-   "before": " are # points (# to #) and # (",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_home_tilt.csv",
-   "where": {
-    "rank": 1
-   },
-   "column": "lo",
-   "scale": 1
-  },
-  {
-   "token": "3.0",
-   "sign": "-",
-   "before": " # points (# to #) and # (# to",
-   "nth": 0,
-   "abs": false,
-   "table": "output/ref_home_tilt.csv",
-   "where": {
-    "rank": 1
-   },
-   "column": "hi",
-   "scale": 1
-  },
-  {
-   "token": "9.8%",
-   "sign": "",
-   "before": "ffer</div> <div class=\"value\">",
-   "nth": 0,
-   "table": "output/ref_summary.csv",
-   "where": {
-    "grain": "career",
-    "measure": "total"
-   },
-   "column": "spread_sd",
-   "scale": 100,
    "abs": false
   },
   {
@@ -775,9 +291,9 @@
    "abs": false
   },
   {
-   "token": "5.8%",
+   "token": "2.3",
    "sign": "",
-   "before": "l Take label's share fell from",
+   "before": "Take label together) fell from",
    "nth": 0,
    "table": "output/season_families.csv",
    "where": {
@@ -786,24 +302,418 @@
     "class": "foul",
     "family": "Personal Take"
    },
-   "column": "share_class",
-   "scale": 100,
+   "column": "per_game",
+   "scale": 1,
    "abs": false
   },
   {
-   "token": "1.7%",
+   "token": "0.9",
    "sign": "",
-   "before": " label's share fell from #% to",
+   "before": "label together) fell from # to",
+   "nth": 0,
+   "table": "output/season_families.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "op": "-",
+    "args": [
+     {
+      "table": "output/season_families.csv",
+      "where": {
+       "league": "nba",
+       "year": 2022,
+       "class": "foul",
+       "family": "Personal Take"
+      },
+      "column": "per_game"
+     },
+     {
+      "op": "-",
+      "args": [
+       0,
+       {
+        "table": "output/season_families.csv",
+        "where": {
+         "league": "nba",
+         "year": 2022,
+         "class": "foul",
+         "family": "Transition Take"
+        },
+        "column": "per_game"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "token": "18.9",
+   "sign": "",
+   "before": "shooting fouls also rose, from",
+   "nth": 0,
+   "table": "output/season_families.csv",
+   "where": {
+    "league": "nba",
+    "year": 2021,
+    "class": "foul",
+    "family": "Shooting"
+   },
+   "column": "per_game",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "21.2",
+   "sign": "",
+   "before": "ing fouls also rose, from # to",
    "nth": 0,
    "table": "output/season_families.csv",
    "where": {
     "league": "nba",
     "year": 2022,
     "class": "foul",
-    "family": "Personal Take"
+    "family": "Shooting"
+   },
+   "column": "per_game",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "36.7%",
+   "sign": "",
+   "before": "hooting foul's share went from",
+   "nth": 0,
+   "table": "output/season_families.csv",
+   "where": {
+    "league": "wnba",
+    "year": 2005,
+    "class": "foul",
+    "family": "Shooting"
    },
    "column": "share_class",
    "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "42.8%",
+   "sign": "",
+   "before": "l's share went from #% in # to",
+   "nth": 0,
+   "table": "output/season_families.csv",
+   "where": {
+    "league": "wnba",
+    "year": 2006,
+    "class": "foul",
+    "family": "Shooting"
+   },
+   "column": "share_class",
+   "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "40.1%",
+   "sign": "",
+   "before": "#% in # and has stayed between",
+   "nth": 0,
+   "table": "output/season_families.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "agg": "min",
+    "table": "output/season_families.csv",
+    "column": "share_class",
+    "where": {
+     "league": "wnba",
+     "class": "foul",
+     "family": "Shooting"
+    },
+    "range": {
+     "year": [
+      2006,
+      2026
+     ]
+    }
+   }
+  },
+  {
+   "token": "45.2%",
+   "sign": "",
+   "before": " and has stayed between #% and",
+   "nth": 0,
+   "table": "output/season_families.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 100,
+   "abs": false,
+   "expr": {
+    "agg": "max",
+    "table": "output/season_families.csv",
+    "column": "share_class",
+    "where": {
+     "league": "wnba",
+     "class": "foul",
+     "family": "Shooting"
+    },
+    "range": {
+     "year": [
+      2006,
+      2026
+     ]
+    }
+   }
+  },
+  {
+   "token": "0.70",
+   "sign": "",
+   "before": "hot clock violations rose from",
+   "nth": 0,
+   "table": "output/season_families.csv",
+   "where": {
+    "league": "wnba",
+    "year": 2005,
+    "class": "violation",
+    "family": "Shot clock"
+   },
+   "column": "per_game",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "1.75",
+   "sign": "",
+   "before": "lock violations rose from # to",
+   "nth": 0,
+   "table": "output/season_families.csv",
+   "where": {
+    "league": "wnba",
+    "year": 2006,
+    "class": "violation",
+    "family": "Shot clock"
+   },
+   "column": "per_game",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "2.4",
+   "sign": "",
+   "before": "me, and shooting fouls rose by",
+   "nth": 0,
+   "table": "output/season_families.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "op": "-",
+    "args": [
+     {
+      "table": "output/season_families.csv",
+      "where": {
+       "league": "wnba",
+       "year": 2006,
+       "class": "foul",
+       "family": "Shooting"
+      },
+      "column": "per_game"
+     },
+     {
+      "table": "output/season_families.csv",
+      "where": {
+       "league": "wnba",
+       "year": 2005,
+       "class": "foul",
+       "family": "Shooting"
+      },
+      "column": "per_game"
+     }
+    ]
+   }
+  },
+  {
+   "token": "1.3",
+   "sign": "",
+   "before": "le personal fouls fell by only",
+   "nth": 0,
+   "table": "output/season_families.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "op": "-",
+    "args": [
+     {
+      "table": "output/season_families.csv",
+      "where": {
+       "league": "wnba",
+       "year": 2005,
+       "class": "foul",
+       "family": "Personal"
+      },
+      "column": "per_game"
+     },
+     {
+      "table": "output/season_families.csv",
+      "where": {
+       "league": "wnba",
+       "year": 2006,
+       "class": "foul",
+       "family": "Personal"
+      },
+      "column": "per_game"
+     }
+    ]
+   }
+  },
+  {
+   "token": "21.0",
+   "sign": "",
+   "before": "core counts. In ## Dallas drew",
+   "nth": 0,
+   "table": "output/team_seasons.csv",
+   "where": {
+    "league": "nba",
+    "year": 2025,
+    "abbr": "DAL"
+   },
+   "column": "drawn_pg",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "18.4",
+   "sign": "",
+   "before": "w # fouls a game and committed",
+   "nth": 0,
+   "table": "output/team_seasons.csv",
+   "where": {
+    "league": "nba",
+    "year": 2025,
+    "abbr": "DAL"
+   },
+   "column": "committed_pg",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "2.6",
+   "sign": "+",
+   "before": " game and committed # a net of",
+   "nth": 0,
+   "table": "output/team_seasons.csv",
+   "where": {
+    "league": "nba",
+    "year": 2025,
+    "abbr": "DAL"
+   },
+   "column": "net_pg",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "1.3",
+   "sign": "+",
+   "before": "tted # a net of # (#% interval",
+   "nth": 0,
+   "table": "output/team_seasons.csv",
+   "where": {
+    "league": "nba",
+    "year": 2025,
+    "abbr": "DAL"
+   },
+   "column": "net_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "4.0",
+   "sign": "+",
+   "before": "# a net of # (#% interval # to",
+   "nth": 0,
+   "table": "output/team_seasons.csv",
+   "where": {
+    "league": "nba",
+    "year": 2025,
+    "abbr": "DAL"
+   },
+   "column": "net_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "3.5",
+   "sign": "-",
+   "before": ". Washington was the lowest at",
+   "nth": 0,
+   "table": "output/team_seasons.csv",
+   "where": {
+    "league": "nba",
+    "year": 2025,
+    "abbr": "WAS"
+   },
+   "column": "net_pg",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "4.8",
+   "sign": "-",
+   "before": "shington was the lowest at # (",
+   "nth": 0,
+   "table": "output/team_seasons.csv",
+   "where": {
+    "league": "nba",
+    "year": 2025,
+    "abbr": "WAS"
+   },
+   "column": "net_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "2.1",
+   "sign": "-",
+   "before": "gton was the lowest at # (# to",
+   "nth": 0,
+   "table": "output/team_seasons.csv",
+   "where": {
+    "league": "nba",
+    "year": 2025,
+    "abbr": "WAS"
+   },
+   "column": "net_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "861",
+   "sign": "",
+   "before": " standing carries over: across",
+   "nth": 0,
+   "table": "output/summary.csv",
+   "where": {
+    "league": "nba"
+   },
+   "column": "pairs",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.52",
+   "sign": "",
+   "before": "seasons, net correlates at r =",
+   "nth": 0,
+   "table": "output/summary.csv",
+   "where": {
+    "league": "nba"
+   },
+   "column": "net_r",
+   "scale": 1,
    "abs": false
   },
   {
@@ -829,6 +739,19 @@
     "league": "nba"
    },
    "column": "net_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.43",
+   "sign": "",
+   "before": "one season to the next, and at",
+   "nth": 0,
+   "table": "output/summary.csv",
+   "where": {
+    "league": "wnba"
+   },
+   "column": "net_r",
    "scale": 1,
    "abs": false
   },
@@ -859,6 +782,57 @@
    "abs": false
   },
   {
+   "token": "13,149",
+   "sign": "",
+   "before": "ome from the names themselves:",
+   "nth": 0,
+   "table": "output/ref_validation.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "agg": "sum",
+    "table": "output/ref_validation.csv",
+    "column": "crew_games",
+    "where": {}
+   }
+  },
+  {
+   "token": "13,177",
+   "sign": "",
+   "before": "rom the names themselves: # of",
+   "nth": 0,
+   "table": "output/ref_validation.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "agg": "sum",
+    "table": "output/ref_validation.csv",
+    "column": "games",
+    "where": {}
+   }
+  },
+  {
+   "token": "1,159",
+   "sign": "",
+   "before": "officials list for each of its",
+   "nth": 0,
+   "table": "output/ref_validation.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "agg": "sum",
+    "table": "output/ref_validation.csv",
+    "column": "split_games",
+    "where": {}
+   }
+  },
+  {
    "token": "9.8%",
    "sign": "",
    "before": "---|---|---|---| | all fouls |",
@@ -870,6 +844,20 @@
    },
    "column": "spread_sd",
    "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.70",
+   "sign": "",
+   "before": "--|---|---| | all fouls | #% |",
+   "nth": 0,
+   "table": "output/ref_summary.csv",
+   "where": {
+    "grain": "season",
+    "measure": "total"
+   },
+   "column": "persist_r",
+   "scale": 1,
    "abs": false
   },
   {
@@ -915,6 +903,20 @@
    "abs": false
   },
   {
+   "token": "0.50",
+   "sign": "",
+   "before": "to # | | shooting fouls | #% |",
+   "nth": 0,
+   "table": "output/ref_summary.csv",
+   "where": {
+    "grain": "season",
+    "measure": "Shooting"
+   },
+   "column": "persist_r",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "0.43",
    "sign": "",
    "before": " | | shooting fouls | #% | # |",
@@ -954,6 +956,20 @@
    },
    "column": "spread_sd",
    "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.69",
+   "sign": "",
+   "before": "to # | | personal fouls | #% |",
+   "nth": 0,
+   "table": "output/ref_summary.csv",
+   "where": {
+    "grain": "season",
+    "measure": "Personal"
+   },
+   "column": "persist_r",
+   "scale": 1,
    "abs": false
   },
   {
@@ -999,6 +1015,20 @@
    "abs": false
   },
   {
+   "token": "0.59",
+   "sign": "",
+   "before": "o # | | offensive fouls | #% |",
+   "nth": 0,
+   "table": "output/ref_summary.csv",
+   "where": {
+    "grain": "season",
+    "measure": "Offensive"
+   },
+   "column": "persist_r",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "0.49",
    "sign": "",
    "before": "| | offensive fouls | #% | # |",
@@ -1009,6 +1039,20 @@
     "measure": "Offensive"
    },
    "column": "persist_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.67",
+   "sign": "",
+   "before": "ffensive fouls | #% | # | # to",
+   "nth": 0,
+   "table": "output/ref_summary.csv",
+   "where": {
+    "grain": "season",
+    "measure": "Offensive"
+   },
+   "column": "persist_hi",
    "scale": 1,
    "abs": false
   },
@@ -1024,6 +1068,20 @@
    },
    "column": "spread_sd",
    "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.20",
+   "sign": "",
+   "before": "| # to # | | take fouls | #% |",
+   "nth": 0,
+   "table": "output/ref_summary.csv",
+   "where": {
+    "grain": "season",
+    "measure": "Personal Take"
+   },
+   "column": "persist_r",
+   "scale": 1,
    "abs": false
   },
   {
@@ -1069,6 +1127,48 @@
    "abs": false
   },
   {
+   "token": "0.58",
+   "sign": "",
+   "before": "defensive three seconds | #% |",
+   "nth": 0,
+   "table": "output/ref_summary.csv",
+   "where": {
+    "grain": "season",
+    "measure": "Defense 3 Second"
+   },
+   "column": "persist_r",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.48",
+   "sign": "",
+   "before": "nsive three seconds | #% | # |",
+   "nth": 0,
+   "table": "output/ref_summary.csv",
+   "where": {
+    "grain": "season",
+    "measure": "Defense 3 Second"
+   },
+   "column": "persist_lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.66",
+   "sign": "",
+   "before": " three seconds | #% | # | # to",
+   "nth": 0,
+   "table": "output/ref_summary.csv",
+   "where": {
+    "grain": "season",
+    "measure": "Defense 3 Second"
+   },
+   "column": "persist_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "39.2%",
    "sign": "",
    "before": "| # to # | | technical fouls |",
@@ -1080,6 +1180,20 @@
    },
    "column": "spread_sd",
    "scale": 100,
+   "abs": false
+  },
+  {
+   "token": "0.53",
+   "sign": "",
+   "before": "o # | | technical fouls | #% |",
+   "nth": 0,
+   "table": "output/ref_summary.csv",
+   "where": {
+    "grain": "season",
+    "measure": "technical"
+   },
+   "column": "persist_r",
+   "scale": 1,
    "abs": false
   },
   {
@@ -1097,9 +1211,23 @@
    "abs": false
   },
   {
+   "token": "0.61",
+   "sign": "",
+   "before": "echnical fouls | #% | # | # to",
+   "nth": 0,
+   "table": "output/ref_summary.csv",
+   "where": {
+    "grain": "season",
+    "measure": "technical"
+   },
+   "column": "persist_hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "1.225",
    "sign": "",
-   "before": "t fouls relative to crewmates,",
+   "before": "st shrunk ratio is S.Foster's,",
    "nth": 0,
    "table": "output/ref_leaders.csv",
    "where": {
@@ -1187,9 +1315,54 @@
    "abs": false
   },
   {
+   "token": "1.220",
+   "sign": "",
+   "before": "ewmates' # S.Wright is next at",
+   "nth": 0,
+   "table": "output/ref_leaders.csv",
+   "where": {
+    "measure": "total",
+    "side": "highest",
+    "rank": 2
+   },
+   "column": "shrunk",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "1.190",
+   "sign": "",
+   "before": "tes' # S.Wright is next at # (",
+   "nth": 0,
+   "table": "output/ref_leaders.csv",
+   "where": {
+    "measure": "total",
+    "side": "highest",
+    "rank": 2
+   },
+   "column": "lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "1.250",
+   "sign": "",
+   "before": " # S.Wright is next at # (# to",
+   "nth": 0,
+   "table": "output/ref_leaders.csv",
+   "where": {
+    "measure": "total",
+    "side": "highest",
+    "rank": 2
+   },
+   "column": "hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
    "token": "0.779",
    "sign": "",
-   "before": "' # B.Adair called the fewest,",
+   "before": "more. The lowest is B.Adair's,",
    "nth": 0,
    "table": "output/ref_leaders.csv",
    "where": {
@@ -1204,7 +1377,7 @@
   {
    "token": "0.749",
    "sign": "",
-   "before": "B.Adair called the fewest, # (",
+   "before": ". The lowest is B.Adair's, # (",
    "nth": 0,
    "table": "output/ref_leaders.csv",
    "where": {
@@ -1219,7 +1392,7 @@
   {
    "token": "0.810",
    "sign": "",
-   "before": "air called the fewest, # (# to",
+   "before": "e lowest is B.Adair's, # (# to",
    "nth": 0,
    "table": "output/ref_leaders.csv",
    "where": {
@@ -1234,7 +1407,7 @@
   {
    "token": "362",
    "sign": "",
-   "before": "r called the fewest, # (# to #",
+   "before": "lowest is B.Adair's, # (# to #",
    "nth": 0,
    "table": "output/ref_leaders.csv",
    "where": {
@@ -1273,6 +1446,89 @@
     "rank": 1
    },
    "column": "mate_pg",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.782",
+   "sign": "",
+   "before": "ates' # and S.Jelks is next at",
+   "nth": 0,
+   "table": "output/ref_leaders.csv",
+   "where": {
+    "measure": "total",
+    "side": "lowest",
+    "rank": 2
+   },
+   "column": "shrunk",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.737",
+   "sign": "",
+   "before": "' # and S.Jelks is next at # (",
+   "nth": 0,
+   "table": "output/ref_leaders.csv",
+   "where": {
+    "measure": "total",
+    "side": "lowest",
+    "rank": 2
+   },
+   "column": "lo",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "0.829",
+   "sign": "",
+   "before": "and S.Jelks is next at # (# to",
+   "nth": 0,
+   "table": "output/ref_leaders.csv",
+   "where": {
+    "measure": "total",
+    "side": "lowest",
+    "rank": 2
+   },
+   "column": "hi",
+   "scale": 1,
+   "abs": false
+  },
+  {
+   "token": "1.3",
+   "sign": "",
+   "before": "ame games. Officials differ by",
+   "nth": 0,
+   "table": "output/ref_summary.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "op": "sqrt",
+    "args": [
+     {
+      "table": "output/ref_summary.csv",
+      "where": {
+       "grain": "career",
+       "measure": "home_tilt"
+      },
+      "column": "tau2"
+     }
+    ]
+   }
+  },
+  {
+   "token": "0.29",
+   "sign": "",
+   "before": "om one season to the next (r =",
+   "nth": 0,
+   "table": "output/ref_summary.csv",
+   "where": {
+    "grain": "season",
+    "measure": "home_tilt"
+   },
+   "column": "persist_r",
    "scale": 1,
    "abs": false
   },
@@ -1380,7 +1636,7 @@
   {
    "token": "3.5",
    "sign": "+",
-   "before": "ll exclude it. The largest are",
+   "before": " The largest shrunk values are",
    "nth": 0,
    "table": "output/ref_home_tilt.csv",
    "where": {
@@ -1391,71 +1647,15 @@
    "abs": false
   },
   {
-   "token": "2.3",
-   "sign": "+",
-   "before": "it. The largest are # points (",
+   "token": "4.1",
+   "sign": "-",
+   "before": "shrunk values are # points and",
    "nth": 0,
    "table": "output/ref_home_tilt.csv",
    "where": {
-    "rank": 89
+    "rank": 1
    },
-   "column": "lo",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.67",
-   "sign": "",
-   "before": "ffensive fouls | #% | # | # to",
-   "nth": 0,
-   "table": "output/ref_summary.csv",
-   "where": {
-    "grain": "season",
-    "measure": "Offensive"
-   },
-   "column": "persist_hi",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.48",
-   "sign": "",
-   "before": "nsive three seconds | #% | # |",
-   "nth": 0,
-   "table": "output/ref_summary.csv",
-   "where": {
-    "grain": "season",
-    "measure": "Defense 3 Second"
-   },
-   "column": "persist_lo",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.66",
-   "sign": "",
-   "before": " three seconds | #% | # | # to",
-   "nth": 0,
-   "table": "output/ref_summary.csv",
-   "where": {
-    "grain": "season",
-    "measure": "Defense 3 Second"
-   },
-   "column": "persist_hi",
-   "scale": 1,
-   "abs": false
-  },
-  {
-   "token": "0.61",
-   "sign": "",
-   "before": "echnical fouls | #% | # | # to",
-   "nth": 0,
-   "table": "output/ref_summary.csv",
-   "where": {
-    "grain": "season",
-    "measure": "technical"
-   },
-   "column": "persist_hi",
+   "column": "shrunk",
    "scale": 1,
    "abs": false
   }

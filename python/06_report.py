@@ -211,27 +211,41 @@ def part3(rv: pl.DataFrame, car: pl.DataFrame, rs: pl.DataFrame, lead: pl.DataFr
                  f"{y['persist_lo']:.2f} to {y['persist_hi']:.2f} |")
     L.append("")
     lt = lead.filter(pl.col("measure") == "total")
-    hi, lo = lt.filter(pl.col("side") == "highest").row(0, named=True), \
-        lt.filter(pl.col("side") == "lowest").row(0, named=True)
+    side = {k: lt.filter(pl.col("side") == k).sort("rank") for k in ("highest", "lowest")}
+    hi, hi2 = side["highest"].row(0, named=True), side["highest"].row(1, named=True)
+    lo, lo2 = side["lowest"].row(0, named=True), side["lowest"].row(1, named=True)
 
     def per_game(r: dict) -> str:
         word = "more" if r["extra_pg"] > 0 else "fewer"
         a, b = sorted([abs(r["extra_lo"]), abs(r["extra_hi"])])
-        return (f"about {abs(r['extra_pg']):.1f} {word} fouls a game than the crewmates' "
-                f"average of {r['mate_pg']:.1f} ({a:.1f} to {b:.1f})")
-    L.append(f"Among officials with {REF_MIN_GAMES} or more crew games, {hi['official']} called "
-             f"the most fouls relative to crewmates: {hi['shrunk']:.3f} times the average of the "
+        return (f"about {abs(r['extra_pg']):.1f} {word} fouls a game ({a:.1f} to {b:.1f}) than "
+                f"the crewmates' average of {r['mate_pg']:.1f}")
+
+    def next_one(first: dict, second: dict) -> str:
+        # Whether the runner-up's estimate sits inside the leader's interval
+        # decides the wording: inside, the order of the two is not shown.
+        inside = first["lo"] <= second["shrunk"] <= first["hi"]
+        return (f"The next, {second['official']} at {second['shrunk']:.3f} "
+                f"({second['lo']:.3f} to {second['hi']:.3f}), is "
+                + ("inside that interval, so the order of the two is not established."
+                   if inside else "outside that interval."))
+    L.append(f"Among officials with {REF_MIN_GAMES} or more crew games, the highest shrunk value "
+             f"is {hi['official']}'s: {hi['shrunk']:.3f} times the average of the "
              f"two crewmates in the same games (95% interval {hi['lo']:.3f} to {hi['hi']:.3f}, "
-             f"{hi['games']} games), {per_game(hi)}. {lo['official']} called the fewest: "
-             f"{lo['shrunk']:.3f} ({lo['lo']:.3f} to {lo['hi']:.3f}, {lo['games']} games), "
-             f"{per_game(lo)}. These compare officials within the same games; they do not say "
-             f"how many fouls a whole game has when an official works it.")
+             f"{hi['games']} games), {per_game(hi)}. {next_one(hi, hi2)} The lowest is "
+             f"{lo['official']}'s: {lo['shrunk']:.3f} ({lo['lo']:.3f} to {lo['hi']:.3f}, "
+             f"{lo['games']} games), {per_game(lo)}. {next_one(lo, lo2)} These compare officials "
+             f"within the same games; they do not say how many fouls a whole game has when an "
+             f"official works it.")
     L.append("")
     hk = s.filter(pl.col("measure") == "home_tilt").row(0, named=True)
     hy = ss.filter(pl.col("measure") == "home_tilt").row(0, named=True)
-    excl = tilt.filter((pl.col("lo") > 0) | (pl.col("hi") < 0))
-    excl_raw = tilt.filter((pl.col("raw_lo") > 0) | (pl.col("raw_hi") < 0))
+    excl = tilt.filter(pl.col("excludes") == 1)
+    excl_raw = tilt.filter(pl.col("excludes_raw") == 1)
     top, bot = tilt.row(tilt.height - 1, named=True), tilt.row(0, named=True)
+    both = ("both of their shrunk intervals exclude zero"
+            if top["excludes"] == 1 and bot["excludes"] == 1
+            else "not both of their shrunk intervals exclude zero")
     L.append(f"**Home tilt.** The home team's share of an official's fouls, minus the home "
              f"share of the crewmates' fouls in the same games: above zero, the official calls "
              f"a larger share of fouls on the home team than the crewmates do. Officials differ "
@@ -241,12 +255,16 @@ def part3(rv: pl.DataFrame, car: pl.DataFrame, rs: pl.DataFrame, lead: pl.DataFr
              f"officials with {REF_MIN_GAMES} or more games have an interval that excludes zero; "
              f"if no official had a tilt, about {0.05 * tilt.height:.0f} would by chance. After "
              f"shrinkage, {excl.height} do (shrinkage pulls intervals toward zero, so a chance "
-             f"exclusion is rarer than one in 20). The largest are "
-             f"{top['shrunk']:+.1f} points ({top['lo']:+.1f} to {top['hi']:+.1f}) and "
-             f"{bot['shrunk']:+.1f} ({bot['lo']:+.1f} to {bot['hi']:+.1f}). Home tilt is "
+             f"exclusion is rarer than one in 20). The largest shrunk values are "
+             f"{top['shrunk']:+.1f} points and {bot['shrunk']:+.1f}, and {both}. Home tilt is "
              f"published without officials' names (`output/ref_home_tilt.csv`): it is relative "
              f"to crewmates, positions on the floor are not in the data, and any one interval "
-             f"that excludes zero can be chance, so it is not a measure of any official's bias.")
+             f"that excludes zero can be chance, so it is not a measure of any official's bias. "
+             f"The table gives each official's rank, shrunk value, and whether each interval "
+             f"excludes zero, but no unshrunk value or interval endpoints: an interval's width "
+             f"and the amount of shrinkage depend on how many fouls the official calls, which "
+             f"`output/ref_careers.csv` publishes by name, so they would match the rows to "
+             f"names.")
     L.append("")
     return L
 

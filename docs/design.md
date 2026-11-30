@@ -97,6 +97,31 @@ Made by Chester Ismay on November 11, 2026:
     with an assignment caveat; this study's measure attributes calls to one
     official, so it is closer to a claim about the person. Chosen over
     naming in both measures (A), no names anywhere (C), and spread only (D).
+
+    **Amended November 29, 2026 (approved by Chester Ismay): no per-official
+    intervals or unshrunk values.** The anonymous table could be matched to
+    names. Interval width tracks an official's call volume, and
+    `output/ref_careers.csv` publishes every official's calls by name: with
+    the rows sorted by unshrunk interval width (widest first) and the
+    named `total` rows (100 or more games) sorted by calls (fewest first),
+    pairing them by position named 77 of 89 rows correctly, including the
+    largest positive tilt (scored against the local named table). The
+    shrunk interval width and the shrinkage weight (shrunk / raw) also
+    named 77 of 89 each, so dropping the endpoints alone was not enough.
+    `output/ref_home_tilt.csv` now has rank, shrunk, excludes, and
+    excludes_raw only; the unshrunk value (raw) and lo, hi, raw_lo, and
+    raw_hi are dropped, and fig5 shows points only, colored by whether
+    the shrunk interval excludes zero. With every remaining column (or the
+    old ones alone) as the sort key, the best pairing named 0 to 5 of 89:
+    |raw - shrunk| 5, |raw| 4, |shrunk| 2, rank 0, excludes then |shrunk|
+    4, excludes_raw then |shrunk| 3, against a mean of 1.0 for a random
+    pairing (best of both sort directions, so slightly above chance by
+    construction). The aggregate spread (sd), year-to-year r, and the
+    counts of intervals that exclude zero stay published. The README and
+    story give the two extreme shrunk values without their intervals. No
+    seasons-level home tilt is published (only the aggregate row in
+    `output/ref_summary.csv`). Chosen over rounding raw, because shrunk /
+    raw recovers the shrinkage weight at any useful precision.
 20. **The public repo starts from one squashed commit** (November 11,
     2026). The history before it held the named home tilt, so it stays in
     the private `ismayc/fouls-study-private`, with the working findings and
@@ -165,4 +190,5 @@ Run by `run_checks.sh`; results as of November 10, 2026.
   for home tilt (`output/ref_summary.csv`).
 - **R against Python.** `R/fouls.R` reclassifies every call and reads every
   official from the shared events, and rebuilds all 14 tables;
-  `python/04_reconcile.py` finds 606,545 cells equal within 1e-9.
+  `python/04_reconcile.py` finds 643,517 cells equal within 1e-9 (as of
+  November 29, 2026, after the home-tilt columns were dropped).

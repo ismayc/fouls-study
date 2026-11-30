@@ -403,6 +403,8 @@ d <- big |> filter(measure == "home_tilt")
 d <- d[order(d$shrunk, d$official, method = "radix"), ] |>
   mutate(rank = row_number(), excludes = as.integer(lo > 0 | hi < 0),
          excludes_raw = as.integer(raw_lo > 0 | raw_hi < 0)) |>
-  select(rank, raw, shrunk, lo, hi, raw_lo, raw_hi, excludes, excludes_raw)
+  # No raw value or interval endpoints: interval width and shrunk / raw track
+  # call volume, which ref_careers publishes by name (decision 19 amendment).
+  select(rank, shrunk, excludes, excludes_raw)
 write_csv(d, file.path(OUT, "ref_home_tilt_r.csv"), na = "")
 message("done")
