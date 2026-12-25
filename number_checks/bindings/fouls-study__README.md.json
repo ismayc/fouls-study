@@ -1,0 +1,26 @@
+{
+ "bindings": [
+  {
+   "token": "90",
+   "sign": "",
+   "before": "mes on one date). - With about",
+   "nth": 0,
+   "table": "output/ref_home_tilt.csv",
+   "where": {},
+   "column": "expr",
+   "scale": 1,
+   "abs": false,
+   "expr": {
+    "op": "round",
+    "args": [
+     {
+      "table": "output/ref_home_tilt.csv",
+      "where": {},
+      "column": "__rows__"
+     },
+     -1
+    ]
+   }
+  }
+ ]
+}

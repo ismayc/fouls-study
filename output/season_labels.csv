@@ -1,0 +1,2343 @@
+league,year,season,actionType,subType,family,n
+nba,1996,1996-97,Foul,Shooting,Shooting,23554
+nba,1996,1996-97,Foul,Personal,Personal,21025
+nba,1996,1996-97,Foul,Offensive,Offensive,3645
+nba,1996,1996-97,Foul,Loose Ball,Loose Ball,3593
+nba,1996,1996-97,Foul,Technical,Technical,852
+nba,1996,1996-97,Foul,Defense 3 Second,Defense 3 Second,818
+nba,1996,1996-97,Foul,Double Personal,Double Personal,188
+nba,1996,1996-97,Foul,Flagrant Type 1,Flagrant Type 1,132
+nba,1996,1996-97,Foul,Double Technical,Double Technical,127
+nba,1996,1996-97,Foul,Clear Path,Clear Path,124
+nba,1996,1996-97,Foul,Inbound,Inbound,30
+nba,1996,1996-97,Foul,Hanging Technical,Hanging Technical,17
+nba,1996,1996-97,Foul,Away From Play,Away From Play,16
+nba,1996,1996-97,Foul,Delay Technical,Delay Technical,12
+nba,1996,1996-97,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,5
+nba,1996,1996-97,Foul,Flagrant Type 2,Flagrant Type 2,3
+nba,1996,1996-97,Foul,Elbow,Elbow,1
+nba,1996,1996-97,Foul,Punching,Punching,1
+nba,1996,1996-97,Turnover,Traveling,Traveling,3648
+nba,1996,1996-97,Turnover,Shot Clock Turnover,Shot clock,1349
+nba,1996,1996-97,Turnover,3 Second Violation,Offensive 3 seconds,923
+nba,1996,1996-97,Turnover,Double Dribble,Double dribble,134
+nba,1996,1996-97,Turnover,Backcourt Turnover,Backcourt,132
+nba,1996,1996-97,Turnover,Offensive Goaltending,Offensive goaltending,119
+nba,1996,1996-97,Turnover,Discontinue Dribble,Discontinued dribble,88
+nba,1996,1996-97,Turnover,5 Second Violation,5 seconds,38
+nba,1996,1996-97,Turnover,Lane Violation,Lane (turnover),37
+nba,1996,1996-97,Turnover,8 Second Violation,8 seconds,32
+nba,1996,1996-97,Turnover,Inbound Turnover,Inbound,29
+nba,1996,1996-97,Turnover,Isolation Violation,Isolation,27
+nba,1996,1996-97,Turnover,Jump Ball Violation,Jump ball (turnover),10
+nba,1996,1996-97,Turnover,Kicked Ball Violation,Kicked ball (turnover),7
+nba,1996,1996-97,Violation,Defensive Goaltending,Defensive goaltending,1358
+nba,1996,1996-97,Violation,Lane,Lane,825
+nba,1996,1996-97,Violation,Double Lane,Double lane,637
+nba,1996,1996-97,Violation,Delay Of Game,Delay of game,463
+nba,1996,1996-97,Violation,Jump Ball,Jump ball,63
+nba,1996,1996-97,Violation,Kicked Ball,Kicked ball,52
+nba,1997,1997-98,Foul,Shooting,Shooting,24447
+nba,1997,1997-98,Foul,Personal,Personal,20700
+nba,1997,1997-98,Foul,Loose Ball,Loose Ball,3821
+nba,1997,1997-98,Foul,Offensive,Offensive,3513
+nba,1997,1997-98,Foul,Technical,Technical,970
+nba,1997,1997-98,Foul,Defense 3 Second,Defense 3 Second,704
+nba,1997,1997-98,Foul,Double Personal,Double Personal,208
+nba,1997,1997-98,Foul,Clear Path,Clear Path,138
+nba,1997,1997-98,Foul,Flagrant Type 1,Flagrant Type 1,132
+nba,1997,1997-98,Foul,Double Technical,Double Technical,111
+nba,1997,1997-98,Foul,Inbound,Inbound,37
+nba,1997,1997-98,Foul,Away From Play,Away From Play,22
+nba,1997,1997-98,Foul,Hanging Technical,Hanging Technical,22
+nba,1997,1997-98,Foul,Taunting Technical,Taunting Technical,22
+nba,1997,1997-98,Foul,Delay Technical,Delay Technical,9
+nba,1997,1997-98,Foul,Flagrant Type 2,Flagrant Type 2,8
+nba,1997,1997-98,Foul,Elbow,Elbow,2
+nba,1997,1997-98,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+nba,1997,1997-98,Foul,Punching,Punching,1
+nba,1997,1997-98,Turnover,Traveling,Traveling,2848
+nba,1997,1997-98,Turnover,Shot Clock Turnover,Shot clock,1417
+nba,1997,1997-98,Turnover,3 Second Violation,Offensive 3 seconds,748
+nba,1997,1997-98,Turnover,Backcourt Turnover,Backcourt,149
+nba,1997,1997-98,Turnover,Double Dribble,Double dribble,134
+nba,1997,1997-98,Turnover,Offensive Goaltending,Offensive goaltending,133
+nba,1997,1997-98,Turnover,Discontinue Dribble,Discontinued dribble,120
+nba,1997,1997-98,Turnover,5 Second Violation,5 seconds,39
+nba,1997,1997-98,Turnover,Inbound Turnover,Inbound,30
+nba,1997,1997-98,Turnover,Lane Violation,Lane (turnover),30
+nba,1997,1997-98,Turnover,8 Second Violation,8 seconds,28
+nba,1997,1997-98,Turnover,Isolation Violation,Isolation,7
+nba,1997,1997-98,Turnover,Kicked Ball Violation,Kicked ball (turnover),5
+nba,1997,1997-98,Turnover,Jump Ball Violation,Jump ball (turnover),4
+nba,1997,1997-98,Violation,Defensive Goaltending,Defensive goaltending,1238
+nba,1997,1997-98,Violation,Double Lane,Double lane,709
+nba,1997,1997-98,Violation,Lane,Lane,671
+nba,1997,1997-98,Violation,Delay Of Game,Delay of game,457
+nba,1997,1997-98,Violation,Jump Ball,Jump ball,87
+nba,1997,1997-98,Violation,Kicked Ball,Kicked ball,43
+nba,1997,1997-98,Violation,"",Unlabeled,1
+nba,1998,1998-99,Foul,Shooting,Shooting,14592
+nba,1998,1998-99,Foul,Personal,Personal,12419
+nba,1998,1998-99,Foul,Offensive,Offensive,2471
+nba,1998,1998-99,Foul,Loose Ball,Loose Ball,2288
+nba,1998,1998-99,Foul,Technical,Technical,558
+nba,1998,1998-99,Foul,Defense 3 Second,Defense 3 Second,302
+nba,1998,1998-99,Foul,Double Personal,Double Personal,96
+nba,1998,1998-99,Foul,Clear Path,Clear Path,93
+nba,1998,1998-99,Foul,Flagrant Type 1,Flagrant Type 1,88
+nba,1998,1998-99,Foul,Double Technical,Double Technical,81
+nba,1998,1998-99,Foul,Away From Play,Away From Play,29
+nba,1998,1998-99,Foul,Inbound,Inbound,20
+nba,1998,1998-99,Foul,Flagrant Type 2,Flagrant Type 2,11
+nba,1998,1998-99,Foul,Hanging Technical,Hanging Technical,11
+nba,1998,1998-99,Foul,Delay Technical,Delay Technical,8
+nba,1998,1998-99,Foul,Taunting Technical,Taunting Technical,5
+nba,1998,1998-99,Foul,Elbow,Elbow,1
+nba,1998,1998-99,Foul,Punching,Punching,1
+nba,1998,1998-99,Turnover,Traveling,Traveling,1535
+nba,1998,1998-99,Turnover,Shot Clock Turnover,Shot clock,914
+nba,1998,1998-99,Turnover,3 Second Violation,Offensive 3 seconds,359
+nba,1998,1998-99,Turnover,Backcourt Turnover,Backcourt,103
+nba,1998,1998-99,Turnover,Offensive Goaltending,Offensive goaltending,79
+nba,1998,1998-99,Turnover,Discontinue Dribble,Discontinued dribble,75
+nba,1998,1998-99,Turnover,Double Dribble,Double dribble,73
+nba,1998,1998-99,Turnover,5 Second Violation,5 seconds,24
+nba,1998,1998-99,Turnover,Lane Violation,Lane (turnover),17
+nba,1998,1998-99,Turnover,Inbound Turnover,Inbound,13
+nba,1998,1998-99,Turnover,8 Second Violation,8 seconds,12
+nba,1998,1998-99,Turnover,Isolation Violation,Isolation,7
+nba,1998,1998-99,Turnover,Kicked Ball Violation,Kicked ball (turnover),6
+nba,1998,1998-99,Turnover,Illegal Assist Turnover,Illegal assist,4
+nba,1998,1998-99,Turnover,Jump Ball Violation,Jump ball (turnover),3
+nba,1998,1998-99,Violation,Defensive Goaltending,Defensive goaltending,670
+nba,1998,1998-99,Violation,Double Lane,Double lane,513
+nba,1998,1998-99,Violation,Lane,Lane,381
+nba,1998,1998-99,Violation,Delay Of Game,Delay of game,246
+nba,1998,1998-99,Violation,Jump Ball,Jump ball,42
+nba,1998,1998-99,Violation,Kicked Ball,Kicked ball,17
+nba,1999,1999-00,Foul,Personal,Personal,22851
+nba,1999,1999-00,Foul,Shooting,Shooting,22697
+nba,1999,1999-00,Foul,Offensive,Offensive,5621
+nba,1999,1999-00,Foul,Loose Ball,Loose Ball,3734
+nba,1999,1999-00,Foul,Technical,Technical,1095
+nba,1999,1999-00,Foul,Defense 3 Second,Defense 3 Second,444
+nba,1999,1999-00,Foul,Flagrant Type 1,Flagrant Type 1,154
+nba,1999,1999-00,Foul,Clear Path,Clear Path,123
+nba,1999,1999-00,Foul,Double Technical,Double Technical,85
+nba,1999,1999-00,Foul,Double Personal,Double Personal,71
+nba,1999,1999-00,Foul,Away From Play,Away From Play,41
+nba,1999,1999-00,Foul,Inbound,Inbound,34
+nba,1999,1999-00,Foul,Delay Technical,Delay Technical,21
+nba,1999,1999-00,Foul,Taunting Technical,Taunting Technical,20
+nba,1999,1999-00,Foul,Hanging Technical,Hanging Technical,19
+nba,1999,1999-00,Foul,Flagrant Type 2,Flagrant Type 2,9
+nba,1999,1999-00,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,3
+nba,1999,1999-00,Foul,Elbow,Elbow,1
+nba,1999,1999-00,Foul,Punching,Punching,1
+nba,1999,1999-00,Turnover,Traveling,Traveling,2460
+nba,1999,1999-00,Turnover,Shot Clock Turnover,Shot clock,1320
+nba,1999,1999-00,Turnover,3 Second Violation,Offensive 3 seconds,626
+nba,1999,1999-00,Turnover,Discontinue Dribble,Discontinued dribble,409
+nba,1999,1999-00,Turnover,Offensive Goaltending,Offensive goaltending,146
+nba,1999,1999-00,Turnover,Backcourt Turnover,Backcourt,123
+nba,1999,1999-00,Turnover,Double Dribble,Double dribble,104
+nba,1999,1999-00,Turnover,5 Second Violation,5 seconds,62
+nba,1999,1999-00,Turnover,Lane Violation,Lane (turnover),37
+nba,1999,1999-00,Turnover,Inbound Turnover,Inbound,20
+nba,1999,1999-00,Turnover,8 Second Violation,8 seconds,14
+nba,1999,1999-00,Turnover,Kicked Ball Violation,Kicked ball (turnover),10
+nba,1999,1999-00,Turnover,Jump Ball Violation,Jump ball (turnover),5
+nba,1999,1999-00,Turnover,Illegal Assist Turnover,Illegal assist,3
+nba,1999,1999-00,Turnover,Isolation Violation,Isolation,3
+nba,1999,1999-00,Violation,Defensive Goaltending,Defensive goaltending,994
+nba,1999,1999-00,Violation,Lane,Lane,673
+nba,1999,1999-00,Violation,Double Lane,Double lane,589
+nba,1999,1999-00,Violation,Delay Of Game,Delay of game,507
+nba,1999,1999-00,Violation,Jump Ball,Jump ball,60
+nba,1999,1999-00,Violation,Kicked Ball,Kicked ball,17
+nba,2000,2000-01,Foul,Shooting,Shooting,22920
+nba,2000,2000-01,Foul,Personal,Personal,21172
+nba,2000,2000-01,Foul,Offensive,Offensive,5024
+nba,2000,2000-01,Foul,Loose Ball,Loose Ball,3483
+nba,2000,2000-01,Foul,Technical,Technical,1136
+nba,2000,2000-01,Foul,Defense 3 Second,Defense 3 Second,735
+nba,2000,2000-01,Foul,Flagrant Type 1,Flagrant Type 1,161
+nba,2000,2000-01,Foul,Double Technical,Double Technical,124
+nba,2000,2000-01,Foul,Clear Path,Clear Path,117
+nba,2000,2000-01,Foul,Double Personal,Double Personal,83
+nba,2000,2000-01,Foul,Away From Play,Away From Play,51
+nba,2000,2000-01,Foul,Inbound,Inbound,40
+nba,2000,2000-01,Foul,Hanging Technical,Hanging Technical,33
+nba,2000,2000-01,Foul,Taunting Technical,Taunting Technical,24
+nba,2000,2000-01,Foul,Delay Technical,Delay Technical,14
+nba,2000,2000-01,Foul,Flagrant Type 2,Flagrant Type 2,8
+nba,2000,2000-01,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,7
+nba,2000,2000-01,Foul,Elbow,Elbow,2
+nba,2000,2000-01,Turnover,Traveling,Traveling,2144
+nba,2000,2000-01,Turnover,Shot Clock Turnover,Shot clock,1434
+nba,2000,2000-01,Turnover,3 Second Violation,Offensive 3 seconds,795
+nba,2000,2000-01,Turnover,Palming Turnover,Palming,294
+nba,2000,2000-01,Turnover,Discontinue Dribble,Discontinued dribble,204
+nba,2000,2000-01,Turnover,Offensive Goaltending,Offensive goaltending,157
+nba,2000,2000-01,Turnover,Backcourt Turnover,Backcourt,122
+nba,2000,2000-01,Turnover,Double Dribble,Double dribble,107
+nba,2000,2000-01,Turnover,Lane Violation,Lane (turnover),44
+nba,2000,2000-01,Turnover,5 Second Violation,5 seconds,36
+nba,2000,2000-01,Turnover,Inbound Turnover,Inbound,35
+nba,2000,2000-01,Turnover,8 Second Violation,8 seconds,23
+nba,2000,2000-01,Turnover,Kicked Ball Violation,Kicked ball (turnover),11
+nba,2000,2000-01,Turnover,Illegal Assist Turnover,Illegal assist,10
+nba,2000,2000-01,Turnover,Isolation Violation,Isolation,5
+nba,2000,2000-01,Turnover,Jump Ball Violation,Jump ball (turnover),5
+nba,2000,2000-01,Violation,Defensive Goaltending,Defensive goaltending,1252
+nba,2000,2000-01,Violation,Lane,Lane,626
+nba,2000,2000-01,Violation,Double Lane,Double lane,544
+nba,2000,2000-01,Violation,Delay Of Game,Delay of game,350
+nba,2000,2000-01,Violation,Jump Ball,Jump ball,99
+nba,2000,2000-01,Violation,Kicked Ball,Kicked ball,32
+nba,2001,2001-02,Foul,Shooting,Shooting,22601
+nba,2001,2001-02,Foul,Personal,Personal,19003
+nba,2001,2001-02,Foul,Offensive,Offensive,4663
+nba,2001,2001-02,Foul,Loose Ball,Loose Ball,3581
+nba,2001,2001-02,Foul,Technical,Technical,1068
+nba,2001,2001-02,Foul,Defense 3 Second,Defense 3 Second,976
+nba,2001,2001-02,Foul,Flagrant Type 1,Flagrant Type 1,188
+nba,2001,2001-02,Foul,Double Technical,Double Technical,150
+nba,2001,2001-02,Foul,Double Personal,Double Personal,134
+nba,2001,2001-02,Foul,Clear Path,Clear Path,93
+nba,2001,2001-02,Foul,Away From Play,Away From Play,51
+nba,2001,2001-02,Foul,Inbound,Inbound,32
+nba,2001,2001-02,Foul,Taunting Technical,Taunting Technical,30
+nba,2001,2001-02,Foul,Hanging Technical,Hanging Technical,20
+nba,2001,2001-02,Foul,Flagrant Type 2,Flagrant Type 2,15
+nba,2001,2001-02,Foul,Delay Technical,Delay Technical,6
+nba,2001,2001-02,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,4
+nba,2001,2001-02,Foul,Elbow,Elbow,1
+nba,2001,2001-02,Foul,Punching,Punching,1
+nba,2001,2001-02,Turnover,Traveling,Traveling,1654
+nba,2001,2001-02,Turnover,Shot Clock Turnover,Shot clock,1423
+nba,2001,2001-02,Turnover,3 Second Violation,Offensive 3 seconds,674
+nba,2001,2001-02,Turnover,Backcourt Turnover,Backcourt,143
+nba,2001,2001-02,Turnover,Discontinue Dribble,Discontinued dribble,97
+nba,2001,2001-02,Turnover,Double Dribble,Double dribble,95
+nba,2001,2001-02,Turnover,Offensive Goaltending,Offensive goaltending,91
+nba,2001,2001-02,Turnover,Palming Turnover,Palming,87
+nba,2001,2001-02,Turnover,8 Second Violation,8 seconds,61
+nba,2001,2001-02,Turnover,Lane Violation,Lane (turnover),28
+nba,2001,2001-02,Turnover,5 Second Violation,5 seconds,24
+nba,2001,2001-02,Turnover,Inbound Turnover,Inbound,21
+nba,2001,2001-02,Turnover,Illegal Assist Turnover,Illegal assist,9
+nba,2001,2001-02,Turnover,Kicked Ball Violation,Kicked ball (turnover),6
+nba,2001,2001-02,Turnover,Jump Ball Violation,Jump ball (turnover),2
+nba,2001,2001-02,Turnover,Isolation Violation,Isolation,1
+nba,2001,2001-02,Violation,Defensive Goaltending,Defensive goaltending,674
+nba,2001,2001-02,Violation,Kicked Ball,Kicked ball,473
+nba,2001,2001-02,Violation,Delay Of Game,Delay of game,286
+nba,2001,2001-02,Violation,Lane,Lane,95
+nba,2001,2001-02,Violation,Jump Ball,Jump ball,24
+nba,2001,2001-02,Violation,"",Unlabeled,1
+nba,2002,2002-03,Foul,Shooting,Shooting,23022
+nba,2002,2002-03,Foul,Personal,Personal,19911
+nba,2002,2002-03,Foul,Offensive,Offensive,4684
+nba,2002,2002-03,Foul,Loose Ball,Loose Ball,3579
+nba,2002,2002-03,Foul,Defense 3 Second,Defense 3 Second,1042
+nba,2002,2002-03,Foul,Technical,Technical,959
+nba,2002,2002-03,Foul,Flagrant Type 1,Flagrant Type 1,166
+nba,2002,2002-03,Foul,Double Technical,Double Technical,138
+nba,2002,2002-03,Foul,Double Personal,Double Personal,84
+nba,2002,2002-03,Foul,Clear Path,Clear Path,68
+nba,2002,2002-03,Foul,Away From Play,Away From Play,57
+nba,2002,2002-03,Foul,Inbound,Inbound,28
+nba,2002,2002-03,Foul,Hanging Technical,Hanging Technical,25
+nba,2002,2002-03,Foul,Delay Technical,Delay Technical,14
+nba,2002,2002-03,Foul,Taunting Technical,Taunting Technical,11
+nba,2002,2002-03,Foul,Flagrant Type 2,Flagrant Type 2,6
+nba,2002,2002-03,Foul,Elbow,Elbow,1
+nba,2002,2002-03,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+nba,2002,2002-03,Turnover,Traveling,Traveling,2123
+nba,2002,2002-03,Turnover,Shot Clock Turnover,Shot clock,1421
+nba,2002,2002-03,Turnover,3 Second Violation,Offensive 3 seconds,684
+nba,2002,2002-03,Turnover,Backcourt Turnover,Backcourt,127
+nba,2002,2002-03,Turnover,Offensive Goaltending,Offensive goaltending,114
+nba,2002,2002-03,Turnover,Double Dribble,Double dribble,102
+nba,2002,2002-03,Turnover,Discontinue Dribble,Discontinued dribble,94
+nba,2002,2002-03,Turnover,Palming Turnover,Palming,80
+nba,2002,2002-03,Turnover,Lane Violation,Lane (turnover),66
+nba,2002,2002-03,Turnover,8 Second Violation,8 seconds,58
+nba,2002,2002-03,Turnover,5 Second Violation,5 seconds,30
+nba,2002,2002-03,Turnover,Inbound Turnover,Inbound,22
+nba,2002,2002-03,Turnover,Illegal Assist Turnover,Illegal assist,8
+nba,2002,2002-03,Turnover,Jump Ball Violation,Jump ball (turnover),5
+nba,2002,2002-03,Turnover,Kicked Ball Violation,Kicked ball (turnover),5
+nba,2002,2002-03,Violation,Defensive Goaltending,Defensive goaltending,621
+nba,2002,2002-03,Violation,Kicked Ball,Kicked ball,541
+nba,2002,2002-03,Violation,Delay Of Game,Delay of game,281
+nba,2002,2002-03,Violation,Lane,Lane,206
+nba,2002,2002-03,Violation,Jump Ball,Jump ball,28
+nba,2003,2003-04,Foul,Shooting,Shooting,23110
+nba,2003,2003-04,Foul,Personal,Personal,19402
+nba,2003,2003-04,Foul,Offensive,Offensive,4710
+nba,2003,2003-04,Foul,Loose Ball,Loose Ball,3375
+nba,2003,2003-04,Foul,Technical,Technical,912
+nba,2003,2003-04,Foul,Defense 3 Second,Defense 3 Second,765
+nba,2003,2003-04,Foul,Double Technical,Double Technical,114
+nba,2003,2003-04,Foul,Flagrant Type 1,Flagrant Type 1,99
+nba,2003,2003-04,Foul,Clear Path,Clear Path,83
+nba,2003,2003-04,Foul,Double Personal,Double Personal,52
+nba,2003,2003-04,Foul,Away From Play,Away From Play,50
+nba,2003,2003-04,Foul,Inbound,Inbound,29
+nba,2003,2003-04,Foul,Hanging Technical,Hanging Technical,17
+nba,2003,2003-04,Foul,Taunting Technical,Taunting Technical,11
+nba,2003,2003-04,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,7
+nba,2003,2003-04,Foul,Delay Technical,Delay Technical,6
+nba,2003,2003-04,Foul,Flagrant Type 2,Flagrant Type 2,6
+nba,2003,2003-04,Foul,Elbow,Elbow,2
+nba,2003,2003-04,Foul,Punching,Punching,1
+nba,2003,2003-04,Turnover,Traveling,Traveling,1784
+nba,2003,2003-04,Turnover,Shot Clock Turnover,Shot clock,1633
+nba,2003,2003-04,Turnover,3 Second Violation,Offensive 3 seconds,653
+nba,2003,2003-04,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,528
+nba,2003,2003-04,Turnover,Backcourt Turnover,Backcourt,152
+nba,2003,2003-04,Turnover,Double Dribble,Double dribble,118
+nba,2003,2003-04,Turnover,Offensive Goaltending,Offensive goaltending,103
+nba,2003,2003-04,Turnover,Discontinue Dribble,Discontinued dribble,75
+nba,2003,2003-04,Turnover,8 Second Violation,8 seconds,74
+nba,2003,2003-04,Turnover,Palming Turnover,Palming,72
+nba,2003,2003-04,Turnover,Lane Violation,Lane (turnover),56
+nba,2003,2003-04,Turnover,Inbound Turnover,Inbound,30
+nba,2003,2003-04,Turnover,5 Second Violation,5 seconds,21
+nba,2003,2003-04,Turnover,Illegal Assist Turnover,Illegal assist,10
+nba,2003,2003-04,Turnover,5 Second Inbound Turnover,5 seconds,3
+nba,2003,2003-04,Turnover,Swinging Elbows Turnover,Swinging elbows,3
+nba,2003,2003-04,Turnover,Basket from Below Turnover,Basket from below,2
+nba,2003,2003-04,Turnover,Jump Ball Violation,Jump ball (turnover),2
+nba,2003,2003-04,Turnover,Punched Ball Turnover,Punched ball,1
+nba,2003,2003-04,Violation,Kicked Ball,Kicked ball,607
+nba,2003,2003-04,Violation,Defensive Goaltending,Defensive goaltending,602
+nba,2003,2003-04,Violation,Delay Of Game,Delay of game,324
+nba,2003,2003-04,Violation,Lane,Lane,139
+nba,2003,2003-04,Violation,Jump Ball,Jump ball,20
+nba,2004,2004-05,Foul,Shooting,Shooting,25685
+nba,2004,2004-05,Foul,Personal,Personal,21076
+nba,2004,2004-05,Foul,Offensive,Offensive,5035
+nba,2004,2004-05,Foul,Loose Ball,Loose Ball,3542
+nba,2004,2004-05,Foul,Technical,Technical,1026
+nba,2004,2004-05,Foul,Defense 3 Second,Defense 3 Second,744
+nba,2004,2004-05,Foul,Double Technical,Double Technical,127
+nba,2004,2004-05,Foul,Flagrant Type 1,Flagrant Type 1,77
+nba,2004,2004-05,Foul,Clear Path,Clear Path,68
+nba,2004,2004-05,Foul,Away From Play,Away From Play,64
+nba,2004,2004-05,Foul,Double Personal,Double Personal,45
+nba,2004,2004-05,Foul,Hanging Technical,Hanging Technical,25
+nba,2004,2004-05,Foul,Inbound,Inbound,22
+nba,2004,2004-05,Foul,Delay Technical,Delay Technical,9
+nba,2004,2004-05,Foul,Flagrant Type 2,Flagrant Type 2,9
+nba,2004,2004-05,Foul,Taunting Technical,Taunting Technical,8
+nba,2004,2004-05,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,4
+nba,2004,2004-05,Foul,Elbow,Elbow,2
+nba,2004,2004-05,Foul,Punching,Punching,1
+nba,2004,2004-05,Turnover,Traveling,Traveling,2131
+nba,2004,2004-05,Turnover,Shot Clock Turnover,Shot clock,1499
+nba,2004,2004-05,Turnover,3 Second Violation,Offensive 3 seconds,740
+nba,2004,2004-05,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,545
+nba,2004,2004-05,Turnover,Offensive Goaltending,Offensive goaltending,156
+nba,2004,2004-05,Turnover,Backcourt Turnover,Backcourt,138
+nba,2004,2004-05,Turnover,Discontinue Dribble,Discontinued dribble,120
+nba,2004,2004-05,Turnover,Palming Turnover,Palming,115
+nba,2004,2004-05,Turnover,Double Dribble,Double dribble,114
+nba,2004,2004-05,Turnover,Lane Violation,Lane (turnover),60
+nba,2004,2004-05,Turnover,8 Second Violation,8 seconds,39
+nba,2004,2004-05,Turnover,Inbound Turnover,Inbound,34
+nba,2004,2004-05,Turnover,5 Second Inbound Turnover,5 seconds,18
+nba,2004,2004-05,Turnover,Illegal Assist Turnover,Illegal assist,18
+nba,2004,2004-05,Turnover,5 Second Violation,5 seconds,9
+nba,2004,2004-05,Turnover,Jump Ball Violation,Jump ball (turnover),8
+nba,2004,2004-05,Turnover,Basket from Below Turnover,Basket from below,1
+nba,2004,2004-05,Turnover,Kicked Ball Violation,Kicked ball (turnover),1
+nba,2004,2004-05,Turnover,Opposite Basket Turnover,Opposite basket,1
+nba,2004,2004-05,Violation,Defensive Goaltending,Defensive goaltending,714
+nba,2004,2004-05,Violation,Kicked Ball,Kicked ball,672
+nba,2004,2004-05,Violation,Delay Of Game,Delay of game,340
+nba,2004,2004-05,Violation,Lane,Lane,138
+nba,2004,2004-05,Violation,Jump Ball,Jump ball,42
+nba,2005,2005-06,Foul,Shooting,Shooting,26022
+nba,2005,2005-06,Foul,Personal,Personal,21070
+nba,2005,2005-06,Foul,Offensive,Offensive,5306
+nba,2005,2005-06,Foul,Loose Ball,Loose Ball,3248
+nba,2005,2005-06,Foul,Defense 3 Second,Defense 3 Second,1022
+nba,2005,2005-06,Foul,Technical,Technical,816
+nba,2005,2005-06,Foul,Flagrant Type 1,Flagrant Type 1,104
+nba,2005,2005-06,Foul,Double Technical,Double Technical,80
+nba,2005,2005-06,Foul,Clear Path,Clear Path,69
+nba,2005,2005-06,Foul,Away From Play,Away From Play,54
+nba,2005,2005-06,Foul,Double Personal,Double Personal,41
+nba,2005,2005-06,Foul,Hanging Technical,Hanging Technical,40
+nba,2005,2005-06,Foul,Inbound,Inbound,25
+nba,2005,2005-06,Foul,Delay Technical,Delay Technical,17
+nba,2005,2005-06,Foul,Taunting Technical,Taunting Technical,12
+nba,2005,2005-06,Foul,Flagrant Type 2,Flagrant Type 2,6
+nba,2005,2005-06,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,3
+nba,2005,2005-06,Turnover,Traveling,Traveling,2731
+nba,2005,2005-06,Turnover,Shot Clock Turnover,Shot clock,1469
+nba,2005,2005-06,Turnover,3 Second Violation,Offensive 3 seconds,825
+nba,2005,2005-06,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,608
+nba,2005,2005-06,Turnover,Palming Turnover,Palming,186
+nba,2005,2005-06,Turnover,Discontinue Dribble,Discontinued dribble,168
+nba,2005,2005-06,Turnover,Offensive Goaltending,Offensive goaltending,166
+nba,2005,2005-06,Turnover,Backcourt Turnover,Backcourt,137
+nba,2005,2005-06,Turnover,Double Dribble,Double dribble,101
+nba,2005,2005-06,Turnover,8 Second Violation,8 seconds,52
+nba,2005,2005-06,Turnover,Lane Violation,Lane (turnover),49
+nba,2005,2005-06,Turnover,Inbound Turnover,Inbound,22
+nba,2005,2005-06,Turnover,5 Second Inbound Turnover,5 seconds,21
+nba,2005,2005-06,Turnover,Kicked Ball Violation,Kicked ball (turnover),16
+nba,2005,2005-06,Turnover,5 Second Violation,5 seconds,9
+nba,2005,2005-06,Turnover,Illegal Assist Turnover,Illegal assist,9
+nba,2005,2005-06,Turnover,Jump Ball Violation,Jump ball (turnover),4
+nba,2005,2005-06,Turnover,Swinging Elbows Turnover,Swinging elbows,4
+nba,2005,2005-06,Turnover,Basket from Below Turnover,Basket from below,3
+nba,2005,2005-06,Turnover,Isolation Violation,Isolation,1
+nba,2005,2005-06,Turnover,Punched Ball Turnover,Punched ball,1
+nba,2005,2005-06,Violation,Defensive Goaltending,Defensive goaltending,637
+nba,2005,2005-06,Violation,Kicked Ball,Kicked ball,606
+nba,2005,2005-06,Violation,Delay Of Game,Delay of game,335
+nba,2005,2005-06,Violation,Lane,Lane,136
+nba,2005,2005-06,Violation,Jump Ball,Jump ball,47
+nba,2006,2006-07,Foul,Shooting,Shooting,26479
+nba,2006,2006-07,Foul,Personal,Personal,19190
+nba,2006,2006-07,Foul,Offensive,Offensive,5395
+nba,2006,2006-07,Foul,Loose Ball,Loose Ball,3269
+nba,2006,2006-07,Foul,Defense 3 Second,Defense 3 Second,1152
+nba,2006,2006-07,Foul,Technical,Technical,956
+nba,2006,2006-07,Foul,Flagrant Type 1,Flagrant Type 1,98
+nba,2006,2006-07,Foul,Clear Path,Clear Path,76
+nba,2006,2006-07,Foul,Double Technical,Double Technical,70
+nba,2006,2006-07,Foul,Away From Play,Away From Play,41
+nba,2006,2006-07,Foul,Inbound,Inbound,30
+nba,2006,2006-07,Foul,Delay Technical,Delay Technical,21
+nba,2006,2006-07,Foul,Hanging Technical,Hanging Technical,20
+nba,2006,2006-07,Foul,Double Personal,Double Personal,17
+nba,2006,2006-07,Foul,Flagrant Type 2,Flagrant Type 2,11
+nba,2006,2006-07,Foul,Taunting Technical,Taunting Technical,10
+nba,2006,2006-07,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,3
+nba,2006,2006-07,Turnover,Traveling,Traveling,3920
+nba,2006,2006-07,Turnover,Shot Clock Turnover,Shot clock,1425
+nba,2006,2006-07,Turnover,3 Second Violation,Offensive 3 seconds,1091
+nba,2006,2006-07,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,610
+nba,2006,2006-07,Turnover,Palming Turnover,Palming,352
+nba,2006,2006-07,Turnover,Discontinue Dribble,Discontinued dribble,309
+nba,2006,2006-07,Turnover,Offensive Goaltending,Offensive goaltending,160
+nba,2006,2006-07,Turnover,Backcourt Turnover,Backcourt,154
+nba,2006,2006-07,Turnover,Double Dribble,Double dribble,95
+nba,2006,2006-07,Turnover,Lane Violation,Lane (turnover),52
+nba,2006,2006-07,Turnover,8 Second Violation,8 seconds,33
+nba,2006,2006-07,Turnover,Inbound Turnover,Inbound,32
+nba,2006,2006-07,Turnover,5 Second Inbound Turnover,5 seconds,27
+nba,2006,2006-07,Turnover,Kicked Ball Violation,Kicked ball (turnover),27
+nba,2006,2006-07,Turnover,5 Second Violation,5 seconds,9
+nba,2006,2006-07,Turnover,Jump Ball Violation,Jump ball (turnover),7
+nba,2006,2006-07,Turnover,Illegal Assist Turnover,Illegal assist,5
+nba,2006,2006-07,Turnover,Punched Ball Turnover,Punched ball,2
+nba,2006,2006-07,Turnover,Basket from Below Turnover,Basket from below,1
+nba,2006,2006-07,Violation,Kicked Ball,Kicked ball,730
+nba,2006,2006-07,Violation,Defensive Goaltending,Defensive goaltending,659
+nba,2006,2006-07,Violation,Delay Of Game,Delay of game,404
+nba,2006,2006-07,Violation,Lane,Lane,166
+nba,2006,2006-07,Violation,Jump Ball,Jump ball,57
+nba,2007,2007-08,Foul,Shooting,Shooting,26100
+nba,2007,2007-08,Foul,Personal,Personal,17889
+nba,2007,2007-08,Foul,Offensive,Offensive,4450
+nba,2007,2007-08,Foul,Loose Ball,Loose Ball,2952
+nba,2007,2007-08,Foul,Defense 3 Second,Defense 3 Second,902
+nba,2007,2007-08,Foul,Technical,Technical,780
+nba,2007,2007-08,Foul,Flagrant Type 1,Flagrant Type 1,86
+nba,2007,2007-08,Foul,Clear Path,Clear Path,77
+nba,2007,2007-08,Foul,Double Technical,Double Technical,67
+nba,2007,2007-08,Foul,Away From Play,Away From Play,58
+nba,2007,2007-08,Foul,Double Personal,Double Personal,35
+nba,2007,2007-08,Foul,Inbound,Inbound,23
+nba,2007,2007-08,Foul,Delay Technical,Delay Technical,22
+nba,2007,2007-08,Foul,Taunting Technical,Taunting Technical,17
+nba,2007,2007-08,Foul,Hanging Technical,Hanging Technical,10
+nba,2007,2007-08,Foul,Flagrant Type 2,Flagrant Type 2,4
+nba,2007,2007-08,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+nba,2007,2007-08,Turnover,Traveling,Traveling,2771
+nba,2007,2007-08,Turnover,Shot Clock Turnover,Shot clock,1371
+nba,2007,2007-08,Turnover,3 Second Violation,Offensive 3 seconds,798
+nba,2007,2007-08,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,631
+nba,2007,2007-08,Turnover,Palming Turnover,Palming,249
+nba,2007,2007-08,Turnover,Discontinue Dribble,Discontinued dribble,224
+nba,2007,2007-08,Turnover,Backcourt Turnover,Backcourt,156
+nba,2007,2007-08,Turnover,Offensive Goaltending,Offensive goaltending,143
+nba,2007,2007-08,Turnover,Double Dribble,Double dribble,86
+nba,2007,2007-08,Turnover,Lane Violation,Lane (turnover),48
+nba,2007,2007-08,Turnover,Inbound Turnover,Inbound,32
+nba,2007,2007-08,Turnover,Kicked Ball Violation,Kicked ball (turnover),29
+nba,2007,2007-08,Turnover,8 Second Violation,8 seconds,22
+nba,2007,2007-08,Turnover,5 Second Inbound Turnover,5 seconds,16
+nba,2007,2007-08,Turnover,Illegal Assist Turnover,Illegal assist,6
+nba,2007,2007-08,Turnover,Jump Ball Violation,Jump ball (turnover),6
+nba,2007,2007-08,Turnover,5 Second Violation,5 seconds,2
+nba,2007,2007-08,Turnover,Basket from Below Turnover,Basket from below,1
+nba,2007,2007-08,Turnover,Player Out of Bounds Violation Turnover,Stepped out of bounds,1
+nba,2007,2007-08,Violation,Kicked Ball,Kicked ball,729
+nba,2007,2007-08,Violation,Defensive Goaltending,Defensive goaltending,714
+nba,2007,2007-08,Violation,Delay Of Game,Delay of game,355
+nba,2007,2007-08,Violation,Lane,Lane,144
+nba,2007,2007-08,Violation,Jump Ball,Jump ball,54
+nba,2008,2008-09,Foul,Shooting,Shooting,25747
+nba,2008,2008-09,Foul,Personal,Personal,18388
+nba,2008,2008-09,Foul,Offensive,Offensive,4355
+nba,2008,2008-09,Foul,Loose Ball,Loose Ball,2913
+nba,2008,2008-09,Foul,Defense 3 Second,Defense 3 Second,880
+nba,2008,2008-09,Foul,Technical,Technical,845
+nba,2008,2008-09,Foul,Double Technical,Double Technical,81
+nba,2008,2008-09,Foul,Flagrant Type 1,Flagrant Type 1,80
+nba,2008,2008-09,Foul,Clear Path,Clear Path,73
+nba,2008,2008-09,Foul,Away From Play,Away From Play,65
+nba,2008,2008-09,Foul,Inbound,Inbound,60
+nba,2008,2008-09,Foul,Double Personal,Double Personal,36
+nba,2008,2008-09,Foul,Hanging Technical,Hanging Technical,23
+nba,2008,2008-09,Foul,Delay Technical,Delay Technical,16
+nba,2008,2008-09,Foul,Flagrant Type 2,Flagrant Type 2,12
+nba,2008,2008-09,Foul,Taunting Technical,Taunting Technical,4
+nba,2008,2008-09,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+nba,2008,2008-09,Turnover,Traveling,Traveling,2780
+nba,2008,2008-09,Turnover,Shot Clock Turnover,Shot clock,1391
+nba,2008,2008-09,Turnover,3 Second Violation,Offensive 3 seconds,656
+nba,2008,2008-09,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,649
+nba,2008,2008-09,Turnover,Palming Turnover,Palming,183
+nba,2008,2008-09,Turnover,Discontinue Dribble,Discontinued dribble,181
+nba,2008,2008-09,Turnover,Offensive Goaltending,Offensive goaltending,142
+nba,2008,2008-09,Turnover,Backcourt Turnover,Backcourt,140
+nba,2008,2008-09,Turnover,Double Dribble,Double dribble,100
+nba,2008,2008-09,Turnover,Inbound Turnover,Inbound,40
+nba,2008,2008-09,Turnover,8 Second Violation,8 seconds,31
+nba,2008,2008-09,Turnover,Kicked Ball Violation,Kicked ball (turnover),30
+nba,2008,2008-09,Turnover,Lane Violation,Lane (turnover),21
+nba,2008,2008-09,Turnover,5 Second Inbound Turnover,5 seconds,20
+nba,2008,2008-09,Turnover,5 Second Violation,5 seconds,4
+nba,2008,2008-09,Turnover,Illegal Assist Turnover,Illegal assist,4
+nba,2008,2008-09,Turnover,Jump Ball Violation,Jump ball (turnover),4
+nba,2008,2008-09,Turnover,Punched Ball Turnover,Punched ball,2
+nba,2008,2008-09,Turnover,Player Out of Bounds Violation Turnover,Stepped out of bounds,1
+nba,2008,2008-09,Turnover,Swinging Elbows Turnover,Swinging elbows,1
+nba,2008,2008-09,Violation,Kicked Ball,Kicked ball,675
+nba,2008,2008-09,Violation,Defensive Goaltending,Defensive goaltending,601
+nba,2008,2008-09,Violation,Delay Of Game,Delay of game,320
+nba,2008,2008-09,Violation,Lane,Lane,61
+nba,2008,2008-09,Violation,Jump Ball,Jump ball,44
+nba,2008,2008-09,Violation,Double Lane,Double lane,4
+nba,2009,2009-10,Foul,Shooting,Shooting,26016
+nba,2009,2009-10,Foul,Personal,Personal,17381
+nba,2009,2009-10,Foul,Offensive,Offensive,4544
+nba,2009,2009-10,Foul,Loose Ball,Loose Ball,3009
+nba,2009,2009-10,Foul,Defense 3 Second,Defense 3 Second,940
+nba,2009,2009-10,Foul,Technical,Technical,721
+nba,2009,2009-10,Foul,Clear Path,Clear Path,97
+nba,2009,2009-10,Foul,Flagrant Type 1,Flagrant Type 1,79
+nba,2009,2009-10,Foul,Double Technical,Double Technical,75
+nba,2009,2009-10,Foul,Inbound,Inbound,55
+nba,2009,2009-10,Foul,Away From Play,Away From Play,54
+nba,2009,2009-10,Foul,Double Personal,Double Personal,35
+nba,2009,2009-10,Foul,Hanging Technical,Hanging Technical,22
+nba,2009,2009-10,Foul,Delay Technical,Delay Technical,14
+nba,2009,2009-10,Foul,Taunting Technical,Taunting Technical,12
+nba,2009,2009-10,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,5
+nba,2009,2009-10,Foul,Flagrant Type 2,Flagrant Type 2,4
+nba,2009,2009-10,Turnover,Traveling,Traveling,2811
+nba,2009,2009-10,Turnover,Shot Clock Turnover,Shot clock,1539
+nba,2009,2009-10,Turnover,3 Second Violation,Offensive 3 seconds,794
+nba,2009,2009-10,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,671
+nba,2009,2009-10,Turnover,Discontinue Dribble,Discontinued dribble,209
+nba,2009,2009-10,Turnover,Palming Turnover,Palming,194
+nba,2009,2009-10,Turnover,Offensive Goaltending,Offensive goaltending,146
+nba,2009,2009-10,Turnover,Backcourt Turnover,Backcourt,142
+nba,2009,2009-10,Turnover,Double Dribble,Double dribble,102
+nba,2009,2009-10,Turnover,Inbound Turnover,Inbound,31
+nba,2009,2009-10,Turnover,Lane Violation,Lane (turnover),31
+nba,2009,2009-10,Turnover,8 Second Violation,8 seconds,28
+nba,2009,2009-10,Turnover,5 Second Inbound Turnover,5 seconds,21
+nba,2009,2009-10,Turnover,Kicked Ball Violation,Kicked ball (turnover),16
+nba,2009,2009-10,Turnover,5 Second Violation,5 seconds,9
+nba,2009,2009-10,Turnover,Jump Ball Violation,Jump ball (turnover),6
+nba,2009,2009-10,Turnover,Illegal Assist Turnover,Illegal assist,5
+nba,2009,2009-10,Turnover,Basket from Below Turnover,Basket from below,1
+nba,2009,2009-10,Turnover,Opposite Basket Turnover,Opposite basket,1
+nba,2009,2009-10,Turnover,Punched Ball Turnover,Punched ball,1
+nba,2009,2009-10,Turnover,Swinging Elbows Turnover,Swinging elbows,1
+nba,2009,2009-10,Violation,Kicked Ball,Kicked ball,776
+nba,2009,2009-10,Violation,Defensive Goaltending,Defensive goaltending,612
+nba,2009,2009-10,Violation,Delay Of Game,Delay of game,288
+nba,2009,2009-10,Violation,Lane,Lane,69
+nba,2009,2009-10,Violation,Jump Ball,Jump ball,38
+nba,2009,2009-10,Violation,Double Lane,Double lane,7
+nba,2009,2009-10,Violation,"",Unlabeled,1
+nba,2010,2010-11,Foul,Shooting,Shooting,24827
+nba,2010,2010-11,Foul,Personal,Personal,15854
+nba,2010,2010-11,Foul,Offensive,Offensive,3147
+nba,2010,2010-11,Foul,Loose Ball,Loose Ball,3032
+nba,2010,2010-11,Foul,Offensive Charge,Offensive,1726
+nba,2010,2010-11,Foul,Defense 3 Second,Defense 3 Second,1008
+nba,2010,2010-11,Foul,Technical,Technical,929
+nba,2010,2010-11,Foul,Personal Take,Personal Take,799
+nba,2010,2010-11,Foul,Personal Block,Personal,625
+nba,2010,2010-11,Foul,Shooting Block,Shooting,610
+nba,2010,2010-11,Foul,Flagrant Type 1,Flagrant Type 1,101
+nba,2010,2010-11,Foul,Double Technical,Double Technical,90
+nba,2010,2010-11,Foul,Clear Path,Clear Path,75
+nba,2010,2010-11,Foul,Away From Play,Away From Play,48
+nba,2010,2010-11,Foul,Inbound,Inbound,37
+nba,2010,2010-11,Foul,Double Personal,Double Personal,28
+nba,2010,2010-11,Foul,Flagrant Type 2,Flagrant Type 2,16
+nba,2010,2010-11,Foul,Delay Technical,Delay Technical,10
+nba,2010,2010-11,Foul,Hanging Technical,Hanging Technical,5
+nba,2010,2010-11,Foul,Taunting Technical,Taunting Technical,4
+nba,2010,2010-11,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,3
+nba,2010,2010-11,Turnover,Traveling,Traveling,2580
+nba,2010,2010-11,Turnover,Shot Clock Turnover,Shot clock,1534
+nba,2010,2010-11,Turnover,3 Second Violation,Offensive 3 seconds,850
+nba,2010,2010-11,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,647
+nba,2010,2010-11,Turnover,Backcourt Turnover,Backcourt,147
+nba,2010,2010-11,Turnover,Offensive Goaltending,Offensive goaltending,147
+nba,2010,2010-11,Turnover,Discontinue Dribble,Discontinued dribble,130
+nba,2010,2010-11,Turnover,Palming Turnover,Palming,121
+nba,2010,2010-11,Turnover,Double Dribble,Double dribble,75
+nba,2010,2010-11,Turnover,Inbound Turnover,Inbound,36
+nba,2010,2010-11,Turnover,8 Second Violation,8 seconds,29
+nba,2010,2010-11,Turnover,Kicked Ball Violation,Kicked ball (turnover),28
+nba,2010,2010-11,Turnover,5 Second Inbound Turnover,5 seconds,27
+nba,2010,2010-11,Turnover,Lane Violation,Lane (turnover),27
+nba,2010,2010-11,Turnover,Illegal Assist Turnover,Illegal assist,8
+nba,2010,2010-11,Turnover,5 Second Violation,5 seconds,7
+nba,2010,2010-11,Turnover,Jump Ball Violation,Jump ball (turnover),6
+nba,2010,2010-11,Turnover,Basket from Below Turnover,Basket from below,2
+nba,2010,2010-11,Turnover,Swinging Elbows Turnover,Swinging elbows,1
+nba,2010,2010-11,Violation,Kicked Ball,Kicked ball,749
+nba,2010,2010-11,Violation,Defensive Goaltending,Defensive goaltending,648
+nba,2010,2010-11,Violation,Delay Of Game,Delay of game,277
+nba,2010,2010-11,Violation,Lane,Lane,87
+nba,2010,2010-11,Violation,Jump Ball,Jump ball,25
+nba,2010,2010-11,Violation,Double Lane,Double lane,7
+nba,2011,2011-12,Foul,Shooting,Shooting,18278
+nba,2011,2011-12,Foul,Personal,Personal,12446
+nba,2011,2011-12,Foul,Loose Ball,Loose Ball,2442
+nba,2011,2011-12,Foul,Offensive,Offensive,2412
+nba,2011,2011-12,Foul,Offensive Charge,Offensive,1265
+nba,2011,2011-12,Foul,Technical,Technical,679
+nba,2011,2011-12,Foul,Defense 3 Second,Defense 3 Second,649
+nba,2011,2011-12,Foul,Personal Take,Personal Take,620
+nba,2011,2011-12,Foul,Shooting Block,Shooting,590
+nba,2011,2011-12,Foul,Personal Block,Personal,431
+nba,2011,2011-12,Foul,Double Technical,Double Technical,79
+nba,2011,2011-12,Foul,Flagrant Type 1,Flagrant Type 1,79
+nba,2011,2011-12,Foul,Clear Path,Clear Path,49
+nba,2011,2011-12,Foul,Away From Play,Away From Play,42
+nba,2011,2011-12,Foul,Inbound,Inbound,33
+nba,2011,2011-12,Foul,Double Personal,Double Personal,22
+nba,2011,2011-12,Foul,Flagrant Type 2,Flagrant Type 2,13
+nba,2011,2011-12,Foul,Delay Technical,Delay Technical,11
+nba,2011,2011-12,Foul,Taunting Technical,Taunting Technical,11
+nba,2011,2011-12,Foul,Hanging Technical,Hanging Technical,10
+nba,2011,2011-12,Foul,Excess Timeout Technical,Excess Timeout Technical,2
+nba,2011,2011-12,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+nba,2011,2011-12,Turnover,Traveling,Traveling,1887
+nba,2011,2011-12,Turnover,Shot Clock Turnover,Shot clock,1162
+nba,2011,2011-12,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,558
+nba,2011,2011-12,Turnover,3 Second Violation,Offensive 3 seconds,509
+nba,2011,2011-12,Turnover,Offensive Goaltending,Offensive goaltending,145
+nba,2011,2011-12,Turnover,Backcourt Turnover,Backcourt,108
+nba,2011,2011-12,Turnover,Discontinue Dribble,Discontinued dribble,98
+nba,2011,2011-12,Turnover,Palming Turnover,Palming,90
+nba,2011,2011-12,Turnover,Double Dribble,Double dribble,72
+nba,2011,2011-12,Turnover,5 Second Inbound Turnover,5 seconds,33
+nba,2011,2011-12,Turnover,Kicked Ball Violation,Kicked ball (turnover),22
+nba,2011,2011-12,Turnover,Inbound Turnover,Inbound,19
+nba,2011,2011-12,Turnover,Lane Violation,Lane (turnover),17
+nba,2011,2011-12,Turnover,Illegal Assist Turnover,Illegal assist,12
+nba,2011,2011-12,Turnover,8 Second Violation,8 seconds,11
+nba,2011,2011-12,Turnover,Jump Ball Violation,Jump ball (turnover),8
+nba,2011,2011-12,Turnover,5 Second Violation,5 seconds,4
+nba,2011,2011-12,Turnover,Excess Timeout Turnover,Excess timeout,2
+nba,2011,2011-12,Turnover,Punched Ball Turnover,Punched ball,2
+nba,2011,2011-12,Turnover,Basket from Below Turnover,Basket from below,1
+nba,2011,2011-12,Turnover,Swinging Elbows Turnover,Swinging elbows,1
+nba,2011,2011-12,Violation,Kicked Ball,Kicked ball,717
+nba,2011,2011-12,Violation,Defensive Goaltending,Defensive goaltending,553
+nba,2011,2011-12,Violation,Delay Of Game,Delay of game,246
+nba,2011,2011-12,Violation,Lane,Lane,47
+nba,2011,2011-12,Violation,Jump Ball,Jump ball,14
+nba,2011,2011-12,Violation,Double Lane,Double lane,2
+nba,2012,2012-13,Foul,Shooting,Shooting,22015
+nba,2012,2012-13,Foul,Personal,Personal,16179
+nba,2012,2012-13,Foul,Loose Ball,Loose Ball,2887
+nba,2012,2012-13,Foul,Offensive,Offensive,2876
+nba,2012,2012-13,Foul,Offensive Charge,Offensive,1412
+nba,2012,2012-13,Foul,Personal Take,Personal Take,1171
+nba,2012,2012-13,Foul,Technical,Technical,826
+nba,2012,2012-13,Foul,Shooting Block,Shooting,690
+nba,2012,2012-13,Foul,Personal Block,Personal,564
+nba,2012,2012-13,Foul,Defense 3 Second,Defense 3 Second,543
+nba,2012,2012-13,Foul,Flagrant Type 1,Flagrant Type 1,101
+nba,2012,2012-13,Foul,Clear Path,Clear Path,99
+nba,2012,2012-13,Foul,Double Technical,Double Technical,96
+nba,2012,2012-13,Foul,Double Personal,Double Personal,47
+nba,2012,2012-13,Foul,Away From Play,Away From Play,44
+nba,2012,2012-13,Foul,Inbound,Inbound,37
+nba,2012,2012-13,Foul,Flagrant Type 2,Flagrant Type 2,17
+nba,2012,2012-13,Foul,Delay Technical,Delay Technical,16
+nba,2012,2012-13,Foul,Taunting Technical,Taunting Technical,9
+nba,2012,2012-13,Foul,Hanging Technical,Hanging Technical,8
+nba,2012,2012-13,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,3
+nba,2012,2012-13,Foul,Excess Timeout Technical,Excess Timeout Technical,2
+nba,2012,2012-13,Turnover,Traveling,Traveling,2396
+nba,2012,2012-13,Turnover,Shot Clock Turnover,Shot clock,1358
+nba,2012,2012-13,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,697
+nba,2012,2012-13,Turnover,3 Second Violation,Offensive 3 seconds,547
+nba,2012,2012-13,Turnover,Offensive Goaltending,Offensive goaltending,187
+nba,2012,2012-13,Turnover,Backcourt Turnover,Backcourt,162
+nba,2012,2012-13,Turnover,Discontinue Dribble,Discontinued dribble,109
+nba,2012,2012-13,Turnover,Palming Turnover,Palming,104
+nba,2012,2012-13,Turnover,Double Dribble,Double dribble,76
+nba,2012,2012-13,Turnover,5 Second Inbound Turnover,5 seconds,43
+nba,2012,2012-13,Turnover,Kicked Ball Violation,Kicked ball (turnover),34
+nba,2012,2012-13,Turnover,Lane Violation,Lane (turnover),33
+nba,2012,2012-13,Turnover,Inbound Turnover,Inbound,29
+nba,2012,2012-13,Turnover,8 Second Violation,8 seconds,14
+nba,2012,2012-13,Turnover,5 Second Violation,5 seconds,5
+nba,2012,2012-13,Turnover,Illegal Assist Turnover,Illegal assist,4
+nba,2012,2012-13,Turnover,Excess Timeout Turnover,Excess timeout,2
+nba,2012,2012-13,Turnover,Jump Ball Violation,Jump ball (turnover),2
+nba,2012,2012-13,Turnover,Opposite Basket Turnover,Opposite basket,2
+nba,2012,2012-13,Turnover,Swinging Elbows Turnover,Swinging elbows,1
+nba,2012,2012-13,Violation,Kicked Ball,Kicked ball,998
+nba,2012,2012-13,Violation,Defensive Goaltending,Defensive goaltending,628
+nba,2012,2012-13,Violation,Delay Of Game,Delay of game,328
+nba,2012,2012-13,Violation,Lane,Lane,66
+nba,2012,2012-13,Violation,Jump Ball,Jump ball,12
+nba,2012,2012-13,Violation,Double Lane,Double lane,5
+nba,2012,2012-13,Violation,"",Unlabeled,1
+nba,2013,2013-14,Foul,Shooting,Shooting,23372
+nba,2013,2013-14,Foul,Personal,Personal,16511
+nba,2013,2013-14,Foul,Offensive,Offensive,3299
+nba,2013,2013-14,Foul,Loose Ball,Loose Ball,3276
+nba,2013,2013-14,Foul,Offensive Charge,Offensive,1357
+nba,2013,2013-14,Foul,Personal Take,Personal Take,1219
+nba,2013,2013-14,Foul,Shooting Block,Shooting,887
+nba,2013,2013-14,Foul,Technical,Technical,780
+nba,2013,2013-14,Foul,Personal Block,Personal,670
+nba,2013,2013-14,Foul,Defense 3 Second,Defense 3 Second,594
+nba,2013,2013-14,Foul,Double Technical,Double Technical,90
+nba,2013,2013-14,Foul,Flagrant Type 1,Flagrant Type 1,80
+nba,2013,2013-14,Foul,Clear Path,Clear Path,79
+nba,2013,2013-14,Foul,Delay Technical,Delay Technical,66
+nba,2013,2013-14,Foul,Away From Play,Away From Play,58
+nba,2013,2013-14,Foul,Inbound,Inbound,47
+nba,2013,2013-14,Foul,Double Personal,Double Personal,24
+nba,2013,2013-14,Foul,Flagrant Type 2,Flagrant Type 2,19
+nba,2013,2013-14,Foul,Taunting Technical,Taunting Technical,7
+nba,2013,2013-14,Foul,Hanging Technical,Hanging Technical,6
+nba,2013,2013-14,Foul,Punching,Punching,1
+nba,2013,2013-14,Turnover,Traveling,Traveling,2571
+nba,2013,2013-14,Turnover,Shot Clock Turnover,Shot clock,1329
+nba,2013,2013-14,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,700
+nba,2013,2013-14,Turnover,3 Second Violation,Offensive 3 seconds,498
+nba,2013,2013-14,Turnover,Discontinue Dribble,Discontinued dribble,197
+nba,2013,2013-14,Turnover,Offensive Goaltending,Offensive goaltending,179
+nba,2013,2013-14,Turnover,Backcourt Turnover,Backcourt,155
+nba,2013,2013-14,Turnover,Palming Turnover,Palming,111
+nba,2013,2013-14,Turnover,Double Dribble,Double dribble,70
+nba,2013,2013-14,Turnover,5 Second Inbound Turnover,5 seconds,59
+nba,2013,2013-14,Turnover,Inbound Turnover,Inbound,33
+nba,2013,2013-14,Turnover,Lane Violation,Lane (turnover),32
+nba,2013,2013-14,Turnover,Kicked Ball Violation,Kicked ball (turnover),26
+nba,2013,2013-14,Turnover,8 Second Violation,8 seconds,13
+nba,2013,2013-14,Turnover,5 Second Violation,5 seconds,11
+nba,2013,2013-14,Turnover,Player Out of Bounds Violation Turnover,Stepped out of bounds,11
+nba,2013,2013-14,Turnover,Jump Ball Violation,Jump ball (turnover),9
+nba,2013,2013-14,Turnover,Illegal Assist Turnover,Illegal assist,5
+nba,2013,2013-14,Turnover,Basket from Below Turnover,Basket from below,3
+nba,2013,2013-14,Turnover,Punched Ball Turnover,Punched ball,1
+nba,2013,2013-14,Turnover,Swinging Elbows Turnover,Swinging elbows,1
+nba,2013,2013-14,Violation,Kicked Ball,Kicked ball,1066
+nba,2013,2013-14,Violation,Defensive Goaltending,Defensive goaltending,579
+nba,2013,2013-14,Violation,Delay Of Game,Delay of game,487
+nba,2013,2013-14,Violation,Lane,Lane,92
+nba,2013,2013-14,Violation,Jump Ball,Jump ball,21
+nba,2013,2013-14,Violation,Double Lane,Double lane,10
+nba,2013,2013-14,Violation,"",Unlabeled,1
+nba,2014,2014-15,Foul,Shooting,Shooting,22465
+nba,2014,2014-15,Foul,Personal,Personal,16059
+nba,2014,2014-15,Foul,Loose Ball,Loose Ball,3305
+nba,2014,2014-15,Foul,Offensive,Offensive,3039
+nba,2014,2014-15,Foul,Offensive Charge,Offensive,1335
+nba,2014,2014-15,Foul,Personal Take,Personal Take,1299
+nba,2014,2014-15,Foul,Shooting Block,Shooting,1038
+nba,2014,2014-15,Foul,Personal Block,Personal,800
+nba,2014,2014-15,Foul,Technical,Technical,766
+nba,2014,2014-15,Foul,Defense 3 Second,Defense 3 Second,400
+nba,2014,2014-15,Foul,Flagrant Type 1,Flagrant Type 1,105
+nba,2014,2014-15,Foul,Double Technical,Double Technical,98
+nba,2014,2014-15,Foul,Clear Path,Clear Path,84
+nba,2014,2014-15,Foul,Away From Play,Away From Play,64
+nba,2014,2014-15,Foul,Double Personal,Double Personal,46
+nba,2014,2014-15,Foul,Inbound,Inbound,30
+nba,2014,2014-15,Foul,Flagrant Type 2,Flagrant Type 2,13
+nba,2014,2014-15,Foul,Delay Technical,Delay Technical,10
+nba,2014,2014-15,Foul,Hanging Technical,Hanging Technical,7
+nba,2014,2014-15,Foul,Taunting Technical,Taunting Technical,7
+nba,2014,2014-15,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,5
+nba,2014,2014-15,Foul,Too Many Players Technical,Too Many Players Technical,3
+nba,2014,2014-15,Foul,Excess Timeout Technical,Excess Timeout Technical,1
+nba,2014,2014-15,Turnover,Traveling,Traveling,2037
+nba,2014,2014-15,Turnover,Shot Clock Turnover,Shot clock,1474
+nba,2014,2014-15,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,711
+nba,2014,2014-15,Turnover,3 Second Violation,Offensive 3 seconds,424
+nba,2014,2014-15,Turnover,Backcourt Turnover,Backcourt,204
+nba,2014,2014-15,Turnover,Offensive Goaltending,Offensive goaltending,157
+nba,2014,2014-15,Turnover,Discontinue Dribble,Discontinued dribble,94
+nba,2014,2014-15,Turnover,Double Dribble,Double dribble,81
+nba,2014,2014-15,Turnover,Palming Turnover,Palming,77
+nba,2014,2014-15,Turnover,5 Second Inbound Turnover,5 seconds,40
+nba,2014,2014-15,Turnover,Lane Violation,Lane (turnover),28
+nba,2014,2014-15,Turnover,Kicked Ball Violation,Kicked ball (turnover),26
+nba,2014,2014-15,Turnover,Inbound Turnover,Inbound,25
+nba,2014,2014-15,Turnover,5 Second Violation,5 seconds,12
+nba,2014,2014-15,Turnover,8 Second Violation,8 seconds,12
+nba,2014,2014-15,Turnover,Player Out of Bounds Violation Turnover,Stepped out of bounds,7
+nba,2014,2014-15,Turnover,Illegal Assist Turnover,Illegal assist,5
+nba,2014,2014-15,Turnover,Jump Ball Violation,Jump ball (turnover),4
+nba,2014,2014-15,Turnover,Punched Ball Turnover,Punched ball,2
+nba,2014,2014-15,Turnover,Too Many Players Turnover,Too many players,2
+nba,2014,2014-15,Turnover,Basket from Below Turnover,Basket from below,1
+nba,2014,2014-15,Turnover,Excess Timeout Turnover,Excess timeout,1
+nba,2014,2014-15,Violation,Kicked Ball,Kicked ball,1063
+nba,2014,2014-15,Violation,Defensive Goaltending,Defensive goaltending,553
+nba,2014,2014-15,Violation,Delay Of Game,Delay of game,362
+nba,2014,2014-15,Violation,Lane,Lane,65
+nba,2014,2014-15,Violation,Jump Ball,Jump ball,22
+nba,2014,2014-15,Violation,Double Lane,Double lane,3
+nba,2015,2015-16,Foul,Shooting,Shooting,22873
+nba,2015,2015-16,Foul,Personal,Personal,16258
+nba,2015,2015-16,Foul,Loose Ball,Loose Ball,2954
+nba,2015,2015-16,Foul,Offensive,Offensive,2827
+nba,2015,2015-16,Foul,Personal Take,Personal Take,1585
+nba,2015,2015-16,Foul,Offensive Charge,Offensive,1186
+nba,2015,2015-16,Foul,Shooting Block,Shooting,999
+nba,2015,2015-16,Foul,Personal Block,Personal,761
+nba,2015,2015-16,Foul,Technical,Technical,700
+nba,2015,2015-16,Foul,Defense 3 Second,Defense 3 Second,675
+nba,2015,2015-16,Foul,Flagrant Type 1,Flagrant Type 1,111
+nba,2015,2015-16,Foul,Double Technical,Double Technical,85
+nba,2015,2015-16,Foul,Clear Path,Clear Path,75
+nba,2015,2015-16,Foul,Inbound,Inbound,62
+nba,2015,2015-16,Foul,Away From Play,Away From Play,55
+nba,2015,2015-16,Foul,Double Personal,Double Personal,47
+nba,2015,2015-16,Foul,Delay Technical,Delay Technical,32
+nba,2015,2015-16,Foul,Flagrant Type 2,Flagrant Type 2,14
+nba,2015,2015-16,Foul,Taunting Technical,Taunting Technical,10
+nba,2015,2015-16,Foul,Hanging Technical,Hanging Technical,9
+nba,2015,2015-16,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,4
+nba,2015,2015-16,Foul,Too Many Players Technical,Too Many Players Technical,3
+nba,2015,2015-16,Turnover,Traveling,Traveling,2076
+nba,2015,2015-16,Turnover,Shot Clock Turnover,Shot clock,1333
+nba,2015,2015-16,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,836
+nba,2015,2015-16,Turnover,3 Second Violation,Offensive 3 seconds,457
+nba,2015,2015-16,Turnover,Backcourt Turnover,Backcourt,177
+nba,2015,2015-16,Turnover,Offensive Goaltending,Offensive goaltending,174
+nba,2015,2015-16,Turnover,Double Dribble,Double dribble,117
+nba,2015,2015-16,Turnover,Discontinue Dribble,Discontinued dribble,86
+nba,2015,2015-16,Turnover,Palming Turnover,Palming,63
+nba,2015,2015-16,Turnover,5 Second Inbound Turnover,5 seconds,44
+nba,2015,2015-16,Turnover,Inbound Turnover,Inbound,29
+nba,2015,2015-16,Turnover,Kicked Ball Violation,Kicked ball (turnover),27
+nba,2015,2015-16,Turnover,Lane Violation,Lane (turnover),21
+nba,2015,2015-16,Turnover,8 Second Violation,8 seconds,15
+nba,2015,2015-16,Turnover,Illegal Assist Turnover,Illegal assist,9
+nba,2015,2015-16,Turnover,Jump Ball Violation,Jump ball (turnover),8
+nba,2015,2015-16,Turnover,5 Second Violation,5 seconds,7
+nba,2015,2015-16,Turnover,Swinging Elbows Turnover,Swinging elbows,2
+nba,2015,2015-16,Turnover,Basket from Below Turnover,Basket from below,1
+nba,2015,2015-16,Turnover,Player Out of Bounds Violation Turnover,Stepped out of bounds,1
+nba,2015,2015-16,Turnover,Punched Ball Turnover,Punched ball,1
+nba,2015,2015-16,Violation,Kicked Ball,Kicked ball,1019
+nba,2015,2015-16,Violation,Defensive Goaltending,Defensive goaltending,580
+nba,2015,2015-16,Violation,Delay Of Game,Delay of game,540
+nba,2015,2015-16,Violation,Lane,Lane,40
+nba,2015,2015-16,Violation,Jump Ball,Jump ball,22
+nba,2015,2015-16,Violation,Double Lane,Double lane,5
+nba,2016,2016-17,Foul,Shooting,Shooting,23155
+nba,2016,2016-17,Foul,Personal,Personal,15149
+nba,2016,2016-17,Foul,Loose Ball,Loose Ball,3104
+nba,2016,2016-17,Foul,Offensive,Offensive,2618
+nba,2016,2016-17,Foul,Offensive Charge,Offensive,1348
+nba,2016,2016-17,Foul,Personal Take,Personal Take,1262
+nba,2016,2016-17,Foul,Shooting Block,Shooting,1177
+nba,2016,2016-17,Foul,Personal Block,Personal,778
+nba,2016,2016-17,Foul,Technical,Technical,741
+nba,2016,2016-17,Foul,Defense 3 Second,Defense 3 Second,561
+nba,2016,2016-17,Foul,Flagrant Type 1,Flagrant Type 1,105
+nba,2016,2016-17,Foul,Double Technical,Double Technical,104
+nba,2016,2016-17,Foul,Inbound,Inbound,69
+nba,2016,2016-17,Foul,Clear Path,Clear Path,59
+nba,2016,2016-17,Foul,Away From Play,Away From Play,45
+nba,2016,2016-17,Foul,Delay Technical,Delay Technical,33
+nba,2016,2016-17,Foul,Double Personal,Double Personal,31
+nba,2016,2016-17,Foul,Flagrant Type 2,Flagrant Type 2,19
+nba,2016,2016-17,Foul,Hanging Technical,Hanging Technical,15
+nba,2016,2016-17,Foul,Taunting Technical,Taunting Technical,9
+nba,2016,2016-17,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,6
+nba,2016,2016-17,Foul,Excess Timeout Technical,Excess Timeout Technical,4
+nba,2016,2016-17,Foul,Too Many Players Technical,Too Many Players Technical,3
+nba,2016,2016-17,Turnover,Traveling,Traveling,1894
+nba,2016,2016-17,Turnover,Shot Clock Turnover,Shot clock,1304
+nba,2016,2016-17,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,716
+nba,2016,2016-17,Turnover,3 Second Violation,Offensive 3 seconds,328
+nba,2016,2016-17,Turnover,Backcourt Turnover,Backcourt,216
+nba,2016,2016-17,Turnover,Offensive Goaltending,Offensive goaltending,136
+nba,2016,2016-17,Turnover,Discontinue Dribble,Discontinued dribble,88
+nba,2016,2016-17,Turnover,Double Dribble,Double dribble,82
+nba,2016,2016-17,Turnover,Palming Turnover,Palming,63
+nba,2016,2016-17,Turnover,5 Second Inbound Turnover,5 seconds,41
+nba,2016,2016-17,Turnover,Kicked Ball Violation,Kicked ball (turnover),34
+nba,2016,2016-17,Turnover,Inbound Turnover,Inbound,24
+nba,2016,2016-17,Turnover,Lane Violation,Lane (turnover),24
+nba,2016,2016-17,Turnover,8 Second Violation,8 seconds,19
+nba,2016,2016-17,Turnover,5 Second Violation,5 seconds,7
+nba,2016,2016-17,Turnover,Illegal Assist Turnover,Illegal assist,6
+nba,2016,2016-17,Turnover,Jump Ball Violation,Jump ball (turnover),5
+nba,2016,2016-17,Turnover,Basket from Below Turnover,Basket from below,4
+nba,2016,2016-17,Turnover,Excess Timeout Turnover,Excess timeout,4
+nba,2016,2016-17,Turnover,Player Out of Bounds Violation Turnover,Stepped out of bounds,1
+nba,2016,2016-17,Turnover,Punched Ball Turnover,Punched ball,1
+nba,2016,2016-17,Turnover,Swinging Elbows Turnover,Swinging elbows,1
+nba,2016,2016-17,Turnover,Too Many Players Turnover,Too many players,1
+nba,2016,2016-17,Violation,Kicked Ball,Kicked ball,1045
+nba,2016,2016-17,Violation,Delay Of Game,Delay of game,516
+nba,2016,2016-17,Violation,Defensive Goaltending,Defensive goaltending,514
+nba,2016,2016-17,Violation,Lane,Lane,70
+nba,2016,2016-17,Violation,Jump Ball,Jump ball,14
+nba,2016,2016-17,Violation,Double Lane,Double lane,5
+nba,2017,2017-18,Foul,Shooting,Shooting,21988
+nba,2017,2017-18,Foul,Personal,Personal,16769
+nba,2017,2017-18,Foul,Loose Ball,Loose Ball,2786
+nba,2017,2017-18,Foul,Offensive,Offensive,2482
+nba,2017,2017-18,Foul,Offensive Charge,Offensive,1483
+nba,2017,2017-18,Foul,Personal Take,Personal Take,1205
+nba,2017,2017-18,Foul,Technical,Technical,828
+nba,2017,2017-18,Foul,Personal Block,Personal,578
+nba,2017,2017-18,Foul,Shooting Block,Shooting,565
+nba,2017,2017-18,Foul,Defense 3 Second,Defense 3 Second,431
+nba,2017,2017-18,Foul,Flagrant Type 1,Flagrant Type 1,96
+nba,2017,2017-18,Foul,Away From Play,Away From Play,93
+nba,2017,2017-18,Foul,Double Technical,Double Technical,87
+nba,2017,2017-18,Foul,Inbound,Inbound,51
+nba,2017,2017-18,Foul,Clear Path,Clear Path,50
+nba,2017,2017-18,Foul,Double Personal,Double Personal,25
+nba,2017,2017-18,Foul,Delay Technical,Delay Technical,20
+nba,2017,2017-18,Foul,Flagrant Type 2,Flagrant Type 2,8
+nba,2017,2017-18,Foul,Taunting Technical,Taunting Technical,7
+nba,2017,2017-18,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,4
+nba,2017,2017-18,Foul,Hanging Technical,Hanging Technical,3
+nba,2017,2017-18,Foul,Too Many Players Technical,Too Many Players Technical,2
+nba,2017,2017-18,Turnover,Traveling,Traveling,2246
+nba,2017,2017-18,Turnover,Shot Clock Turnover,Shot clock,1369
+nba,2017,2017-18,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,822
+nba,2017,2017-18,Turnover,3 Second Violation,Offensive 3 seconds,290
+nba,2017,2017-18,Turnover,Backcourt Turnover,Backcourt,173
+nba,2017,2017-18,Turnover,Offensive Goaltending,Offensive goaltending,148
+nba,2017,2017-18,Turnover,Double Dribble,Double dribble,109
+nba,2017,2017-18,Turnover,Discontinue Dribble,Discontinued dribble,97
+nba,2017,2017-18,Turnover,Palming Turnover,Palming,94
+nba,2017,2017-18,Turnover,5 Second Violation,5 seconds,43
+nba,2017,2017-18,Turnover,Lane Violation,Lane (turnover),29
+nba,2017,2017-18,Turnover,Kicked Ball Violation,Kicked ball (turnover),23
+nba,2017,2017-18,Turnover,Inbound Turnover,Inbound,21
+nba,2017,2017-18,Turnover,8 Second Violation,8 seconds,10
+nba,2017,2017-18,Turnover,Illegal Assist Turnover,Illegal assist,5
+nba,2017,2017-18,Turnover,Jump Ball Violation,Jump ball (turnover),3
+nba,2017,2017-18,Turnover,Basket from Below Turnover,Basket from below,2
+nba,2017,2017-18,Turnover,Punched Ball Turnover,Punched ball,1
+nba,2017,2017-18,Turnover,Too Many Players Turnover,Too many players,1
+nba,2017,2017-18,Violation,Kicked Ball,Kicked ball,992
+nba,2017,2017-18,Violation,Defensive Goaltending,Defensive goaltending,543
+nba,2017,2017-18,Violation,Delay Of Game,Delay of game,459
+nba,2017,2017-18,Violation,Lane,Lane,65
+nba,2017,2017-18,Violation,Jump Ball,Jump ball,16
+nba,2017,2017-18,Violation,Double Lane,Double lane,8
+nba,2018,2018-19,Foul,Shooting,Shooting,23838
+nba,2018,2018-19,Foul,Personal,Personal,18017
+nba,2018,2018-19,Foul,Offensive,Offensive,3108
+nba,2018,2018-19,Foul,Loose Ball,Loose Ball,2989
+nba,2018,2018-19,Foul,Personal Take,Personal Take,1585
+nba,2018,2018-19,Foul,Offensive Charge,Offensive,1359
+nba,2018,2018-19,Foul,Technical,Technical,906
+nba,2018,2018-19,Foul,Defense 3 Second,Defense 3 Second,457
+nba,2018,2018-19,Foul,Away From Play,Away From Play,166
+nba,2018,2018-19,Foul,Flagrant Type 1,Flagrant Type 1,99
+nba,2018,2018-19,Foul,Double Technical,Double Technical,71
+nba,2018,2018-19,Foul,Clear Path,Clear Path,59
+nba,2018,2018-19,Foul,Delay Technical,Delay Technical,24
+nba,2018,2018-19,Foul,Hanging Technical,Hanging Technical,24
+nba,2018,2018-19,Foul,Double Personal,Double Personal,12
+nba,2018,2018-19,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,10
+nba,2018,2018-19,Foul,Flagrant Type 2,Flagrant Type 2,8
+nba,2018,2018-19,Foul,Excess Timeout Technical,Excess Timeout Technical,2
+nba,2018,2018-19,Foul,Too Many Players Technical,Too Many Players Technical,1
+nba,2018,2018-19,Turnover,Traveling,Traveling,2211
+nba,2018,2018-19,Turnover,Shot Clock Turnover,Shot clock,1293
+nba,2018,2018-19,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,730
+nba,2018,2018-19,Turnover,3 Second Violation,Offensive 3 seconds,314
+nba,2018,2018-19,Turnover,Backcourt Turnover,Backcourt,186
+nba,2018,2018-19,Turnover,Offensive Goaltending,Offensive goaltending,154
+nba,2018,2018-19,Turnover,Double Dribble,Double dribble,90
+nba,2018,2018-19,Turnover,Discontinue Dribble,Discontinued dribble,75
+nba,2018,2018-19,Turnover,Palming Turnover,Palming,63
+nba,2018,2018-19,Turnover,5 Second Violation,5 seconds,44
+nba,2018,2018-19,Turnover,Inbound Turnover,Inbound,30
+nba,2018,2018-19,Turnover,Kicked Ball Violation,Kicked ball (turnover),26
+nba,2018,2018-19,Turnover,Lane Violation,Lane (turnover),17
+nba,2018,2018-19,Turnover,8 Second Violation,8 seconds,10
+nba,2018,2018-19,Turnover,Illegal Assist Turnover,Illegal assist,3
+nba,2018,2018-19,Turnover,Excess Timeout Turnover,Excess timeout,2
+nba,2018,2018-19,Turnover,Jump Ball Violation,Jump ball (turnover),2
+nba,2018,2018-19,Turnover,Punched Ball Turnover,Punched ball,2
+nba,2018,2018-19,Violation,Kicked Ball,Kicked ball,995
+nba,2018,2018-19,Violation,Defensive Goaltending,Defensive goaltending,580
+nba,2018,2018-19,Violation,Delay Of Game,Delay of game,463
+nba,2018,2018-19,Violation,Lane,Lane,76
+nba,2018,2018-19,Violation,Jump Ball,Jump ball,12
+nba,2018,2018-19,Violation,Double Lane,Double lane,8
+nba,2019,2019-20,Foul,Shooting,Shooting,20685
+nba,2019,2019-20,Foul,Personal,Personal,14512
+nba,2019,2019-20,Foul,Offensive,Offensive,2984
+nba,2019,2019-20,Foul,Loose Ball,Loose Ball,2513
+nba,2019,2019-20,Foul,Personal Take,Personal Take,1555
+nba,2019,2019-20,Foul,Offensive Charge,Offensive,1287
+nba,2019,2019-20,Foul,Technical,Technical,789
+nba,2019,2019-20,Foul,Defense 3 Second,Defense 3 Second,352
+nba,2019,2019-20,Foul,Flagrant Type 1,Flagrant Type 1,144
+nba,2019,2019-20,Foul,Away From Play,Away From Play,127
+nba,2019,2019-20,Foul,Double Technical,Double Technical,64
+nba,2019,2019-20,Foul,Clear Path,Clear Path,40
+nba,2019,2019-20,Foul,Delay Technical,Delay Technical,33
+nba,2019,2019-20,Foul,Double Personal,Double Personal,12
+nba,2019,2019-20,Foul,Flagrant Type 2,Flagrant Type 2,5
+nba,2019,2019-20,Foul,Hanging Technical,Hanging Technical,5
+nba,2019,2019-20,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,5
+nba,2019,2019-20,Foul,Excess Timeout Technical,Excess Timeout Technical,1
+nba,2019,2019-20,Turnover,Traveling,Traveling,2373
+nba,2019,2019-20,Turnover,Shot Clock Turnover,Shot clock,1276
+nba,2019,2019-20,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,683
+nba,2019,2019-20,Turnover,3 Second Violation,Offensive 3 seconds,199
+nba,2019,2019-20,Turnover,Backcourt Turnover,Backcourt,174
+nba,2019,2019-20,Turnover,Offensive Goaltending,Offensive goaltending,127
+nba,2019,2019-20,Turnover,Palming Turnover,Palming,103
+nba,2019,2019-20,Turnover,Double Dribble,Double dribble,94
+nba,2019,2019-20,Turnover,Discontinue Dribble,Discontinued dribble,83
+nba,2019,2019-20,Turnover,8 Second Violation,8 seconds,33
+nba,2019,2019-20,Turnover,Inbound Turnover,Inbound,29
+nba,2019,2019-20,Turnover,5 Second Violation,5 seconds,22
+nba,2019,2019-20,Turnover,Kicked Ball Violation,Kicked ball (turnover),20
+nba,2019,2019-20,Turnover,Lane Violation,Lane (turnover),17
+nba,2019,2019-20,Turnover,Illegal Assist Turnover,Illegal assist,8
+nba,2019,2019-20,Turnover,Basket from Below Turnover,Basket from below,3
+nba,2019,2019-20,Turnover,Jump Ball Violation,Jump ball (turnover),2
+nba,2019,2019-20,Turnover,Punched Ball Turnover,Punched ball,1
+nba,2019,2019-20,Turnover,Too Many Players Turnover,Too many players,1
+nba,2019,2019-20,Violation,Kicked Ball,Kicked ball,828
+nba,2019,2019-20,Violation,Defensive Goaltending,Defensive goaltending,484
+nba,2019,2019-20,Violation,Delay Of Game,Delay of game,437
+nba,2019,2019-20,Violation,Lane,Lane,45
+nba,2019,2019-20,Violation,Jump Ball,Jump ball,17
+nba,2019,2019-20,Violation,Double Lane,Double lane,12
+nba,2020,2020-21,Foul,Shooting,Shooting,20649
+nba,2020,2020-21,Foul,Personal,Personal,12838
+nba,2020,2020-21,Foul,Offensive,Offensive,2500
+nba,2020,2020-21,Foul,Loose Ball,Loose Ball,2114
+nba,2020,2020-21,Foul,Personal Take,Personal Take,2014
+nba,2020,2020-21,Foul,Offensive Charge,Offensive,1120
+nba,2020,2020-21,Foul,Technical,Technical,713
+nba,2020,2020-21,Foul,Defense 3 Second,Defense 3 Second,309
+nba,2020,2020-21,Foul,Flagrant Type 1,Flagrant Type 1,126
+nba,2020,2020-21,Foul,Away From Play,Away From Play,81
+nba,2020,2020-21,Foul,Double Technical,Double Technical,62
+nba,2020,2020-21,Foul,Clear Path,Clear Path,47
+nba,2020,2020-21,Foul,Delay Technical,Delay Technical,18
+nba,2020,2020-21,Foul,Double Personal,Double Personal,14
+nba,2020,2020-21,Foul,Flagrant Type 2,Flagrant Type 2,14
+nba,2020,2020-21,Foul,Hanging Technical,Hanging Technical,3
+nba,2020,2020-21,Foul,Excess Timeout Technical,Excess Timeout Technical,2
+nba,2020,2020-21,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+nba,2020,2020-21,Foul,Punching,Punching,1
+nba,2020,2020-21,Foul,Too Many Players Technical,Too Many Players Technical,1
+nba,2020,2020-21,Turnover,Traveling,Traveling,1792
+nba,2020,2020-21,Turnover,Shot Clock Turnover,Shot clock,1257
+nba,2020,2020-21,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,731
+nba,2020,2020-21,Turnover,Backcourt Turnover,Backcourt,177
+nba,2020,2020-21,Turnover,3 Second Violation,Offensive 3 seconds,151
+nba,2020,2020-21,Turnover,Offensive Goaltending,Offensive goaltending,118
+nba,2020,2020-21,Turnover,Double Dribble,Double dribble,97
+nba,2020,2020-21,Turnover,Palming Turnover,Palming,73
+nba,2020,2020-21,Turnover,Discontinue Dribble,Discontinued dribble,54
+nba,2020,2020-21,Turnover,5 Second Violation,5 seconds,35
+nba,2020,2020-21,Turnover,8 Second Violation,8 seconds,26
+nba,2020,2020-21,Turnover,Inbound Turnover,Inbound,23
+nba,2020,2020-21,Turnover,Kicked Ball Violation,Kicked ball (turnover),18
+nba,2020,2020-21,Turnover,Lane Violation,Lane (turnover),10
+nba,2020,2020-21,Turnover,Illegal Assist Turnover,Illegal assist,3
+nba,2020,2020-21,Turnover,Jump Ball Violation,Jump ball (turnover),3
+nba,2020,2020-21,Turnover,Excess Timeout Turnover,Excess timeout,2
+nba,2020,2020-21,Turnover,Swinging Elbows Turnover,Swinging elbows,1
+nba,2020,2020-21,Violation,Kicked Ball,Kicked ball,840
+nba,2020,2020-21,Violation,Defensive Goaltending,Defensive goaltending,499
+nba,2020,2020-21,Violation,Delay Of Game,Delay of game,322
+nba,2020,2020-21,Violation,Lane,Lane,42
+nba,2020,2020-21,Violation,Jump Ball,Jump ball,13
+nba,2020,2020-21,Violation,Double Lane,Double lane,12
+nba,2021,2021-22,Foul,Shooting,Shooting,23246
+nba,2021,2021-22,Foul,Personal,Personal,14922
+nba,2021,2021-22,Foul,Offensive,Offensive,2966
+nba,2021,2021-22,Foul,Personal Take,Personal Take,2860
+nba,2021,2021-22,Foul,Loose Ball,Loose Ball,2696
+nba,2021,2021-22,Foul,Offensive Charge,Offensive,1098
+nba,2021,2021-22,Foul,Technical,Technical,996
+nba,2021,2021-22,Foul,Defense 3 Second,Defense 3 Second,410
+nba,2021,2021-22,Foul,Flagrant Type 1,Flagrant Type 1,167
+nba,2021,2021-22,Foul,Away From Play,Away From Play,98
+nba,2021,2021-22,Foul,Double Technical,Double Technical,77
+nba,2021,2021-22,Foul,Clear Path,Clear Path,72
+nba,2021,2021-22,Foul,Delay Technical,Delay Technical,46
+nba,2021,2021-22,Foul,Double Personal,Double Personal,20
+nba,2021,2021-22,Foul,Flagrant Type 2,Flagrant Type 2,16
+nba,2021,2021-22,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,5
+nba,2021,2021-22,Foul,Hanging Technical,Hanging Technical,4
+nba,2021,2021-22,Foul,Too Many Players Technical,Too Many Players Technical,3
+nba,2021,2021-22,Foul,Excess Timeout Technical,Excess Timeout Technical,1
+nba,2021,2021-22,Turnover,Shot Clock Turnover,Shot clock,1645
+nba,2021,2021-22,Turnover,Traveling,Traveling,1553
+nba,2021,2021-22,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,862
+nba,2021,2021-22,Turnover,Backcourt Turnover,Backcourt,216
+nba,2021,2021-22,Turnover,3 Second Violation,Offensive 3 seconds,198
+nba,2021,2021-22,Turnover,Offensive Goaltending,Offensive goaltending,133
+nba,2021,2021-22,Turnover,Double Dribble,Double dribble,78
+nba,2021,2021-22,Turnover,Palming Turnover,Palming,66
+nba,2021,2021-22,Turnover,5 Second Violation,5 seconds,51
+nba,2021,2021-22,Turnover,Discontinue Dribble,Discontinued dribble,43
+nba,2021,2021-22,Turnover,8 Second Violation,8 seconds,37
+nba,2021,2021-22,Turnover,Kicked Ball Violation,Kicked ball (turnover),23
+nba,2021,2021-22,Turnover,Inbound Turnover,Inbound,20
+nba,2021,2021-22,Turnover,Illegal Assist Turnover,Illegal assist,14
+nba,2021,2021-22,Turnover,Lane Violation,Lane (turnover),14
+nba,2021,2021-22,Turnover,Basket from Below Turnover,Basket from below,4
+nba,2021,2021-22,Turnover,Punched Ball Turnover,Punched ball,3
+nba,2021,2021-22,Turnover,Jump Ball Violation,Jump ball (turnover),2
+nba,2021,2021-22,Turnover,Excess Timeout Turnover,Excess timeout,1
+nba,2021,2021-22,Turnover,Too Many Players Turnover,Too many players,1
+nba,2021,2021-22,Violation,Kicked Ball,Kicked ball,913
+nba,2021,2021-22,Violation,Delay Of Game,Delay of game,599
+nba,2021,2021-22,Violation,Defensive Goaltending,Defensive goaltending,509
+nba,2021,2021-22,Violation,Lane,Lane,64
+nba,2021,2021-22,Violation,Jump Ball,Jump ball,17
+nba,2021,2021-22,Violation,Double Lane,Double lane,6
+nba,2022,2022-23,Foul,Shooting,Shooting,25964
+nba,2022,2022-23,Foul,Personal,Personal,14031
+nba,2022,2022-23,Foul,Offensive,Offensive,3484
+nba,2022,2022-23,Foul,Loose Ball,Loose Ball,2898
+nba,2022,2022-23,Foul,Offensive Charge,Offensive,1218
+nba,2022,2022-23,Foul,Technical,Technical,963
+nba,2022,2022-23,Foul,Personal Take,Personal Take,860
+nba,2022,2022-23,Foul,Defense 3 Second,Defense 3 Second,402
+nba,2022,2022-23,Foul,Transition Take,Transition Take,211
+nba,2022,2022-23,Foul,Flagrant Type 1,Flagrant Type 1,177
+nba,2022,2022-23,Foul,Away From Play,Away From Play,102
+nba,2022,2022-23,Foul,Delay Technical,Delay Technical,70
+nba,2022,2022-23,Foul,Double Technical,Double Technical,56
+nba,2022,2022-23,Foul,Clear Path,Clear Path,25
+nba,2022,2022-23,Foul,Double Personal,Double Personal,19
+nba,2022,2022-23,Foul,Flagrant Type 2,Flagrant Type 2,14
+nba,2022,2022-23,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,11
+nba,2022,2022-23,Foul,Excess Timeout Technical,Excess Timeout Technical,2
+nba,2022,2022-23,Turnover,Traveling,Traveling,2758
+nba,2022,2022-23,Turnover,Shot Clock Turnover,Shot clock,1543
+nba,2022,2022-23,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,810
+nba,2022,2022-23,Turnover,Backcourt Turnover,Backcourt,213
+nba,2022,2022-23,Turnover,Palming Turnover,Palming,159
+nba,2022,2022-23,Turnover,3 Second Violation,Offensive 3 seconds,148
+nba,2022,2022-23,Turnover,Discontinue Dribble,Discontinued dribble,115
+nba,2022,2022-23,Turnover,Offensive Goaltending,Offensive goaltending,115
+nba,2022,2022-23,Turnover,Double Dribble,Double dribble,93
+nba,2022,2022-23,Turnover,5 Second Violation,5 seconds,52
+nba,2022,2022-23,Turnover,8 Second Violation,8 seconds,35
+nba,2022,2022-23,Turnover,Inbound Turnover,Inbound,27
+nba,2022,2022-23,Turnover,Kicked Ball Violation,Kicked ball (turnover),26
+nba,2022,2022-23,Turnover,Illegal Assist Turnover,Illegal assist,16
+nba,2022,2022-23,Turnover,Lane Violation,Lane (turnover),15
+nba,2022,2022-23,Turnover,Jump Ball Violation,Jump ball (turnover),3
+nba,2022,2022-23,Turnover,Basket from Below Turnover,Basket from below,2
+nba,2022,2022-23,Turnover,Excess Timeout Turnover,Excess timeout,2
+nba,2022,2022-23,Turnover,Punched Ball Turnover,Punched ball,1
+nba,2022,2022-23,Violation,Kicked Ball,Kicked ball,1048
+nba,2022,2022-23,Violation,Defensive Goaltending,Defensive goaltending,603
+nba,2022,2022-23,Violation,Delay Of Game,Delay of game,588
+nba,2022,2022-23,Violation,Lane,Lane,79
+nba,2022,2022-23,Violation,Double Lane,Double lane,6
+nba,2022,2022-23,Violation,Jump Ball,Jump ball,6
+nba,2023,2023-24,Foul,Shooting,Shooting,24155
+nba,2023,2023-24,Foul,Personal,Personal,13977
+nba,2023,2023-24,Foul,Offensive,Offensive,2870
+nba,2023,2023-24,Foul,Loose Ball,Loose Ball,2734
+nba,2023,2023-24,Foul,Offensive Charge,Offensive,1000
+nba,2023,2023-24,Foul,Personal Take,Personal Take,917
+nba,2023,2023-24,Foul,Technical,Technical,770
+nba,2023,2023-24,Foul,Defense 3 Second,Defense 3 Second,575
+nba,2023,2023-24,Foul,Transition Take,Transition Take,150
+nba,2023,2023-24,Foul,Flagrant Type 1,Flagrant Type 1,112
+nba,2023,2023-24,Foul,Away From Play,Away From Play,93
+nba,2023,2023-24,Foul,Double Technical,Double Technical,87
+nba,2023,2023-24,Foul,Flopping,Flopping,79
+nba,2023,2023-24,Foul,Hanging Technical,Hanging Technical,35
+nba,2023,2023-24,Foul,Delay Technical,Delay Technical,33
+nba,2023,2023-24,Foul,Clear Path,Clear Path,24
+nba,2023,2023-24,Foul,Flagrant Type 2,Flagrant Type 2,18
+nba,2023,2023-24,Foul,Double Personal,Double Personal,12
+nba,2023,2023-24,Foul,Excess Timeout Technical,Excess Timeout Technical,2
+nba,2023,2023-24,Foul,Bench,Bench,1
+nba,2023,2023-24,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+nba,2023,2023-24,Foul,Too Many Players Technical,Too Many Players Technical,1
+nba,2023,2023-24,Turnover,Traveling,Traveling,1835
+nba,2023,2023-24,Turnover,Shot Clock Turnover,Shot clock,1621
+nba,2023,2023-24,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,804
+nba,2023,2023-24,Turnover,Backcourt Turnover,Backcourt,194
+nba,2023,2023-24,Turnover,3 Second Violation,Offensive 3 seconds,159
+nba,2023,2023-24,Turnover,Offensive Goaltending,Offensive goaltending,122
+nba,2023,2023-24,Turnover,Double Dribble,Double dribble,86
+nba,2023,2023-24,Turnover,5 Second Violation,5 seconds,61
+nba,2023,2023-24,Turnover,Palming Turnover,Palming,59
+nba,2023,2023-24,Turnover,Discontinue Dribble,Discontinued dribble,55
+nba,2023,2023-24,Turnover,8 Second Violation,8 seconds,52
+nba,2023,2023-24,Turnover,Kicked Ball Violation,Kicked ball (turnover),34
+nba,2023,2023-24,Turnover,Inbound Turnover,Inbound,20
+nba,2023,2023-24,Turnover,Lane Violation,Lane (turnover),11
+nba,2023,2023-24,Turnover,Illegal Assist Turnover,Illegal assist,8
+nba,2023,2023-24,Turnover,Jump Ball Violation,Jump ball (turnover),3
+nba,2023,2023-24,Turnover,Punched Ball Turnover,Punched ball,3
+nba,2023,2023-24,Turnover,Excess Timeout Turnover,Excess timeout,2
+nba,2023,2023-24,Turnover,10 Second Violaton,10 seconds,1
+nba,2023,2023-24,Turnover,Basket from Below Turnover,Basket from below,1
+nba,2023,2023-24,Turnover,Swinging Elbows Turnover,Swinging elbows,1
+nba,2023,2023-24,Violation,Kicked Ball,Kicked ball,941
+nba,2023,2023-24,Violation,Defensive Goaltending,Defensive goaltending,669
+nba,2023,2023-24,Violation,Delay Of Game,Delay of game,479
+nba,2023,2023-24,Violation,Lane,Lane,40
+nba,2023,2023-24,Violation,Jump Ball,Jump ball,14
+nba,2023,2023-24,Violation,Double Lane,Double lane,6
+nba,2024,2024-25,Foul,Shooting,Shooting,24055
+nba,2024,2024-25,Foul,Personal,Personal,14079
+nba,2024,2024-25,Foul,Loose Ball,Loose Ball,2919
+nba,2024,2024-25,Foul,Offensive,Offensive,2602
+nba,2024,2024-25,Foul,Personal Take,Personal Take,830
+nba,2024,2024-25,Foul,Offensive Charge,Offensive,807
+nba,2024,2024-25,Foul,Technical,Technical,714
+nba,2024,2024-25,Foul,Defense 3 Second,Defense 3 Second,304
+nba,2024,2024-25,Foul,Flagrant Type 1,Flagrant Type 1,128
+nba,2024,2024-25,Foul,Transition Take,Transition Take,123
+nba,2024,2024-25,Foul,Away From Play,Away From Play,101
+nba,2024,2024-25,Foul,Double Technical,Double Technical,97
+nba,2024,2024-25,Foul,Delay Technical,Delay Technical,34
+nba,2024,2024-25,Foul,Flagrant Type 2,Flagrant Type 2,19
+nba,2024,2024-25,Foul,Clear Path,Clear Path,18
+nba,2024,2024-25,Foul,Flopping,Flopping,17
+nba,2024,2024-25,Foul,Double Personal,Double Personal,16
+nba,2024,2024-25,Foul,Hanging Technical,Hanging Technical,11
+nba,2024,2024-25,Foul,Bench,Bench,3
+nba,2024,2024-25,Foul,Excess Timeout Technical,Excess Timeout Technical,3
+nba,2024,2024-25,Foul,"",Unlabeled,1
+nba,2024,2024-25,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+nba,2024,2024-25,Foul,Too Many Players Technical,Too Many Players Technical,1
+nba,2024,2024-25,Turnover,Shot Clock Turnover,Shot clock,1825
+nba,2024,2024-25,Turnover,Traveling,Traveling,1551
+nba,2024,2024-25,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,812
+nba,2024,2024-25,Turnover,Backcourt Turnover,Backcourt,261
+nba,2024,2024-25,Turnover,Offensive Goaltending,Offensive goaltending,127
+nba,2024,2024-25,Turnover,3 Second Violation,Offensive 3 seconds,114
+nba,2024,2024-25,Turnover,Double Dribble,Double dribble,76
+nba,2024,2024-25,Turnover,5 Second Violation,5 seconds,65
+nba,2024,2024-25,Turnover,8 Second Violation,8 seconds,61
+nba,2024,2024-25,Turnover,Palming Turnover,Palming,61
+nba,2024,2024-25,Turnover,Kicked Ball Violation,Kicked ball (turnover),45
+nba,2024,2024-25,Turnover,Discontinue Dribble,Discontinued dribble,44
+nba,2024,2024-25,Turnover,Inbound Turnover,Inbound,26
+nba,2024,2024-25,Turnover,Illegal Assist Turnover,Illegal assist,10
+nba,2024,2024-25,Turnover,Lane Violation,Lane (turnover),7
+nba,2024,2024-25,Turnover,Basket from Below Turnover,Basket from below,3
+nba,2024,2024-25,Turnover,Excess Timeout Turnover,Excess timeout,3
+nba,2024,2024-25,Turnover,Punched Ball Turnover,Punched ball,3
+nba,2024,2024-25,Turnover,10 Second Violaton,10 seconds,1
+nba,2024,2024-25,Turnover,Jump Ball Violation,Jump ball (turnover),1
+nba,2024,2024-25,Turnover,Too Many Players Turnover,Too many players,1
+nba,2024,2024-25,Violation,Kicked Ball,Kicked ball,956
+nba,2024,2024-25,Violation,Defensive Goaltending,Defensive goaltending,575
+nba,2024,2024-25,Violation,Delay Of Game,Delay of game,514
+nba,2024,2024-25,Violation,Lane,Lane,47
+nba,2024,2024-25,Violation,Jump Ball,Jump ball,10
+nba,2024,2024-25,Violation,Double Lane,Double lane,8
+nba,2025,2025-26,Foul,Shooting,Shooting,25617
+nba,2025,2025-26,Foul,Personal,Personal,14823
+nba,2025,2025-26,Foul,Loose Ball,Loose Ball,3488
+nba,2025,2025-26,Foul,Offensive,Offensive,2847
+nba,2025,2025-26,Foul,Personal Take,Personal Take,798
+nba,2025,2025-26,Foul,Offensive Charge,Offensive,746
+nba,2025,2025-26,Foul,Technical,Technical,696
+nba,2025,2025-26,Foul,Defense 3 Second,Defense 3 Second,315
+nba,2025,2025-26,Foul,Flagrant Type 1,Flagrant Type 1,235
+nba,2025,2025-26,Foul,Away From Play,Away From Play,117
+nba,2025,2025-26,Foul,Double Technical,Double Technical,113
+nba,2025,2025-26,Foul,Transition Take,Transition Take,113
+nba,2025,2025-26,Foul,Delay Technical,Delay Technical,45
+nba,2025,2025-26,Foul,Double Personal,Double Personal,29
+nba,2025,2025-26,Foul,Flopping,Flopping,22
+nba,2025,2025-26,Foul,Clear Path,Clear Path,19
+nba,2025,2025-26,Foul,Flagrant Type 2,Flagrant Type 2,9
+nba,2025,2025-26,Foul,Hanging Technical,Hanging Technical,7
+nba,2025,2025-26,Foul,Excess Timeout Technical,Excess Timeout Technical,5
+nba,2025,2025-26,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,4
+nba,2025,2025-26,Foul,Bench,Bench,1
+nba,2025,2025-26,Foul,Too Many Players Technical,Too Many Players Technical,1
+nba,2025,2025-26,Turnover,Shot Clock Turnover,Shot clock,1654
+nba,2025,2025-26,Turnover,Traveling,Traveling,1301
+nba,2025,2025-26,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,805
+nba,2025,2025-26,Turnover,Backcourt Turnover,Backcourt,284
+nba,2025,2025-26,Turnover,Offensive Goaltending,Offensive goaltending,146
+nba,2025,2025-26,Turnover,3 Second Violation,Offensive 3 seconds,123
+nba,2025,2025-26,Turnover,Double Dribble,Double dribble,95
+nba,2025,2025-26,Turnover,5 Second Violation,5 seconds,56
+nba,2025,2025-26,Turnover,Palming Turnover,Palming,53
+nba,2025,2025-26,Turnover,8 Second Violation,8 seconds,49
+nba,2025,2025-26,Turnover,Discontinue Dribble,Discontinued dribble,49
+nba,2025,2025-26,Turnover,Kicked Ball Violation,Kicked ball (turnover),35
+nba,2025,2025-26,Turnover,Inbound Turnover,Inbound,27
+nba,2025,2025-26,Turnover,Lane Violation,Lane (turnover),21
+nba,2025,2025-26,Turnover,Illegal Assist Turnover,Illegal assist,9
+nba,2025,2025-26,Turnover,Jump Ball Violation,Jump ball (turnover),4
+nba,2025,2025-26,Turnover,10 Second Violaton,10 seconds,2
+nba,2025,2025-26,Turnover,Excess Timeout Turnover,Excess timeout,1
+nba,2025,2025-26,Turnover,Punched Ball Turnover,Punched ball,1
+nba,2025,2025-26,Turnover,Too Many Players Turnover,Too many players,1
+nba,2025,2025-26,Violation,Kicked Ball,Kicked ball,865
+nba,2025,2025-26,Violation,Defensive Goaltending,Defensive goaltending,617
+nba,2025,2025-26,Violation,Delay Of Game,Delay of game,525
+nba,2025,2025-26,Violation,Lane,Lane,91
+nba,2025,2025-26,Violation,Double Lane,Double lane,16
+nba,2025,2025-26,Violation,Jump Ball,Jump ball,11
+wnba,1997,1997,Foul,Personal,Personal,1889
+wnba,1997,1997,Foul,Shooting,Shooting,1535
+wnba,1997,1997,Foul,Loose Ball,Loose Ball,407
+wnba,1997,1997,Foul,Offensive,Offensive,308
+wnba,1997,1997,Foul,Technical,Technical,25
+wnba,1997,1997,Foul,Double Personal,Double Personal,9
+wnba,1997,1997,Foul,Flagrant Type 1,Flagrant Type 1,6
+wnba,1997,1997,Foul,Away From Play,Away From Play,5
+wnba,1997,1997,Foul,Delay Technical,Delay Technical,3
+wnba,1997,1997,Foul,Clear Path,Clear Path,2
+wnba,1997,1997,Foul,Double Technical,Double Technical,1
+wnba,1997,1997,Foul,Elbow,Elbow,1
+wnba,1997,1997,Turnover,Traveling,Traveling,373
+wnba,1997,1997,Turnover,Shot Clock Turnover,Shot clock,62
+wnba,1997,1997,Turnover,3 Second Violation,Offensive 3 seconds,51
+wnba,1997,1997,Turnover,Double Dribble,Double dribble,32
+wnba,1997,1997,Turnover,Backcourt Turnover,Backcourt,14
+wnba,1997,1997,Turnover,8 Second Violation,8 seconds,9
+wnba,1997,1997,Turnover,Discontinue Dribble,Discontinued dribble,9
+wnba,1997,1997,Turnover,5 Second Violation,5 seconds,7
+wnba,1997,1997,Turnover,Inbound Turnover,Inbound,2
+wnba,1997,1997,Turnover,Lane Violation,Lane (turnover),2
+wnba,1997,1997,Turnover,Jump Ball Violation,Jump ball (turnover),1
+wnba,1997,1997,Violation,Double Lane,Double lane,44
+wnba,1997,1997,Violation,Delay Of Game,Delay of game,39
+wnba,1997,1997,Violation,Jump Ball,Jump ball,5
+wnba,1997,1997,Violation,Kicked Ball,Kicked ball,3
+wnba,1998,1998,Foul,Personal,Personal,2622
+wnba,1998,1998,Foul,Shooting,Shooting,2258
+wnba,1998,1998,Foul,Loose Ball,Loose Ball,510
+wnba,1998,1998,Foul,Offensive,Offensive,500
+wnba,1998,1998,Foul,Technical,Technical,57
+wnba,1998,1998,Foul,Double Personal,Double Personal,17
+wnba,1998,1998,Foul,Flagrant Type 1,Flagrant Type 1,8
+wnba,1998,1998,Foul,Clear Path,Clear Path,7
+wnba,1998,1998,Foul,Double Technical,Double Technical,7
+wnba,1998,1998,Foul,Inbound,Inbound,6
+wnba,1998,1998,Foul,Away From Play,Away From Play,1
+wnba,1998,1998,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+wnba,1998,1998,Turnover,Traveling,Traveling,494
+wnba,1998,1998,Turnover,3 Second Violation,Offensive 3 seconds,125
+wnba,1998,1998,Turnover,Shot Clock Turnover,Shot clock,82
+wnba,1998,1998,Turnover,Double Dribble,Double dribble,36
+wnba,1998,1998,Turnover,Backcourt Turnover,Backcourt,25
+wnba,1998,1998,Turnover,5 Second Violation,5 seconds,16
+wnba,1998,1998,Turnover,Discontinue Dribble,Discontinued dribble,11
+wnba,1998,1998,Turnover,8 Second Violation,8 seconds,9
+wnba,1998,1998,Turnover,Inbound Turnover,Inbound,6
+wnba,1998,1998,Turnover,Lane Violation,Lane (turnover),6
+wnba,1998,1998,Violation,Delay Of Game,Delay of game,59
+wnba,1998,1998,Violation,Double Lane,Double lane,54
+wnba,1998,1998,Violation,Jump Ball,Jump ball,23
+wnba,1998,1998,Violation,Kicked Ball,Kicked ball,4
+wnba,1999,1999,Foul,Personal,Personal,3476
+wnba,1999,1999,Foul,Shooting,Shooting,2740
+wnba,1999,1999,Foul,Offensive,Offensive,751
+wnba,1999,1999,Foul,Loose Ball,Loose Ball,747
+wnba,1999,1999,Foul,Technical,Technical,90
+wnba,1999,1999,Foul,Flagrant Type 1,Flagrant Type 1,22
+wnba,1999,1999,Foul,Double Personal,Double Personal,20
+wnba,1999,1999,Foul,Inbound,Inbound,7
+wnba,1999,1999,Foul,Clear Path,Clear Path,4
+wnba,1999,1999,Foul,Delay Technical,Delay Technical,4
+wnba,1999,1999,Foul,Double Technical,Double Technical,4
+wnba,1999,1999,Foul,Away From Play,Away From Play,3
+wnba,1999,1999,Foul,"",Unlabeled,1
+wnba,1999,1999,Foul,Flagrant Type 2,Flagrant Type 2,1
+wnba,1999,1999,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+wnba,1999,1999,Foul,Taunting Technical,Taunting Technical,1
+wnba,1999,1999,Turnover,Traveling,Traveling,532
+wnba,1999,1999,Turnover,3 Second Violation,Offensive 3 seconds,116
+wnba,1999,1999,Turnover,Shot Clock Turnover,Shot clock,116
+wnba,1999,1999,Turnover,Backcourt Turnover,Backcourt,38
+wnba,1999,1999,Turnover,Double Dribble,Double dribble,35
+wnba,1999,1999,Turnover,5 Second Violation,5 seconds,18
+wnba,1999,1999,Turnover,8 Second Violation,8 seconds,12
+wnba,1999,1999,Turnover,Discontinue Dribble,Discontinued dribble,11
+wnba,1999,1999,Turnover,Jump Ball Violation,Jump ball (turnover),8
+wnba,1999,1999,Turnover,Lane Violation,Lane (turnover),8
+wnba,1999,1999,Turnover,Inbound Turnover,Inbound,2
+wnba,1999,1999,Turnover,Kicked Ball Violation,Kicked ball (turnover),1
+wnba,1999,1999,Violation,Double Lane,Double lane,102
+wnba,1999,1999,Violation,Delay Of Game,Delay of game,59
+wnba,1999,1999,Violation,Kicked Ball,Kicked ball,32
+wnba,1999,1999,Violation,Jump Ball,Jump ball,14
+wnba,2000,2000,Foul,Personal,Personal,4845
+wnba,2000,2000,Foul,Shooting,Shooting,3512
+wnba,2000,2000,Foul,Offensive,Offensive,1063
+wnba,2000,2000,Foul,Loose Ball,Loose Ball,906
+wnba,2000,2000,Foul,Technical,Technical,84
+wnba,2000,2000,Foul,Flagrant Type 1,Flagrant Type 1,14
+wnba,2000,2000,Foul,Away From Play,Away From Play,10
+wnba,2000,2000,Foul,Double Technical,Double Technical,10
+wnba,2000,2000,Foul,Double Personal,Double Personal,9
+wnba,2000,2000,Foul,Inbound,Inbound,7
+wnba,2000,2000,Foul,Clear Path,Clear Path,5
+wnba,2000,2000,Foul,Delay Technical,Delay Technical,2
+wnba,2000,2000,Foul,Flagrant Type 2,Flagrant Type 2,2
+wnba,2000,2000,Turnover,Traveling,Traveling,563
+wnba,2000,2000,Turnover,Shot Clock Turnover,Shot clock,162
+wnba,2000,2000,Turnover,3 Second Violation,Offensive 3 seconds,130
+wnba,2000,2000,Turnover,Double Dribble,Double dribble,49
+wnba,2000,2000,Turnover,Discontinue Dribble,Discontinued dribble,46
+wnba,2000,2000,Turnover,Backcourt Turnover,Backcourt,40
+wnba,2000,2000,Turnover,8 Second Violation,8 seconds,29
+wnba,2000,2000,Turnover,5 Second Violation,5 seconds,12
+wnba,2000,2000,Turnover,Lane Violation,Lane (turnover),12
+wnba,2000,2000,Turnover,Jump Ball Violation,Jump ball (turnover),7
+wnba,2000,2000,Turnover,Inbound Turnover,Inbound,4
+wnba,2000,2000,Turnover,Kicked Ball Violation,Kicked ball (turnover),3
+wnba,2000,2000,Violation,Double Lane,Double lane,129
+wnba,2000,2000,Violation,Delay Of Game,Delay of game,77
+wnba,2000,2000,Violation,Kicked Ball,Kicked ball,40
+wnba,2000,2000,Violation,Jump Ball,Jump ball,11
+wnba,2001,2001,Foul,Personal,Personal,4387
+wnba,2001,2001,Foul,Shooting,Shooting,3475
+wnba,2001,2001,Foul,Offensive,Offensive,901
+wnba,2001,2001,Foul,Loose Ball,Loose Ball,821
+wnba,2001,2001,Foul,Technical,Technical,99
+wnba,2001,2001,Foul,Double Technical,Double Technical,14
+wnba,2001,2001,Foul,Double Personal,Double Personal,11
+wnba,2001,2001,Foul,Clear Path,Clear Path,7
+wnba,2001,2001,Foul,Flagrant Type 1,Flagrant Type 1,6
+wnba,2001,2001,Foul,Away From Play,Away From Play,5
+wnba,2001,2001,Foul,Inbound,Inbound,5
+wnba,2001,2001,Foul,Delay Technical,Delay Technical,4
+wnba,2001,2001,Foul,Flagrant Type 2,Flagrant Type 2,2
+wnba,2001,2001,Turnover,Traveling,Traveling,412
+wnba,2001,2001,Turnover,3 Second Violation,Offensive 3 seconds,176
+wnba,2001,2001,Turnover,Shot Clock Turnover,Shot clock,144
+wnba,2001,2001,Turnover,Double Dribble,Double dribble,38
+wnba,2001,2001,Turnover,Backcourt Turnover,Backcourt,35
+wnba,2001,2001,Turnover,Palming Turnover,Palming,24
+wnba,2001,2001,Turnover,8 Second Violation,8 seconds,16
+wnba,2001,2001,Turnover,Discontinue Dribble,Discontinued dribble,15
+wnba,2001,2001,Turnover,Lane Violation,Lane (turnover),13
+wnba,2001,2001,Turnover,5 Second Violation,5 seconds,10
+wnba,2001,2001,Turnover,Jump Ball Violation,Jump ball (turnover),10
+wnba,2001,2001,Turnover,Inbound Turnover,Inbound,9
+wnba,2001,2001,Violation,Double Lane,Double lane,117
+wnba,2001,2001,Violation,Delay Of Game,Delay of game,67
+wnba,2001,2001,Violation,Kicked Ball,Kicked ball,36
+wnba,2001,2001,Violation,Jump Ball,Jump ball,15
+wnba,2002,2002,Foul,Personal,Personal,4307
+wnba,2002,2002,Foul,Shooting,Shooting,3650
+wnba,2002,2002,Foul,Offensive,Offensive,985
+wnba,2002,2002,Foul,Loose Ball,Loose Ball,858
+wnba,2002,2002,Foul,Technical,Technical,98
+wnba,2002,2002,Foul,Flagrant Type 1,Flagrant Type 1,18
+wnba,2002,2002,Foul,Double Personal,Double Personal,16
+wnba,2002,2002,Foul,Away From Play,Away From Play,10
+wnba,2002,2002,Foul,Double Technical,Double Technical,9
+wnba,2002,2002,Foul,Clear Path,Clear Path,7
+wnba,2002,2002,Foul,Inbound,Inbound,5
+wnba,2002,2002,Foul,Delay Technical,Delay Technical,4
+wnba,2002,2002,Foul,Taunting Technical,Taunting Technical,1
+wnba,2002,2002,Turnover,Traveling,Traveling,388
+wnba,2002,2002,Turnover,Shot Clock Turnover,Shot clock,175
+wnba,2002,2002,Turnover,3 Second Violation,Offensive 3 seconds,170
+wnba,2002,2002,Turnover,Backcourt Turnover,Backcourt,39
+wnba,2002,2002,Turnover,Double Dribble,Double dribble,29
+wnba,2002,2002,Turnover,5 Second Violation,5 seconds,19
+wnba,2002,2002,Turnover,Discontinue Dribble,Discontinued dribble,12
+wnba,2002,2002,Turnover,8 Second Violation,8 seconds,10
+wnba,2002,2002,Turnover,Palming Turnover,Palming,7
+wnba,2002,2002,Turnover,Inbound Turnover,Inbound,4
+wnba,2002,2002,Turnover,Jump Ball Violation,Jump ball (turnover),4
+wnba,2002,2002,Turnover,Lane Violation,Lane (turnover),4
+wnba,2002,2002,Turnover,10 Second Violaton,10 seconds,3
+wnba,2002,2002,Violation,Kicked Ball,Kicked ball,113
+wnba,2002,2002,Violation,Delay Of Game,Delay of game,71
+wnba,2002,2002,Violation,Jump Ball,Jump ball,18
+wnba,2002,2002,Violation,Lane,Lane,9
+wnba,2003,2003,Foul,Personal,Personal,3973
+wnba,2003,2003,Foul,Shooting,Shooting,3342
+wnba,2003,2003,Foul,Offensive,Offensive,889
+wnba,2003,2003,Foul,Loose Ball,Loose Ball,753
+wnba,2003,2003,Foul,Technical,Technical,91
+wnba,2003,2003,Foul,Flagrant Type 1,Flagrant Type 1,16
+wnba,2003,2003,Foul,Away From Play,Away From Play,12
+wnba,2003,2003,Foul,Clear Path,Clear Path,10
+wnba,2003,2003,Foul,Double Technical,Double Technical,8
+wnba,2003,2003,Foul,Double Personal,Double Personal,7
+wnba,2003,2003,Foul,Inbound,Inbound,7
+wnba,2003,2003,Foul,Delay Technical,Delay Technical,2
+wnba,2003,2003,Foul,Elbow,Elbow,1
+wnba,2003,2003,Foul,Flagrant Type 2,Flagrant Type 2,1
+wnba,2003,2003,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+wnba,2003,2003,Turnover,Traveling,Traveling,323
+wnba,2003,2003,Turnover,Shot Clock Turnover,Shot clock,175
+wnba,2003,2003,Turnover,3 Second Violation,Offensive 3 seconds,154
+wnba,2003,2003,Turnover,Double Dribble,Double dribble,37
+wnba,2003,2003,Turnover,Backcourt Turnover,Backcourt,30
+wnba,2003,2003,Turnover,Discontinue Dribble,Discontinued dribble,16
+wnba,2003,2003,Turnover,10 Second Violaton,10 seconds,11
+wnba,2003,2003,Turnover,Lane Violation,Lane (turnover),5
+wnba,2003,2003,Turnover,Palming Turnover,Palming,5
+wnba,2003,2003,Turnover,5 Second Violation,5 seconds,4
+wnba,2003,2003,Turnover,Inbound Turnover,Inbound,3
+wnba,2003,2003,Turnover,Jump Ball Violation,Jump ball (turnover),2
+wnba,2003,2003,Turnover,Kicked Ball Violation,Kicked ball (turnover),2
+wnba,2003,2003,Violation,Kicked Ball,Kicked ball,113
+wnba,2003,2003,Violation,Delay Of Game,Delay of game,37
+wnba,2003,2003,Violation,Lane,Lane,16
+wnba,2003,2003,Violation,Jump Ball,Jump ball,14
+wnba,2004,2004,Foul,Personal,Personal,3582
+wnba,2004,2004,Foul,Shooting,Shooting,3264
+wnba,2004,2004,Foul,Offensive,Offensive,817
+wnba,2004,2004,Foul,Loose Ball,Loose Ball,691
+wnba,2004,2004,Foul,Technical,Technical,49
+wnba,2004,2004,Foul,Double Personal,Double Personal,15
+wnba,2004,2004,Foul,Away From Play,Away From Play,11
+wnba,2004,2004,Foul,Clear Path,Clear Path,8
+wnba,2004,2004,Foul,Double Technical,Double Technical,6
+wnba,2004,2004,Foul,Flagrant Type 1,Flagrant Type 1,5
+wnba,2004,2004,Foul,Inbound,Inbound,4
+wnba,2004,2004,Foul,Delay Technical,Delay Technical,1
+wnba,2004,2004,Turnover,Traveling,Traveling,293
+wnba,2004,2004,Turnover,Shot Clock Turnover,Shot clock,180
+wnba,2004,2004,Turnover,3 Second Violation,Offensive 3 seconds,167
+wnba,2004,2004,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,93
+wnba,2004,2004,Turnover,Backcourt Turnover,Backcourt,38
+wnba,2004,2004,Turnover,Double Dribble,Double dribble,19
+wnba,2004,2004,Turnover,Discontinue Dribble,Discontinued dribble,15
+wnba,2004,2004,Turnover,10 Second Violaton,10 seconds,12
+wnba,2004,2004,Turnover,Inbound Turnover,Inbound,6
+wnba,2004,2004,Turnover,5 Second Violation,5 seconds,5
+wnba,2004,2004,Turnover,Lane Violation,Lane (turnover),4
+wnba,2004,2004,Turnover,5 Second Inbound Turnover,5 seconds,3
+wnba,2004,2004,Turnover,Palming Turnover,Palming,3
+wnba,2004,2004,Turnover,Punched Ball Turnover,Punched ball,1
+wnba,2004,2004,Violation,Kicked Ball,Kicked ball,109
+wnba,2004,2004,Violation,Delay Of Game,Delay of game,27
+wnba,2004,2004,Violation,Lane,Lane,18
+wnba,2004,2004,Violation,Jump Ball,Jump ball,4
+wnba,2005,2005,Foul,Personal,Personal,3739
+wnba,2005,2005,Foul,Shooting,Shooting,3238
+wnba,2005,2005,Foul,Offensive,Offensive,911
+wnba,2005,2005,Foul,Loose Ball,Loose Ball,780
+wnba,2005,2005,Foul,Technical,Technical,105
+wnba,2005,2005,Foul,Double Personal,Double Personal,13
+wnba,2005,2005,Foul,Double Technical,Double Technical,11
+wnba,2005,2005,Foul,Inbound,Inbound,8
+wnba,2005,2005,Foul,Away From Play,Away From Play,7
+wnba,2005,2005,Foul,Clear Path,Clear Path,6
+wnba,2005,2005,Foul,Flagrant Type 1,Flagrant Type 1,4
+wnba,2005,2005,Foul,Delay Technical,Delay Technical,1
+wnba,2005,2005,Foul,Flagrant Type 2,Flagrant Type 2,1
+wnba,2005,2005,Foul,Taunting Technical,Taunting Technical,1
+wnba,2005,2005,Turnover,Traveling,Traveling,401
+wnba,2005,2005,Turnover,3 Second Violation,Offensive 3 seconds,169
+wnba,2005,2005,Turnover,Shot Clock Turnover,Shot clock,155
+wnba,2005,2005,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,72
+wnba,2005,2005,Turnover,Double Dribble,Double dribble,37
+wnba,2005,2005,Turnover,Backcourt Turnover,Backcourt,32
+wnba,2005,2005,Turnover,5 Second Inbound Turnover,5 seconds,12
+wnba,2005,2005,Turnover,Discontinue Dribble,Discontinued dribble,11
+wnba,2005,2005,Turnover,Lane Violation,Lane (turnover),11
+wnba,2005,2005,Turnover,Palming Turnover,Palming,9
+wnba,2005,2005,Turnover,Inbound Turnover,Inbound,5
+wnba,2005,2005,Turnover,Jump Ball Violation,Jump ball (turnover),3
+wnba,2005,2005,Turnover,10 Second Violaton,10 seconds,2
+wnba,2005,2005,Violation,Kicked Ball,Kicked ball,110
+wnba,2005,2005,Violation,Delay Of Game,Delay of game,37
+wnba,2005,2005,Violation,Lane,Lane,27
+wnba,2005,2005,Violation,Jump Ball,Jump ball,9
+wnba,2006,2006,Foul,Shooting,Shooting,4003
+wnba,2006,2006,Foul,Personal,Personal,3669
+wnba,2006,2006,Foul,Offensive,Offensive,882
+wnba,2006,2006,Foul,Loose Ball,Loose Ball,628
+wnba,2006,2006,Foul,Technical,Technical,104
+wnba,2006,2006,Foul,Double Personal,Double Personal,14
+wnba,2006,2006,Foul,Flagrant Type 1,Flagrant Type 1,14
+wnba,2006,2006,Foul,Inbound,Inbound,13
+wnba,2006,2006,Foul,Double Technical,Double Technical,6
+wnba,2006,2006,Foul,Away From Play,Away From Play,5
+wnba,2006,2006,Foul,Clear Path,Clear Path,4
+wnba,2006,2006,Foul,Flagrant Type 2,Flagrant Type 2,2
+wnba,2006,2006,Turnover,Traveling,Traveling,446
+wnba,2006,2006,Turnover,Shot Clock Turnover,Shot clock,412
+wnba,2006,2006,Turnover,3 Second Violation,Offensive 3 seconds,168
+wnba,2006,2006,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,88
+wnba,2006,2006,Turnover,Discontinue Dribble,Discontinued dribble,41
+wnba,2006,2006,Turnover,Double Dribble,Double dribble,41
+wnba,2006,2006,Turnover,Palming Turnover,Palming,30
+wnba,2006,2006,Turnover,Backcourt Turnover,Backcourt,27
+wnba,2006,2006,Turnover,5 Second Inbound Turnover,5 seconds,10
+wnba,2006,2006,Turnover,Lane Violation,Lane (turnover),9
+wnba,2006,2006,Turnover,10 Second Violaton,10 seconds,5
+wnba,2006,2006,Turnover,Inbound Turnover,Inbound,3
+wnba,2006,2006,Turnover,Kicked Ball Violation,Kicked ball (turnover),3
+wnba,2006,2006,Turnover,5 Second Violation,5 seconds,2
+wnba,2006,2006,Turnover,Jump Ball Violation,Jump ball (turnover),2
+wnba,2006,2006,Violation,Kicked Ball,Kicked ball,139
+wnba,2006,2006,Violation,Delay Of Game,Delay of game,50
+wnba,2006,2006,Violation,Lane,Lane,27
+wnba,2006,2006,Violation,Jump Ball,Jump ball,11
+wnba,2007,2007,Foul,Shooting,Shooting,3693
+wnba,2007,2007,Foul,Personal,Personal,3471
+wnba,2007,2007,Foul,Offensive,Offensive,840
+wnba,2007,2007,Foul,Loose Ball,Loose Ball,602
+wnba,2007,2007,Foul,Technical,Technical,95
+wnba,2007,2007,Foul,Away From Play,Away From Play,10
+wnba,2007,2007,Foul,Inbound,Inbound,9
+wnba,2007,2007,Foul,Flagrant Type 1,Flagrant Type 1,8
+wnba,2007,2007,Foul,Clear Path,Clear Path,7
+wnba,2007,2007,Foul,Double Technical,Double Technical,5
+wnba,2007,2007,Foul,Double Personal,Double Personal,4
+wnba,2007,2007,Foul,Delay Technical,Delay Technical,2
+wnba,2007,2007,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,2
+wnba,2007,2007,Turnover,Traveling,Traveling,755
+wnba,2007,2007,Turnover,Shot Clock Turnover,Shot clock,298
+wnba,2007,2007,Turnover,3 Second Violation,Offensive 3 seconds,212
+wnba,2007,2007,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,91
+wnba,2007,2007,Turnover,Discontinue Dribble,Discontinued dribble,81
+wnba,2007,2007,Turnover,Palming Turnover,Palming,65
+wnba,2007,2007,Turnover,Double Dribble,Double dribble,42
+wnba,2007,2007,Turnover,Backcourt Turnover,Backcourt,26
+wnba,2007,2007,Turnover,8 Second Violation,8 seconds,22
+wnba,2007,2007,Turnover,5 Second Inbound Turnover,5 seconds,13
+wnba,2007,2007,Turnover,Inbound Turnover,Inbound,9
+wnba,2007,2007,Turnover,Lane Violation,Lane (turnover),7
+wnba,2007,2007,Turnover,Jump Ball Violation,Jump ball (turnover),3
+wnba,2007,2007,Turnover,Swinging Elbows Turnover,Swinging elbows,1
+wnba,2007,2007,Violation,Kicked Ball,Kicked ball,142
+wnba,2007,2007,Violation,Delay Of Game,Delay of game,47
+wnba,2007,2007,Violation,Lane,Lane,26
+wnba,2007,2007,Violation,Jump Ball,Jump ball,13
+wnba,2008,2008,Foul,Shooting,Shooting,4118
+wnba,2008,2008,Foul,Personal,Personal,4075
+wnba,2008,2008,Foul,Offensive,Offensive,942
+wnba,2008,2008,Foul,Loose Ball,Loose Ball,681
+wnba,2008,2008,Foul,Technical,Technical,91
+wnba,2008,2008,Foul,Double Personal,Double Personal,16
+wnba,2008,2008,Foul,Away From Play,Away From Play,14
+wnba,2008,2008,Foul,Clear Path,Clear Path,11
+wnba,2008,2008,Foul,Double Technical,Double Technical,10
+wnba,2008,2008,Foul,Inbound,Inbound,10
+wnba,2008,2008,Foul,Flagrant Type 1,Flagrant Type 1,7
+wnba,2008,2008,Foul,Delay Technical,Delay Technical,1
+wnba,2008,2008,Turnover,Traveling,Traveling,588
+wnba,2008,2008,Turnover,Shot Clock Turnover,Shot clock,383
+wnba,2008,2008,Turnover,3 Second Violation,Offensive 3 seconds,198
+wnba,2008,2008,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,90
+wnba,2008,2008,Turnover,Discontinue Dribble,Discontinued dribble,54
+wnba,2008,2008,Turnover,Palming Turnover,Palming,48
+wnba,2008,2008,Turnover,8 Second Violation,8 seconds,35
+wnba,2008,2008,Turnover,Backcourt Turnover,Backcourt,35
+wnba,2008,2008,Turnover,Double Dribble,Double dribble,29
+wnba,2008,2008,Turnover,5 Second Inbound Turnover,5 seconds,11
+wnba,2008,2008,Turnover,Lane Violation,Lane (turnover),10
+wnba,2008,2008,Turnover,Jump Ball Violation,Jump ball (turnover),6
+wnba,2008,2008,Turnover,Inbound Turnover,Inbound,4
+wnba,2008,2008,Turnover,Kicked Ball Violation,Kicked ball (turnover),4
+wnba,2008,2008,Turnover,Offensive Goaltending,Offensive goaltending,1
+wnba,2008,2008,Turnover,Swinging Elbows Turnover,Swinging elbows,1
+wnba,2008,2008,Violation,Kicked Ball,Kicked ball,148
+wnba,2008,2008,Violation,Delay Of Game,Delay of game,43
+wnba,2008,2008,Violation,Lane,Lane,21
+wnba,2008,2008,Violation,Jump Ball,Jump ball,16
+wnba,2008,2008,Violation,Defensive Goaltending,Defensive goaltending,1
+wnba,2009,2009,Foul,Shooting,Shooting,3849
+wnba,2009,2009,Foul,Personal,Personal,3493
+wnba,2009,2009,Foul,Offensive,Offensive,773
+wnba,2009,2009,Foul,Loose Ball,Loose Ball,591
+wnba,2009,2009,Foul,Technical,Technical,86
+wnba,2009,2009,Foul,Away From Play,Away From Play,20
+wnba,2009,2009,Foul,Inbound,Inbound,15
+wnba,2009,2009,Foul,Double Personal,Double Personal,12
+wnba,2009,2009,Foul,Flagrant Type 1,Flagrant Type 1,11
+wnba,2009,2009,Foul,Clear Path,Clear Path,6
+wnba,2009,2009,Foul,Double Technical,Double Technical,5
+wnba,2009,2009,Foul,Delay Technical,Delay Technical,1
+wnba,2009,2009,Foul,Taunting Technical,Taunting Technical,1
+wnba,2009,2009,Turnover,Traveling,Traveling,516
+wnba,2009,2009,Turnover,Shot Clock Turnover,Shot clock,351
+wnba,2009,2009,Turnover,3 Second Violation,Offensive 3 seconds,174
+wnba,2009,2009,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,71
+wnba,2009,2009,Turnover,Discontinue Dribble,Discontinued dribble,43
+wnba,2009,2009,Turnover,Double Dribble,Double dribble,30
+wnba,2009,2009,Turnover,Backcourt Turnover,Backcourt,25
+wnba,2009,2009,Turnover,8 Second Violation,8 seconds,19
+wnba,2009,2009,Turnover,Palming Turnover,Palming,18
+wnba,2009,2009,Turnover,5 Second Inbound Turnover,5 seconds,13
+wnba,2009,2009,Turnover,Inbound Turnover,Inbound,8
+wnba,2009,2009,Turnover,Lane Violation,Lane (turnover),7
+wnba,2009,2009,Turnover,Jump Ball Violation,Jump ball (turnover),4
+wnba,2009,2009,Turnover,Kicked Ball Violation,Kicked ball (turnover),3
+wnba,2009,2009,Violation,Kicked Ball,Kicked ball,151
+wnba,2009,2009,Violation,Delay Of Game,Delay of game,43
+wnba,2009,2009,Violation,Lane,Lane,27
+wnba,2009,2009,Violation,Jump Ball,Jump ball,21
+wnba,2009,2009,Violation,Double Lane,Double lane,3
+wnba,2010,2010,Foul,Shooting,Shooting,3569
+wnba,2010,2010,Foul,Personal,Personal,3009
+wnba,2010,2010,Foul,Offensive,Offensive,744
+wnba,2010,2010,Foul,Loose Ball,Loose Ball,456
+wnba,2010,2010,Foul,Technical,Technical,62
+wnba,2010,2010,Foul,Inbound,Inbound,17
+wnba,2010,2010,Foul,Clear Path,Clear Path,11
+wnba,2010,2010,Foul,Flagrant Type 1,Flagrant Type 1,9
+wnba,2010,2010,Foul,Away From Play,Away From Play,7
+wnba,2010,2010,Foul,Double Technical,Double Technical,4
+wnba,2010,2010,Foul,Double Personal,Double Personal,2
+wnba,2010,2010,Foul,Delay Technical,Delay Technical,1
+wnba,2010,2010,Foul,Flagrant Type 2,Flagrant Type 2,1
+wnba,2010,2010,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+wnba,2010,2010,Turnover,Traveling,Traveling,472
+wnba,2010,2010,Turnover,Shot Clock Turnover,Shot clock,273
+wnba,2010,2010,Turnover,3 Second Violation,Offensive 3 seconds,112
+wnba,2010,2010,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,89
+wnba,2010,2010,Turnover,Discontinue Dribble,Discontinued dribble,24
+wnba,2010,2010,Turnover,Double Dribble,Double dribble,24
+wnba,2010,2010,Turnover,Backcourt Turnover,Backcourt,21
+wnba,2010,2010,Turnover,5 Second Inbound Turnover,5 seconds,14
+wnba,2010,2010,Turnover,8 Second Violation,8 seconds,12
+wnba,2010,2010,Turnover,Lane Violation,Lane (turnover),11
+wnba,2010,2010,Turnover,Inbound Turnover,Inbound,7
+wnba,2010,2010,Turnover,Palming Turnover,Palming,7
+wnba,2010,2010,Turnover,Jump Ball Violation,Jump ball (turnover),4
+wnba,2010,2010,Turnover,Offensive Goaltending,Offensive goaltending,2
+wnba,2010,2010,Turnover,Basket from Below Turnover,Basket from below,1
+wnba,2010,2010,Turnover,Kicked Ball Violation,Kicked ball (turnover),1
+wnba,2010,2010,Turnover,Swinging Elbows Turnover,Swinging elbows,1
+wnba,2010,2010,Violation,Kicked Ball,Kicked ball,124
+wnba,2010,2010,Violation,Delay Of Game,Delay of game,29
+wnba,2010,2010,Violation,Jump Ball,Jump ball,17
+wnba,2010,2010,Violation,Lane,Lane,7
+wnba,2010,2010,Violation,Defensive Goaltending,Defensive goaltending,2
+wnba,2011,2011,Foul,Shooting,Shooting,3246
+wnba,2011,2011,Foul,Personal,Personal,2750
+wnba,2011,2011,Foul,Offensive,Offensive,581
+wnba,2011,2011,Foul,Loose Ball,Loose Ball,458
+wnba,2011,2011,Foul,Offensive Charge,Offensive,123
+wnba,2011,2011,Foul,Personal Take,Personal Take,108
+wnba,2011,2011,Foul,Personal Block,Personal,86
+wnba,2011,2011,Foul,Technical,Technical,81
+wnba,2011,2011,Foul,Shooting Block,Shooting,58
+wnba,2011,2011,Foul,Clear Path,Clear Path,10
+wnba,2011,2011,Foul,Double Personal,Double Personal,7
+wnba,2011,2011,Foul,Inbound,Inbound,7
+wnba,2011,2011,Foul,Away From Play,Away From Play,6
+wnba,2011,2011,Foul,Flagrant Type 1,Flagrant Type 1,6
+wnba,2011,2011,Foul,Double Technical,Double Technical,3
+wnba,2011,2011,Turnover,Traveling,Traveling,413
+wnba,2011,2011,Turnover,Shot Clock Turnover,Shot clock,325
+wnba,2011,2011,Turnover,3 Second Violation,Offensive 3 seconds,131
+wnba,2011,2011,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,80
+wnba,2011,2011,Turnover,Backcourt Turnover,Backcourt,26
+wnba,2011,2011,Turnover,Double Dribble,Double dribble,24
+wnba,2011,2011,Turnover,Discontinue Dribble,Discontinued dribble,23
+wnba,2011,2011,Turnover,8 Second Violation,8 seconds,10
+wnba,2011,2011,Turnover,5 Second Inbound Turnover,5 seconds,7
+wnba,2011,2011,Turnover,Palming Turnover,Palming,4
+wnba,2011,2011,Turnover,Kicked Ball Violation,Kicked ball (turnover),3
+wnba,2011,2011,Turnover,Lane Violation,Lane (turnover),3
+wnba,2011,2011,Turnover,Inbound Turnover,Inbound,2
+wnba,2011,2011,Turnover,Jump Ball Violation,Jump ball (turnover),2
+wnba,2011,2011,Violation,Kicked Ball,Kicked ball,128
+wnba,2011,2011,Violation,Delay Of Game,Delay of game,32
+wnba,2011,2011,Violation,Lane,Lane,12
+wnba,2011,2011,Violation,Jump Ball,Jump ball,7
+wnba,2011,2011,Violation,Defensive Goaltending,Defensive goaltending,1
+wnba,2012,2012,Foul,Shooting,Shooting,3184
+wnba,2012,2012,Foul,Personal,Personal,2501
+wnba,2012,2012,Foul,Offensive,Offensive,473
+wnba,2012,2012,Foul,Loose Ball,Loose Ball,447
+wnba,2012,2012,Foul,Offensive Charge,Offensive,185
+wnba,2012,2012,Foul,Personal Take,Personal Take,160
+wnba,2012,2012,Foul,Personal Block,Personal,142
+wnba,2012,2012,Foul,Shooting Block,Shooting,138
+wnba,2012,2012,Foul,Technical,Technical,101
+wnba,2012,2012,Foul,Clear Path,Clear Path,13
+wnba,2012,2012,Foul,Inbound,Inbound,8
+wnba,2012,2012,Foul,Flagrant Type 1,Flagrant Type 1,6
+wnba,2012,2012,Foul,Away From Play,Away From Play,4
+wnba,2012,2012,Foul,Double Technical,Double Technical,4
+wnba,2012,2012,Foul,Double Personal,Double Personal,2
+wnba,2012,2012,Foul,Delay Technical,Delay Technical,1
+wnba,2012,2012,Foul,Flagrant Type 2,Flagrant Type 2,1
+wnba,2012,2012,Turnover,Traveling,Traveling,355
+wnba,2012,2012,Turnover,Shot Clock Turnover,Shot clock,336
+wnba,2012,2012,Turnover,3 Second Violation,Offensive 3 seconds,124
+wnba,2012,2012,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,98
+wnba,2012,2012,Turnover,Backcourt Turnover,Backcourt,34
+wnba,2012,2012,Turnover,Double Dribble,Double dribble,25
+wnba,2012,2012,Turnover,Discontinue Dribble,Discontinued dribble,19
+wnba,2012,2012,Turnover,8 Second Violation,8 seconds,18
+wnba,2012,2012,Turnover,Inbound Turnover,Inbound,12
+wnba,2012,2012,Turnover,5 Second Inbound Turnover,5 seconds,9
+wnba,2012,2012,Turnover,Lane Violation,Lane (turnover),5
+wnba,2012,2012,Turnover,Jump Ball Violation,Jump ball (turnover),4
+wnba,2012,2012,Turnover,Palming Turnover,Palming,4
+wnba,2012,2012,Turnover,Kicked Ball Violation,Kicked ball (turnover),2
+wnba,2012,2012,Turnover,Offensive Goaltending,Offensive goaltending,1
+wnba,2012,2012,Violation,Kicked Ball,Kicked ball,112
+wnba,2012,2012,Violation,Delay Of Game,Delay of game,64
+wnba,2012,2012,Violation,Jump Ball,Jump ball,11
+wnba,2012,2012,Violation,Lane,Lane,4
+wnba,2013,2013,Foul,Shooting,Shooting,3156
+wnba,2013,2013,Foul,Personal,Personal,2571
+wnba,2013,2013,Foul,Offensive,Offensive,520
+wnba,2013,2013,Foul,Loose Ball,Loose Ball,411
+wnba,2013,2013,Foul,Personal Take,Personal Take,174
+wnba,2013,2013,Foul,Offensive Charge,Offensive,165
+wnba,2013,2013,Foul,Shooting Block,Shooting,114
+wnba,2013,2013,Foul,Technical,Technical,110
+wnba,2013,2013,Foul,Defense 3 Second,Defense 3 Second,96
+wnba,2013,2013,Foul,Personal Block,Personal,94
+wnba,2013,2013,Foul,Flagrant Type 1,Flagrant Type 1,14
+wnba,2013,2013,Foul,Clear Path,Clear Path,13
+wnba,2013,2013,Foul,Double Technical,Double Technical,11
+wnba,2013,2013,Foul,Inbound,Inbound,11
+wnba,2013,2013,Foul,Away From Play,Away From Play,6
+wnba,2013,2013,Foul,Double Personal,Double Personal,4
+wnba,2013,2013,Foul,Delay Technical,Delay Technical,2
+wnba,2013,2013,Foul,Excess Timeout Technical,Excess Timeout Technical,2
+wnba,2013,2013,Foul,Taunting Technical,Taunting Technical,1
+wnba,2013,2013,Turnover,Shot Clock Turnover,Shot clock,327
+wnba,2013,2013,Turnover,Traveling,Traveling,304
+wnba,2013,2013,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,101
+wnba,2013,2013,Turnover,3 Second Violation,Offensive 3 seconds,59
+wnba,2013,2013,Turnover,Backcourt Turnover,Backcourt,26
+wnba,2013,2013,Turnover,Double Dribble,Double dribble,26
+wnba,2013,2013,Turnover,Discontinue Dribble,Discontinued dribble,18
+wnba,2013,2013,Turnover,5 Second Inbound Turnover,5 seconds,16
+wnba,2013,2013,Turnover,8 Second Violation,8 seconds,10
+wnba,2013,2013,Turnover,Inbound Turnover,Inbound,5
+wnba,2013,2013,Turnover,Palming Turnover,Palming,4
+wnba,2013,2013,Turnover,Excess Timeout Turnover,Excess timeout,2
+wnba,2013,2013,Turnover,Lane Violation,Lane (turnover),2
+wnba,2013,2013,Turnover,Jump Ball Violation,Jump ball (turnover),1
+wnba,2013,2013,Turnover,Kicked Ball Violation,Kicked ball (turnover),1
+wnba,2013,2013,Turnover,Offensive Goaltending,Offensive goaltending,1
+wnba,2013,2013,Violation,Kicked Ball,Kicked ball,143
+wnba,2013,2013,Violation,Delay Of Game,Delay of game,52
+wnba,2013,2013,Violation,Jump Ball,Jump ball,11
+wnba,2013,2013,Violation,Lane,Lane,11
+wnba,2014,2014,Foul,Shooting,Shooting,3068
+wnba,2014,2014,Foul,Personal,Personal,2795
+wnba,2014,2014,Foul,Offensive,Offensive,542
+wnba,2014,2014,Foul,Loose Ball,Loose Ball,414
+wnba,2014,2014,Foul,Personal Take,Personal Take,206
+wnba,2014,2014,Foul,Offensive Charge,Offensive,172
+wnba,2014,2014,Foul,Shooting Block,Shooting,114
+wnba,2014,2014,Foul,Personal Block,Personal,105
+wnba,2014,2014,Foul,Defense 3 Second,Defense 3 Second,99
+wnba,2014,2014,Foul,Technical,Technical,82
+wnba,2014,2014,Foul,Flagrant Type 1,Flagrant Type 1,18
+wnba,2014,2014,Foul,Clear Path,Clear Path,16
+wnba,2014,2014,Foul,Inbound,Inbound,12
+wnba,2014,2014,Foul,Away From Play,Away From Play,9
+wnba,2014,2014,Foul,Delay Technical,Delay Technical,3
+wnba,2014,2014,Foul,Double Personal,Double Personal,3
+wnba,2014,2014,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,3
+wnba,2014,2014,Foul,Double Technical,Double Technical,2
+wnba,2014,2014,Turnover,Shot Clock Turnover,Shot clock,352
+wnba,2014,2014,Turnover,Traveling,Traveling,307
+wnba,2014,2014,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,81
+wnba,2014,2014,Turnover,3 Second Violation,Offensive 3 seconds,53
+wnba,2014,2014,Turnover,Backcourt Turnover,Backcourt,24
+wnba,2014,2014,Turnover,Double Dribble,Double dribble,20
+wnba,2014,2014,Turnover,Discontinue Dribble,Discontinued dribble,19
+wnba,2014,2014,Turnover,Inbound Turnover,Inbound,15
+wnba,2014,2014,Turnover,5 Second Inbound Turnover,5 seconds,9
+wnba,2014,2014,Turnover,Palming Turnover,Palming,6
+wnba,2014,2014,Turnover,8 Second Violation,8 seconds,5
+wnba,2014,2014,Turnover,Jump Ball Violation,Jump ball (turnover),3
+wnba,2014,2014,Turnover,Kicked Ball Violation,Kicked ball (turnover),2
+wnba,2014,2014,Violation,Kicked Ball,Kicked ball,134
+wnba,2014,2014,Violation,Delay Of Game,Delay of game,57
+wnba,2014,2014,Violation,Jump Ball,Jump ball,13
+wnba,2014,2014,Violation,Lane,Lane,9
+wnba,2014,2014,Violation,Defensive Goaltending,Defensive goaltending,1
+wnba,2015,2015,Foul,Shooting,Shooting,3001
+wnba,2015,2015,Foul,Personal,Personal,2830
+wnba,2015,2015,Foul,Offensive,Offensive,595
+wnba,2015,2015,Foul,Loose Ball,Loose Ball,455
+wnba,2015,2015,Foul,Personal Take,Personal Take,213
+wnba,2015,2015,Foul,Shooting Block,Shooting,158
+wnba,2015,2015,Foul,Offensive Charge,Offensive,137
+wnba,2015,2015,Foul,Personal Block,Personal,111
+wnba,2015,2015,Foul,Defense 3 Second,Defense 3 Second,102
+wnba,2015,2015,Foul,Technical,Technical,85
+wnba,2015,2015,Foul,Inbound,Inbound,12
+wnba,2015,2015,Foul,Flagrant Type 1,Flagrant Type 1,11
+wnba,2015,2015,Foul,Clear Path,Clear Path,8
+wnba,2015,2015,Foul,Away From Play,Away From Play,7
+wnba,2015,2015,Foul,Delay Technical,Delay Technical,5
+wnba,2015,2015,Foul,Double Technical,Double Technical,4
+wnba,2015,2015,Foul,Double Personal,Double Personal,3
+wnba,2015,2015,Foul,Flagrant Type 2,Flagrant Type 2,2
+wnba,2015,2015,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+wnba,2015,2015,Turnover,Traveling,Traveling,328
+wnba,2015,2015,Turnover,Shot Clock Turnover,Shot clock,312
+wnba,2015,2015,Turnover,3 Second Violation,Offensive 3 seconds,93
+wnba,2015,2015,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,66
+wnba,2015,2015,Turnover,Backcourt Turnover,Backcourt,22
+wnba,2015,2015,Turnover,Double Dribble,Double dribble,17
+wnba,2015,2015,Turnover,Discontinue Dribble,Discontinued dribble,11
+wnba,2015,2015,Turnover,Inbound Turnover,Inbound,11
+wnba,2015,2015,Turnover,5 Second Inbound Turnover,5 seconds,9
+wnba,2015,2015,Turnover,8 Second Violation,8 seconds,6
+wnba,2015,2015,Turnover,Lane Violation,Lane (turnover),6
+wnba,2015,2015,Turnover,Palming Turnover,Palming,3
+wnba,2015,2015,Turnover,Jump Ball Violation,Jump ball (turnover),2
+wnba,2015,2015,Turnover,Kicked Ball Violation,Kicked ball (turnover),2
+wnba,2015,2015,Violation,Kicked Ball,Kicked ball,131
+wnba,2015,2015,Violation,Delay Of Game,Delay of game,89
+wnba,2015,2015,Violation,Lane,Lane,8
+wnba,2015,2015,Violation,Jump Ball,Jump ball,5
+wnba,2015,2015,Violation,Double Lane,Double lane,2
+wnba,2016,2016,Foul,Shooting,Shooting,3278
+wnba,2016,2016,Foul,Personal,Personal,2738
+wnba,2016,2016,Foul,Loose Ball,Loose Ball,546
+wnba,2016,2016,Foul,Offensive,Offensive,524
+wnba,2016,2016,Foul,Shooting Block,Shooting,311
+wnba,2016,2016,Foul,Personal Take,Personal Take,230
+wnba,2016,2016,Foul,Personal Block,Personal,167
+wnba,2016,2016,Foul,Offensive Charge,Offensive,160
+wnba,2016,2016,Foul,Technical,Technical,115
+wnba,2016,2016,Foul,Defense 3 Second,Defense 3 Second,98
+wnba,2016,2016,Foul,Flagrant Type 1,Flagrant Type 1,19
+wnba,2016,2016,Foul,Inbound,Inbound,14
+wnba,2016,2016,Foul,Clear Path,Clear Path,11
+wnba,2016,2016,Foul,Away From Play,Away From Play,9
+wnba,2016,2016,Foul,Double Personal,Double Personal,4
+wnba,2016,2016,Foul,Double Technical,Double Technical,3
+wnba,2016,2016,Foul,Flagrant Type 2,Flagrant Type 2,2
+wnba,2016,2016,Foul,Delay Technical,Delay Technical,1
+wnba,2016,2016,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+wnba,2016,2016,Turnover,Shot Clock Turnover,Shot clock,359
+wnba,2016,2016,Turnover,Traveling,Traveling,306
+wnba,2016,2016,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,83
+wnba,2016,2016,Turnover,3 Second Violation,Offensive 3 seconds,62
+wnba,2016,2016,Turnover,Backcourt Turnover,Backcourt,26
+wnba,2016,2016,Turnover,Double Dribble,Double dribble,19
+wnba,2016,2016,Turnover,5 Second Inbound Turnover,5 seconds,18
+wnba,2016,2016,Turnover,Discontinue Dribble,Discontinued dribble,15
+wnba,2016,2016,Turnover,Inbound Turnover,Inbound,10
+wnba,2016,2016,Turnover,8 Second Violation,8 seconds,9
+wnba,2016,2016,Turnover,Jump Ball Violation,Jump ball (turnover),3
+wnba,2016,2016,Turnover,Kicked Ball Violation,Kicked ball (turnover),3
+wnba,2016,2016,Turnover,Palming Turnover,Palming,3
+wnba,2016,2016,Turnover,Lane Violation,Lane (turnover),2
+wnba,2016,2016,Violation,Kicked Ball,Kicked ball,130
+wnba,2016,2016,Violation,Delay Of Game,Delay of game,82
+wnba,2016,2016,Violation,Lane,Lane,15
+wnba,2016,2016,Violation,Jump Ball,Jump ball,6
+wnba,2017,2017,Foul,Shooting,Shooting,3082
+wnba,2017,2017,Foul,Personal,Personal,2609
+wnba,2017,2017,Foul,Offensive,Offensive,562
+wnba,2017,2017,Foul,Loose Ball,Loose Ball,546
+wnba,2017,2017,Foul,Shooting Block,Shooting,237
+wnba,2017,2017,Foul,Offensive Charge,Offensive,206
+wnba,2017,2017,Foul,Personal Take,Personal Take,204
+wnba,2017,2017,Foul,Personal Block,Personal,177
+wnba,2017,2017,Foul,Technical,Technical,101
+wnba,2017,2017,Foul,Defense 3 Second,Defense 3 Second,88
+wnba,2017,2017,Foul,Inbound,Inbound,26
+wnba,2017,2017,Foul,Away From Play,Away From Play,18
+wnba,2017,2017,Foul,Flagrant Type 1,Flagrant Type 1,16
+wnba,2017,2017,Foul,Clear Path,Clear Path,8
+wnba,2017,2017,Foul,Delay Technical,Delay Technical,8
+wnba,2017,2017,Foul,Double Technical,Double Technical,5
+wnba,2017,2017,Foul,Double Personal,Double Personal,2
+wnba,2017,2017,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,2
+wnba,2017,2017,Foul,Taunting Technical,Taunting Technical,2
+wnba,2017,2017,Turnover,Shot Clock Turnover,Shot clock,353
+wnba,2017,2017,Turnover,Traveling,Traveling,337
+wnba,2017,2017,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,95
+wnba,2017,2017,Turnover,3 Second Violation,Offensive 3 seconds,64
+wnba,2017,2017,Turnover,Backcourt Turnover,Backcourt,29
+wnba,2017,2017,Turnover,Discontinue Dribble,Discontinued dribble,20
+wnba,2017,2017,Turnover,Double Dribble,Double dribble,17
+wnba,2017,2017,Turnover,5 Second Inbound Turnover,5 seconds,15
+wnba,2017,2017,Turnover,8 Second Violation,8 seconds,6
+wnba,2017,2017,Turnover,Kicked Ball Violation,Kicked ball (turnover),6
+wnba,2017,2017,Turnover,Inbound Turnover,Inbound,5
+wnba,2017,2017,Turnover,Palming Turnover,Palming,5
+wnba,2017,2017,Turnover,Jump Ball Violation,Jump ball (turnover),4
+wnba,2017,2017,Turnover,Lane Violation,Lane (turnover),2
+wnba,2017,2017,Turnover,Opposite Basket Turnover,Opposite basket,1
+wnba,2017,2017,Violation,Kicked Ball,Kicked ball,108
+wnba,2017,2017,Violation,Delay Of Game,Delay of game,107
+wnba,2017,2017,Violation,Lane,Lane,8
+wnba,2017,2017,Violation,Jump Ball,Jump ball,7
+wnba,2017,2017,Violation,Double Lane,Double lane,2
+wnba,2018,2018,Foul,Shooting,Shooting,3083
+wnba,2018,2018,Foul,Personal,Personal,2636
+wnba,2018,2018,Foul,Offensive,Offensive,434
+wnba,2018,2018,Foul,Loose Ball,Loose Ball,396
+wnba,2018,2018,Foul,Offensive Charge,Offensive,253
+wnba,2018,2018,Foul,Personal Take,Personal Take,158
+wnba,2018,2018,Foul,Shooting Block,Shooting,140
+wnba,2018,2018,Foul,Technical,Technical,130
+wnba,2018,2018,Foul,Personal Block,Personal,121
+wnba,2018,2018,Foul,Defense 3 Second,Defense 3 Second,57
+wnba,2018,2018,Foul,Away From Play,Away From Play,26
+wnba,2018,2018,Foul,Flagrant Type 1,Flagrant Type 1,15
+wnba,2018,2018,Foul,Inbound,Inbound,14
+wnba,2018,2018,Foul,Double Technical,Double Technical,13
+wnba,2018,2018,Foul,Clear Path,Clear Path,7
+wnba,2018,2018,Foul,Double Personal,Double Personal,4
+wnba,2018,2018,Foul,Flagrant Type 2,Flagrant Type 2,2
+wnba,2018,2018,Foul,Delay Technical,Delay Technical,1
+wnba,2018,2018,Foul,Indirect Technical,Indirect Technical,1
+wnba,2018,2018,Turnover,Traveling,Traveling,393
+wnba,2018,2018,Turnover,Shot Clock Turnover,Shot clock,297
+wnba,2018,2018,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,83
+wnba,2018,2018,Turnover,3 Second Violation,Offensive 3 seconds,63
+wnba,2018,2018,Turnover,Backcourt Turnover,Backcourt,30
+wnba,2018,2018,Turnover,Double Dribble,Double dribble,13
+wnba,2018,2018,Turnover,8 Second Violation,8 seconds,7
+wnba,2018,2018,Turnover,5 Second Violation,5 seconds,6
+wnba,2018,2018,Turnover,Inbound Turnover,Inbound,6
+wnba,2018,2018,Turnover,Palming Turnover,Palming,6
+wnba,2018,2018,Turnover,Discontinue Dribble,Discontinued dribble,5
+wnba,2018,2018,Turnover,Lane Violation,Lane (turnover),4
+wnba,2018,2018,Turnover,Kicked Ball Violation,Kicked ball (turnover),3
+wnba,2018,2018,Turnover,Jump Ball Violation,Jump ball (turnover),1
+wnba,2018,2018,Violation,Kicked Ball,Kicked ball,94
+wnba,2018,2018,Violation,Delay Of Game,Delay of game,52
+wnba,2018,2018,Violation,Lane,Lane,10
+wnba,2018,2018,Violation,Jump Ball,Jump ball,6
+wnba,2018,2018,Violation,Double Lane,Double lane,2
+wnba,2019,2019,Foul,Shooting,Shooting,2872
+wnba,2019,2019,Foul,Personal,Personal,2666
+wnba,2019,2019,Foul,Offensive,Offensive,512
+wnba,2019,2019,Foul,Loose Ball,Loose Ball,493
+wnba,2019,2019,Foul,Offensive Charge,Offensive,229
+wnba,2019,2019,Foul,Personal Take,Personal Take,135
+wnba,2019,2019,Foul,Technical,Technical,132
+wnba,2019,2019,Foul,Defense 3 Second,Defense 3 Second,62
+wnba,2019,2019,Foul,Away From Play,Away From Play,27
+wnba,2019,2019,Foul,Flagrant Type 1,Flagrant Type 1,20
+wnba,2019,2019,Foul,Double Technical,Double Technical,9
+wnba,2019,2019,Foul,Delay Technical,Delay Technical,5
+wnba,2019,2019,Foul,Clear Path,Clear Path,4
+wnba,2019,2019,Foul,Double Personal,Double Personal,1
+wnba,2019,2019,Foul,Too Many Players Technical,Too Many Players Technical,1
+wnba,2019,2019,Turnover,Shot Clock Turnover,Shot clock,364
+wnba,2019,2019,Turnover,Traveling,Traveling,358
+wnba,2019,2019,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,97
+wnba,2019,2019,Turnover,3 Second Violation,Offensive 3 seconds,83
+wnba,2019,2019,Turnover,Backcourt Turnover,Backcourt,43
+wnba,2019,2019,Turnover,Double Dribble,Double dribble,20
+wnba,2019,2019,Turnover,5 Second Violation,5 seconds,14
+wnba,2019,2019,Turnover,8 Second Violation,8 seconds,10
+wnba,2019,2019,Turnover,Palming Turnover,Palming,8
+wnba,2019,2019,Turnover,Kicked Ball Violation,Kicked ball (turnover),6
+wnba,2019,2019,Turnover,Inbound Turnover,Inbound,4
+wnba,2019,2019,Turnover,Jump Ball Violation,Jump ball (turnover),4
+wnba,2019,2019,Turnover,Discontinue Dribble,Discontinued dribble,3
+wnba,2019,2019,Turnover,Lane Violation,Lane (turnover),3
+wnba,2019,2019,Turnover,Too Many Players Turnover,Too many players,1
+wnba,2019,2019,Violation,Kicked Ball,Kicked ball,131
+wnba,2019,2019,Violation,Delay Of Game,Delay of game,88
+wnba,2019,2019,Violation,Lane,Lane,6
+wnba,2019,2019,Violation,Jump Ball,Jump ball,3
+wnba,2020,2020,Foul,Shooting,Shooting,2161
+wnba,2020,2020,Foul,Personal,Personal,1936
+wnba,2020,2020,Foul,Offensive Charge,Offensive,300
+wnba,2020,2020,Foul,Offensive,Offensive,157
+wnba,2020,2020,Foul,Loose Ball,Loose Ball,143
+wnba,2020,2020,Foul,Technical,Technical,58
+wnba,2020,2020,Foul,Defense 3 Second,Defense 3 Second,37
+wnba,2020,2020,Foul,Away From Play,Away From Play,17
+wnba,2020,2020,Foul,Personal Take,Personal Take,8
+wnba,2020,2020,Foul,Double Personal,Double Personal,4
+wnba,2020,2020,Foul,Double Technical,Double Technical,4
+wnba,2020,2020,Foul,Flagrant Type 1,Flagrant Type 1,4
+wnba,2020,2020,Foul,Clear Path,Clear Path,3
+wnba,2020,2020,Foul,Delay Technical,Delay Technical,1
+wnba,2020,2020,Turnover,Traveling,Traveling,254
+wnba,2020,2020,Turnover,Shot Clock Turnover,Shot clock,229
+wnba,2020,2020,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,97
+wnba,2020,2020,Turnover,3 Second Violation,Offensive 3 seconds,29
+wnba,2020,2020,Turnover,Backcourt Turnover,Backcourt,17
+wnba,2020,2020,Turnover,Double Dribble,Double dribble,12
+wnba,2020,2020,Turnover,Palming Turnover,Palming,9
+wnba,2020,2020,Turnover,5 Second Violation,5 seconds,5
+wnba,2020,2020,Turnover,Kicked Ball Violation,Kicked ball (turnover),3
+wnba,2020,2020,Turnover,8 Second Violation,8 seconds,1
+wnba,2020,2020,Turnover,Inbound Turnover,Inbound,1
+wnba,2020,2020,Turnover,Jump Ball Violation,Jump ball (turnover),1
+wnba,2020,2020,Turnover,Lane Violation,Lane (turnover),1
+wnba,2020,2020,Turnover,Swinging Elbows Turnover,Swinging elbows,1
+wnba,2020,2020,Violation,Kicked Ball,Kicked ball,62
+wnba,2020,2020,Violation,Delay Of Game,Delay of game,32
+wnba,2020,2020,Violation,Lane,Lane,13
+wnba,2020,2020,Violation,Double Lane,Double lane,4
+wnba,2020,2020,Violation,Jump Ball,Jump ball,3
+wnba,2021,2021,Foul,Shooting,Shooting,2859
+wnba,2021,2021,Foul,Personal,Personal,2517
+wnba,2021,2021,Foul,Offensive,Offensive,536
+wnba,2021,2021,Foul,Loose Ball,Loose Ball,385
+wnba,2021,2021,Foul,Offensive Charge,Offensive,190
+wnba,2021,2021,Foul,Personal Take,Personal Take,122
+wnba,2021,2021,Foul,Technical,Technical,82
+wnba,2021,2021,Foul,Defense 3 Second,Defense 3 Second,48
+wnba,2021,2021,Foul,Flagrant Type 1,Flagrant Type 1,26
+wnba,2021,2021,Foul,Away From Play,Away From Play,21
+wnba,2021,2021,Foul,Double Technical,Double Technical,12
+wnba,2021,2021,Foul,Clear Path,Clear Path,10
+wnba,2021,2021,Foul,Delay Technical,Delay Technical,2
+wnba,2021,2021,Turnover,Traveling,Traveling,415
+wnba,2021,2021,Turnover,Shot Clock Turnover,Shot clock,290
+wnba,2021,2021,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,84
+wnba,2021,2021,Turnover,3 Second Violation,Offensive 3 seconds,31
+wnba,2021,2021,Turnover,Backcourt Turnover,Backcourt,31
+wnba,2021,2021,Turnover,Double Dribble,Double dribble,20
+wnba,2021,2021,Turnover,Discontinue Dribble,Discontinued dribble,14
+wnba,2021,2021,Turnover,5 Second Violation,5 seconds,9
+wnba,2021,2021,Turnover,Inbound Turnover,Inbound,7
+wnba,2021,2021,Turnover,Kicked Ball Violation,Kicked ball (turnover),7
+wnba,2021,2021,Turnover,Palming Turnover,Palming,6
+wnba,2021,2021,Turnover,Lane Violation,Lane (turnover),5
+wnba,2021,2021,Turnover,8 Second Violation,8 seconds,4
+wnba,2021,2021,Turnover,Jump Ball Violation,Jump ball (turnover),4
+wnba,2021,2021,Violation,Kicked Ball,Kicked ball,100
+wnba,2021,2021,Violation,Delay Of Game,Delay of game,43
+wnba,2021,2021,Violation,Jump Ball,Jump ball,14
+wnba,2021,2021,Violation,Lane,Lane,10
+wnba,2022,2022,Foul,Shooting,Shooting,3402
+wnba,2022,2022,Foul,Personal,Personal,2635
+wnba,2022,2022,Foul,Offensive,Offensive,665
+wnba,2022,2022,Foul,Loose Ball,Loose Ball,458
+wnba,2022,2022,Foul,Personal Take,Personal Take,248
+wnba,2022,2022,Foul,Offensive Charge,Offensive,147
+wnba,2022,2022,Foul,Technical,Technical,112
+wnba,2022,2022,Foul,Defense 3 Second,Defense 3 Second,56
+wnba,2022,2022,Foul,Flagrant Type 1,Flagrant Type 1,42
+wnba,2022,2022,Foul,Away From Play,Away From Play,20
+wnba,2022,2022,Foul,Double Technical,Double Technical,15
+wnba,2022,2022,Foul,Clear Path,Clear Path,13
+wnba,2022,2022,Foul,Delay Technical,Delay Technical,3
+wnba,2022,2022,Foul,Flagrant Type 2,Flagrant Type 2,2
+wnba,2022,2022,Foul,Double Personal,Double Personal,1
+wnba,2022,2022,Foul,Excess Timeout Technical,Excess Timeout Technical,1
+wnba,2022,2022,Foul,Too Many Players Technical,Too Many Players Technical,1
+wnba,2022,2022,Turnover,Traveling,Traveling,455
+wnba,2022,2022,Turnover,Shot Clock Turnover,Shot clock,378
+wnba,2022,2022,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,97
+wnba,2022,2022,Turnover,3 Second Violation,Offensive 3 seconds,54
+wnba,2022,2022,Turnover,Backcourt Turnover,Backcourt,36
+wnba,2022,2022,Turnover,Double Dribble,Double dribble,24
+wnba,2022,2022,Turnover,5 Second Violation,5 seconds,16
+wnba,2022,2022,Turnover,Discontinue Dribble,Discontinued dribble,15
+wnba,2022,2022,Turnover,Palming Turnover,Palming,9
+wnba,2022,2022,Turnover,8 Second Violation,8 seconds,7
+wnba,2022,2022,Turnover,Jump Ball Violation,Jump ball (turnover),7
+wnba,2022,2022,Turnover,Kicked Ball Violation,Kicked ball (turnover),7
+wnba,2022,2022,Turnover,Inbound Turnover,Inbound,6
+wnba,2022,2022,Turnover,Lane Violation,Lane (turnover),2
+wnba,2022,2022,Turnover,Excess Timeout Turnover,Excess timeout,1
+wnba,2022,2022,Violation,Kicked Ball,Kicked ball,153
+wnba,2022,2022,Violation,Delay Of Game,Delay of game,86
+wnba,2022,2022,Violation,Jump Ball,Jump ball,21
+wnba,2022,2022,Violation,Lane,Lane,5
+wnba,2022,2022,Violation,Double Lane,Double lane,2
+wnba,2023,2023,Foul,Shooting,Shooting,3848
+wnba,2023,2023,Foul,Personal,Personal,3128
+wnba,2023,2023,Foul,Offensive,Offensive,735
+wnba,2023,2023,Foul,Loose Ball,Loose Ball,465
+wnba,2023,2023,Foul,Offensive Charge,Offensive,128
+wnba,2023,2023,Foul,Technical,Technical,120
+wnba,2023,2023,Foul,Personal Take,Personal Take,116
+wnba,2023,2023,Foul,Defense 3 Second,Defense 3 Second,91
+wnba,2023,2023,Foul,Transition Take,Transition Take,66
+wnba,2023,2023,Foul,Flagrant Type 1,Flagrant Type 1,65
+wnba,2023,2023,Foul,Away From Play,Away From Play,20
+wnba,2023,2023,Foul,Delay Technical,Delay Technical,9
+wnba,2023,2023,Foul,Clear Path,Clear Path,7
+wnba,2023,2023,Foul,Double Technical,Double Technical,5
+wnba,2023,2023,Foul,Double Personal,Double Personal,2
+wnba,2023,2023,Foul,Excess Timeout Technical,Excess Timeout Technical,2
+wnba,2023,2023,Foul,Too Many Players Technical,Too Many Players Technical,2
+wnba,2023,2023,Foul,Bench,Bench,1
+wnba,2023,2023,Foul,Non-Unsportsmanlike Technical,Non-Unsportsmanlike Technical,1
+wnba,2023,2023,Turnover,Traveling,Traveling,441
+wnba,2023,2023,Turnover,Shot Clock Turnover,Shot clock,428
+wnba,2023,2023,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,126
+wnba,2023,2023,Turnover,3 Second Violation,Offensive 3 seconds,66
+wnba,2023,2023,Turnover,Backcourt Turnover,Backcourt,47
+wnba,2023,2023,Turnover,Double Dribble,Double dribble,29
+wnba,2023,2023,Turnover,Discontinue Dribble,Discontinued dribble,26
+wnba,2023,2023,Turnover,Palming Turnover,Palming,17
+wnba,2023,2023,Turnover,5 Second Violation,5 seconds,16
+wnba,2023,2023,Turnover,Inbound Turnover,Inbound,11
+wnba,2023,2023,Turnover,8 Second Violation,8 seconds,7
+wnba,2023,2023,Turnover,Jump Ball Violation,Jump ball (turnover),6
+wnba,2023,2023,Turnover,Kicked Ball Violation,Kicked ball (turnover),5
+wnba,2023,2023,Turnover,Excess Timeout Turnover,Excess timeout,1
+wnba,2023,2023,Turnover,Lane Violation,Lane (turnover),1
+wnba,2023,2023,Turnover,Offensive Goaltending,Offensive goaltending,1
+wnba,2023,2023,Violation,Kicked Ball,Kicked ball,177
+wnba,2023,2023,Violation,Delay Of Game,Delay of game,110
+wnba,2023,2023,Violation,Jump Ball,Jump ball,23
+wnba,2023,2023,Violation,Lane,Lane,12
+wnba,2023,2023,Violation,Double Lane,Double lane,2
+wnba,2024,2024,Foul,Shooting,Shooting,3767
+wnba,2024,2024,Foul,Personal,Personal,3035
+wnba,2024,2024,Foul,Offensive,Offensive,674
+wnba,2024,2024,Foul,Loose Ball,Loose Ball,449
+wnba,2024,2024,Foul,Technical,Technical,129
+wnba,2024,2024,Foul,Offensive Charge,Offensive,106
+wnba,2024,2024,Foul,Personal Take,Personal Take,105
+wnba,2024,2024,Foul,Defense 3 Second,Defense 3 Second,50
+wnba,2024,2024,Foul,Transition Take,Transition Take,46
+wnba,2024,2024,Foul,Away From Play,Away From Play,35
+wnba,2024,2024,Foul,Flagrant Type 1,Flagrant Type 1,33
+wnba,2024,2024,Foul,Double Technical,Double Technical,18
+wnba,2024,2024,Foul,Clear Path,Clear Path,8
+wnba,2024,2024,Foul,Delay Technical,Delay Technical,6
+wnba,2024,2024,Foul,Double Personal,Double Personal,2
+wnba,2024,2024,Foul,Flagrant Type 2,Flagrant Type 2,1
+wnba,2024,2024,Turnover,Shot Clock Turnover,Shot clock,474
+wnba,2024,2024,Turnover,Traveling,Traveling,436
+wnba,2024,2024,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,133
+wnba,2024,2024,Turnover,Backcourt Turnover,Backcourt,43
+wnba,2024,2024,Turnover,3 Second Violation,Offensive 3 seconds,41
+wnba,2024,2024,Turnover,Double Dribble,Double dribble,25
+wnba,2024,2024,Turnover,Discontinue Dribble,Discontinued dribble,15
+wnba,2024,2024,Turnover,Inbound Turnover,Inbound,9
+wnba,2024,2024,Turnover,Kicked Ball Violation,Kicked ball (turnover),7
+wnba,2024,2024,Turnover,Palming Turnover,Palming,6
+wnba,2024,2024,Turnover,5 Second Violation,5 seconds,5
+wnba,2024,2024,Turnover,8 Second Violation,8 seconds,5
+wnba,2024,2024,Turnover,Jump Ball Violation,Jump ball (turnover),2
+wnba,2024,2024,Turnover,Lane Violation,Lane (turnover),2
+wnba,2024,2024,Violation,Kicked Ball,Kicked ball,184
+wnba,2024,2024,Violation,Delay Of Game,Delay of game,83
+wnba,2024,2024,Violation,Jump Ball,Jump ball,19
+wnba,2024,2024,Violation,Lane,Lane,2
+wnba,2024,2024,Violation,Defensive Goaltending,Defensive goaltending,1
+wnba,2025,2025,Foul,Shooting,Shooting,4464
+wnba,2025,2025,Foul,Personal,Personal,3777
+wnba,2025,2025,Foul,Offensive,Offensive,785
+wnba,2025,2025,Foul,Loose Ball,Loose Ball,570
+wnba,2025,2025,Foul,Technical,Technical,138
+wnba,2025,2025,Foul,Personal Take,Personal Take,128
+wnba,2025,2025,Foul,Offensive Charge,Offensive,85
+wnba,2025,2025,Foul,Defense 3 Second,Defense 3 Second,61
+wnba,2025,2025,Foul,Flagrant Type 1,Flagrant Type 1,48
+wnba,2025,2025,Foul,Transition Take,Transition Take,43
+wnba,2025,2025,Foul,Away From Play,Away From Play,33
+wnba,2025,2025,Foul,Double Technical,Double Technical,15
+wnba,2025,2025,Foul,Clear Path,Clear Path,8
+wnba,2025,2025,Foul,Double Personal,Double Personal,3
+wnba,2025,2025,Foul,Delay Technical,Delay Technical,2
+wnba,2025,2025,Foul,Flagrant Type 2,Flagrant Type 2,2
+wnba,2025,2025,Foul,Too Many Players Technical,Too Many Players Technical,2
+wnba,2025,2025,Foul,"",Unlabeled,1
+wnba,2025,2025,Turnover,Shot Clock Turnover,Shot clock,559
+wnba,2025,2025,Turnover,Traveling,Traveling,451
+wnba,2025,2025,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,141
+wnba,2025,2025,Turnover,Backcourt Turnover,Backcourt,47
+wnba,2025,2025,Turnover,3 Second Violation,Offensive 3 seconds,36
+wnba,2025,2025,Turnover,Double Dribble,Double dribble,26
+wnba,2025,2025,Turnover,8 Second Violation,8 seconds,18
+wnba,2025,2025,Turnover,5 Second Violation,5 seconds,17
+wnba,2025,2025,Turnover,Discontinue Dribble,Discontinued dribble,12
+wnba,2025,2025,Turnover,Inbound Turnover,Inbound,10
+wnba,2025,2025,Turnover,Lane Violation,Lane (turnover),10
+wnba,2025,2025,Turnover,Jump Ball Violation,Jump ball (turnover),8
+wnba,2025,2025,Turnover,Palming Turnover,Palming,6
+wnba,2025,2025,Turnover,Kicked Ball Violation,Kicked ball (turnover),4
+wnba,2025,2025,Violation,Kicked Ball,Kicked ball,246
+wnba,2025,2025,Violation,Delay Of Game,Delay of game,80
+wnba,2025,2025,Violation,Jump Ball,Jump ball,36
+wnba,2025,2025,Violation,Lane,Lane,5
+wnba,2026,2026,Foul,Shooting,Shooting,5703
+wnba,2026,2026,Foul,Personal,Personal,4881
+wnba,2026,2026,Foul,Offensive,Offensive,1078
+wnba,2026,2026,Foul,Loose Ball,Loose Ball,905
+wnba,2026,2026,Foul,Technical,Technical,174
+wnba,2026,2026,Foul,Personal Take,Personal Take,151
+wnba,2026,2026,Foul,Offensive Charge,Offensive,146
+wnba,2026,2026,Foul,Defense 3 Second,Defense 3 Second,74
+wnba,2026,2026,Foul,Flagrant Type 1,Flagrant Type 1,69
+wnba,2026,2026,Foul,Away From Play,Away From Play,57
+wnba,2026,2026,Foul,Transition Take,Transition Take,50
+wnba,2026,2026,Foul,Double Technical,Double Technical,15
+wnba,2026,2026,Foul,Clear Path,Clear Path,4
+wnba,2026,2026,Foul,Flagrant Type 2,Flagrant Type 2,3
+wnba,2026,2026,Foul,Delay Technical,Delay Technical,2
+wnba,2026,2026,Foul,Too Many Players Technical,Too Many Players Technical,2
+wnba,2026,2026,Foul,Double Personal,Double Personal,1
+wnba,2026,2026,Turnover,Shot Clock Turnover,Shot clock,487
+wnba,2026,2026,Turnover,Traveling,Traveling,423
+wnba,2026,2026,Turnover,Step Out of Bounds Turnover,Stepped out of bounds,132
+wnba,2026,2026,Turnover,3 Second Violation,Offensive 3 seconds,86
+wnba,2026,2026,Turnover,Backcourt Turnover,Backcourt,60
+wnba,2026,2026,Turnover,Double Dribble,Double dribble,33
+wnba,2026,2026,Turnover,5 Second Violation,5 seconds,17
+wnba,2026,2026,Turnover,Jump Ball Violation,Jump ball (turnover),17
+wnba,2026,2026,Turnover,8 Second Violation,8 seconds,14
+wnba,2026,2026,Turnover,Inbound Turnover,Inbound,10
+wnba,2026,2026,Turnover,Palming Turnover,Palming,9
+wnba,2026,2026,Turnover,Discontinue Dribble,Discontinued dribble,7
+wnba,2026,2026,Turnover,Kicked Ball Violation,Kicked ball (turnover),6
+wnba,2026,2026,Turnover,Lane Violation,Lane (turnover),3
+wnba,2026,2026,Turnover,Basket from Below Turnover,Basket from below,2
+wnba,2026,2026,Turnover,Offensive Goaltending,Offensive goaltending,1
+wnba,2026,2026,Violation,Kicked Ball,Kicked ball,337
+wnba,2026,2026,Violation,Delay Of Game,Delay of game,123
+wnba,2026,2026,Violation,Jump Ball,Jump ball,39
+wnba,2026,2026,Violation,Lane,Lane,15
+wnba,2026,2026,Violation,Double Lane,Double lane,2
