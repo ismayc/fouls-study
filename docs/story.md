@@ -41,7 +41,9 @@ label does not look like a new behavior.
 Each season's fouls match the box score's personal fouls to within 0.83%,
 once technicals and the other fouls the box score leaves out are removed.
 Every table was computed in Python and again in R, and the two agree on
-every cell.
+every cell except the endpoints of the bootstrap intervals, which can
+differ in the second decimal because the two languages draw different
+random numbers.
 
 <div class="eyebrow beat">Season by season</div>
 
@@ -57,9 +59,9 @@ foul has led every season since. Its share of all fouls went from 43.5% in
 The shooting foul took over mostly because other fouls fell, not because
 officials called many more shooting fouls: 19.84 a game in 1996-97 and
 20.83 in 2025-26. The largest one-season rise in its share, from 46.8% to
-51.4%, came in 2022-23, the first season of the NBA's transition take foul
-penalty. Take fouls (the Personal Take label and the new Transition Take
-label together) fell from 2.3 to 0.9 a game, but shooting fouls also rose,
+51.4%, came in 2022-23, the first season the feed uses the Transition
+Take label. Take fouls (the Personal Take and Transition Take labels
+together) fell from 2.3 to 0.9 a game, but shooting fouls also rose,
 from 18.9 to 21.2 a game, and that rise accounts for more of the jump than
 the fall in take fouls does.
 
@@ -113,7 +115,7 @@ shrunk toward that crewmate average
 by an amount that depends on how many games stand behind it, and it carries
 a 95% interval. The crews come from the names themselves: 13,149 of 13,177
 games name exactly three officials. One name, "J.Goble," stands for two
-brothers on the NBA staff, John and Jacyn Goble; the NBA's officials list
+officials, John and Jacyn Goble; the NBA's officials list
 for each of its 1,159 games says which one worked it.
 
 How much officials differ against their crewmates, and how well one season

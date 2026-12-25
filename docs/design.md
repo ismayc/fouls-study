@@ -192,3 +192,31 @@ Run by `run_checks.sh`; results as of November 10, 2026.
   official from the shared events, and rebuilds all 14 tables;
   `python/04_reconcile.py` finds 643,517 cells equal within 1e-9 (as of
   November 29, 2026, after the home-tilt columns were dropped).
+
+## Second review fixes (December 25, 2026)
+
+An outside review and a verifier checked the published study. Each finding
+was checked against `output/` before any edit.
+
+1. **R and Python "agree on every cell" (overclaim, fixed).** Confirmed: the
+   cluster-bootstrap interval endpoints in `output/summary.csv` and
+   `output/ref_summary.csv` differ from their `_r` twins by up to 0.0054,
+   inside `BOOT_TOL`, which can change a published endpoint's second
+   decimal. The story and the generated README data-checks line
+   (`python/06_report.py`) now name that exception, as the README method
+   section already did. No method change: the draw count stays at 4,000.
+2. **Outside facts without a source (nit, fixed by rewording).** The story
+   now says 2022-23 is the first season the feed uses the Transition Take
+   label (a fact of the data), not the first season of the NBA's rule.
+   "Two brothers" is now "two officials" in the story, the README notes,
+   and the generator; the officials lists show two names, not a family tie.
+3. **WNBA 2006 rule change not named (nit, not applied).** Naming the shot
+   clock and quarter-length changes needs a league source checked and added
+   to `DATA_SOURCES.md`; none was checked in this pass, so the paragraph is
+   unchanged. It still says the study cannot separate labeling from play.
+4. **Team net intervals treat drawn and committed as independent Poisson
+   counts (nit, not applied).** The reviewer found the per-game net variance
+   at about 0.5 to 0.6 of the Poisson value, so the intervals are wider than
+   needed and the count of teams that exclude zero is understated. The README
+   states the method correctly. Switching to a per-game standard error is a
+   method change and is left for Chester.

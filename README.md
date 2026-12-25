@@ -77,7 +77,7 @@ licenses: `DATA_SOURCES.md`. Family page: https://ismayc.github.io/fouls-study/
   say how many fouls a whole game has when an official works it; that
   question needs an adjustment for the teams, which this study does not make.
 - One name in the play-by-play ("J.Goble") stands for two officials, John
-  Goble and Jacyn Goble. Each of its games is assigned to one brother from
+  Goble and Jacyn Goble. Each of its games is assigned to one of the two from
   the NBA's officials list for that game (BoxScoreSummaryV3); a game whose
   list names both or neither stays "J.Goble" and gets no referee row.
   Official names are otherwise the feed's abbreviations; two other officials
@@ -150,7 +150,7 @@ Per 100 possessions, over the seasons the pbpstats archive covers, the average W
 
 NBA 2015-16 to 2025-26, the only seasons whose play-by-play names the calling official. Each official is compared with the two crewmates who worked the same games, so the teams, the score, and the pace of each game are the same for all three. Values are shrunk toward the crewmate average (<abbr title="Estimate the spread of true skill across the league from the data, then pull each individual's noisy estimate toward the league mean in proportion to its noise.">empirical Bayes</abbr>) and carry 95% intervals.
 
-13,149 of 13,177 games have a three-official crew in the play-by-play. The play-by-play writes two brothers, John Goble and Jacyn Goble, as "J.Goble"; the NBA's officials list for each of its games says which one worked it, which splits all 1,159 games ("J.Goble (John)" and "J.Goble (Jacyn)" below). 112 officials in all.
+13,149 of 13,177 games have a three-official crew in the play-by-play. The play-by-play writes two officials, John Goble and Jacyn Goble, as "J.Goble"; the NBA's officials list for each of its games says which one worked it, which splits all 1,159 games ("J.Goble (John)" and "J.Goble (Jacyn)" below). 112 officials in all.
 As a check on crews read from the descriptions: in all 1,159 of these games, the NBA list includes every official the descriptions name.
 
 How much officials differ (2015-16 to 2025-26 pooled), each official's fouls against the mean of the two crewmates in the same games, with how well one season predicts the next (officials with 20 or more games in both; intervals resample officials, since an official's consecutive pairs overlap):
@@ -172,5 +172,5 @@ Among officials with 100 or more crew games, the highest shrunk value is S.Foste
 
 ### Data checks
 
-Every league-season's play-by-play fouls are within 0.83% of LeagueGameLog personal fouls (worst: WNBA 1999); the study's stop line is 2%. Games: 41,961, all with a final score that matches LeagueGameLog. Calls with no team (mostly coach and bench technicals): 6,289. R and Python agree on every output cell within 1e-9.
+Every league-season's play-by-play fouls are within 0.83% of LeagueGameLog personal fouls (worst: WNBA 1999); the study's stop line is 2%. Games: 41,961, all with a final score that matches LeagueGameLog. Calls with no team (mostly coach and bench technicals): 6,289. R and Python agree on every output cell within 1e-9, except the cluster-bootstrap interval endpoints, which agree within a stated tolerance (`BOOT_TOL` in `python/04_reconcile.py`) because the two languages draw different random numbers; an endpoint's second decimal can differ between them.
 <!-- /gen:results -->

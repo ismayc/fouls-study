@@ -293,7 +293,7 @@
   {
    "token": "2.3",
    "sign": "",
-   "before": "Take label together) fell from",
+   "before": "ake labels together) fell from",
    "nth": 0,
    "table": "output/season_families.csv",
    "where": {
@@ -309,7 +309,7 @@
   {
    "token": "0.9",
    "sign": "",
-   "before": "label together) fell from # to",
+   "before": "abels together) fell from # to",
    "nth": 0,
    "table": "output/season_families.csv",
    "where": {},

@@ -160,7 +160,10 @@ def checks(v: pl.DataFrame) -> list[str]:
             f"LeagueGameLog personal fouls (worst: {LEAGUES[worst['league']]} {worst['season']}); "
             f"the study's stop line is 2%. Games: {v['games'].sum():,}, all with a final score that "
             f"matches LeagueGameLog. Calls with no team (mostly coach and bench technicals): "
-            f"{v['unassigned'].sum():,}. R and Python agree on every output cell within 1e-9.", ""]
+            f"{v['unassigned'].sum():,}. R and Python agree on every output cell within 1e-9, "
+            f"except the cluster-bootstrap interval endpoints, which agree within a stated "
+            f"tolerance (`BOOT_TOL` in `python/04_reconcile.py`) because the two languages draw "
+            f"different random numbers; an endpoint's second decimal can differ between them.", ""]
 
 
 REF_MIN_GAMES = 100  # as python/07_referees.py MIN_LEADER_GAMES
@@ -180,7 +183,7 @@ def part3(rv: pl.DataFrame, car: pl.DataFrame, rs: pl.DataFrame, lead: pl.DataFr
          f"shrunk toward the crewmate average (empirical Bayes) and carry 95% intervals.", ""]
     split, unsplit = int(rv["split_games"].sum()), int(rv["unsplit_games"].sum())
     L.append(f"{rv['crew_games'].sum():,} of {rv['games'].sum():,} games have a three-official "
-             f"crew in the play-by-play. The play-by-play writes two brothers, John Goble and "
+             f"crew in the play-by-play. The play-by-play writes two officials, John Goble and "
              f"Jacyn Goble, as \"J.Goble\"; the NBA's officials list for each of its games says "
              f"which one worked it, which splits "
              + (f"all {split:,} games " if not unsplit else f"{split:,} of {split + unsplit:,} games ")
