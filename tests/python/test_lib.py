@@ -101,7 +101,7 @@ def test_official(lib):
 def test_split_official(lib):
     assert lib.split_official("J.Goble", ["John Goble", "Derek Richardson", "Kane Fitzgerald"]) == "J.Goble (John)"
     assert lib.split_official("J.Goble", ["Bill Kennedy", "Jacyn Goble", "Leon Wood"]) == "J.Goble (Jacyn)"
-    # Both brothers listed (one as the alternate), or neither: unresolved.
+    # Both officials listed (one as the alternate), or neither: unresolved.
     assert lib.split_official("J.Goble", ["John Goble", "Jacyn Goble", "Eric Lewis", "Leon Wood"]) is None
     assert lib.split_official("J.Goble", ["Eric Lewis", "Leon Wood", "Tony Brothers"]) is None
     # Same surname, other initial: no match.

@@ -77,7 +77,7 @@ Made by Chester Ismay on November 11, 2026:
     the NBA's officials list (BoxScoreSummaryV3, one call per game,
     `python/08_harvest_officials.py`, raw lists local in `data/officials/`).
     This replaces decision 11 for every game the list resolves; a game
-    whose list names both brothers or neither keeps the bare name, under
+    whose list names both officials or neither keeps the bare name, under
     decision 11. Chosen over fetching all 13,177 games (which would also
     check every crew) and over leaving the name unsplit. The study's crews
     still come from the descriptions; in the harvested games, the NBA list
@@ -220,3 +220,12 @@ was checked against `output/` before any edit.
    needed and the count of teams that exclude zero is understated. The README
    states the method correctly. Switching to a per-game standard error is a
    method change and is left for Chester.
+
+### Second review fixes, round 2
+
+A checker reviewed the round 1 fix and found one problem: decision 18 still
+described the two J.Goble officials as relatives, which no committed source
+supports and which item 2 above had removed elsewhere. Decision 18 now says
+"both officials", and the matching comments in `python/lib.py` and
+`tests/python/test_lib.py` say the same. No number, output, or story text
+changed. Items 3 and 4 above are still open for Chester.

@@ -125,7 +125,7 @@ OFFICIAL_ALIASES = {"J.VanDuyne": "J.Van Duyne"}
 # different cities on 205 dates, 2015-16 to 2025-26 (checked November 10,
 # 2026). "J.Goble" is John Goble and Jacyn Goble. In each of its games the
 # NBA's officials list (python/08_harvest_officials.py, data/officials/)
-# says which brother worked it (split_official); a game where the list
+# says which of the two worked it (split_official); a game where the list
 # names both or neither keeps the bare name, whose calls count toward crew
 # totals and get no referee row.
 AMBIGUOUS = ["J.Goble"]
